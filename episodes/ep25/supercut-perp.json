@@ -1,0 +1,60 @@
+{
+ "source": "/Users/jcook/Personal/permanent-underpod/media/ep25/work/edited_raw.mov",
+ "out_dir": "/Users/jcook/Personal/permanent-underpod/media/clips/ep25",
+ "logo": "/Users/jcook/Personal/permanent-underpod/media/ep25/work/logo.png",
+ "audio_chain": "highpass=f=80,afftdn=nr=14:nf=-50:tn=1,volume=8dB,adynamicequalizer=dfrequency=6800:dqfactor=2.5:tfrequency=6800:tqfactor=2.5:mode=cutabove:threshold=0.01:ratio=4:range=8:attack=2:release=40,acompressor=threshold=-20dB:ratio=3:attack=15:release=250:knee=6,treble=f=9500:width_type=q:w=0.8:g=1.5,loudnorm=I=-16:TP=-1.5:LRA=5",
+ "workdir": "/Users/jcook/Personal/permanent-underpod/media/ep25/work",
+ "name": "short13-perp-arc",
+ "caption": {
+  "kicker": "PERP OF FORTUNE",
+  "title": "THE FLIP LOST −$25"
+ },
+ "snap": 0.2,
+ "pad": 0.06,
+ "pieces": [
+  {
+   "start": 1132.405,
+   "end": 1140.24,
+   "caption": {
+    "kicker": "PERP OF FORTUNE",
+    "title": "PICKED BY THE DUMBEST AI"
+   },
+   "face_crops": [
+    [
+     0.0,
+     427,
+     "cut"
+    ],
+    [
+     3.895,
+     757,
+     "cut"
+    ]
+   ]
+  },
+  {
+   "start": 1143.1,
+   "end": 1146.32,
+   "caption": {
+    "kicker": "PERP OF FORTUNE",
+    "title": "SHORT MINIMAX 10×"
+   }
+  },
+  {
+   "start": 1166.2,
+   "end": 1175.78,
+   "caption": {
+    "kicker": "PERP OF FORTUNE",
+    "title": "TRADE +$0.39 · FLIP PENDING"
+   }
+  },
+  {
+   "start": 1195.82,
+   "end": 1201.3,
+   "caption": {
+    "kicker": "PERP OF FORTUNE",
+    "title": "THE FLIP LOST −$25"
+   }
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Shorts library
 
-Every rendered vertical master, hardlinked flat into `media/clips/library/` (gitignored, 221 files). Ranked by lifetime YouTube views as of 2026-11-18 (`analytics/channel-data.json`); clips the pull predates and never-published alternates sort last; superseded re-uploads (ids no longer live) are left out. Regenerate: `python3 .claude/skills/clipify/scripts/shorts_library.py`.
+Every rendered vertical master, hardlinked flat into `media/clips/library/` (gitignored, 239 files). Ranked by lifetime YouTube views as of 2026-11-18 (`analytics/channel-data.json`); clips the pull predates and never-published alternates sort last; superseded re-uploads (ids no longer live) are left out. Regenerate: `python3 .claude/skills/clipify/scripts/shorts_library.py`.
 
 | # | Views | Ep | File | Title | Len | YouTube |
 |---|---|---|---|---|---|---|
@@ -225,3 +225,21 @@ Every rendered vertical master, hardlinked flat into `media/clips/library/` (git
 | 219 |  | 24 | `ep24-short7-no-voting-rights.mp4` | You Get No Voting Rights and You Will Be Happy | 8s | https://youtu.be/xi2_HMOMBv4 (scheduled after the last analytics pull) |
 | 220 |  | 24 | `ep24-short8-hair-dryer.mp4` | He Tried to Win a Weather Bet With a Hair Dryer | 39s | https://youtu.be/LYgNpw2KVoE (scheduled after the last analytics pull) |
 | 221 |  | 24 | `ep24-short9-10000-claudes.mp4` | 10,000 AIs Trying to Please a GTA Girlfriend | 20s | https://youtu.be/weVaWZ7lw70 (scheduled after the last analytics pull) |
+| 222 |  | 25 | `ep25-_short13-perp-arc_pieces-body.mp4` | body | 27s | never published |
+| 223 |  | 25 | `ep25-_short13-perp-arc_pieces-p00.mp4` | p00 | 8s | never published |
+| 224 |  | 25 | `ep25-_short13-perp-arc_pieces-p01.mp4` | p01 | 4s | never published |
+| 225 |  | 25 | `ep25-_short13-perp-arc_pieces-p02.mp4` | p02 | 10s | never published |
+| 226 |  | 25 | `ep25-_short13-perp-arc_pieces-p03.mp4` | p03 | 6s | never published |
+| 227 |  | 25 | `ep25-short1-turkey-trash.mp4` | I Just Throw the Turkey in the Trash | 23s | https://youtu.be/8-8Tm53-ey4 (scheduled after the last analytics pull) |
+| 228 |  | 25 | `ep25-short10-600-flight.mp4` | My AI Tried to Pay $600 for a $25 Flight | 20s | https://youtu.be/pfb6fPGqYjo (scheduled after the last analytics pull) |
+| 229 |  | 25 | `ep25-short11-bad-takes.mp4` | Our Bad Takes Are on the Internet Forever | 13s | https://youtu.be/wWKAC-P2n0I (scheduled after the last analytics pull) |
+| 230 |  | 25 | `ep25-short12-tiny-computer.mp4` | A Tiny Computer or a Big Computer. What's the Difference? | 10s | https://youtu.be/-qvGp_wePis (scheduled after the last analytics pull) |
+| 231 |  | 25 | `ep25-short13-perp-arc.mp4` | The Dumbest AI Picked Our Trade. The Coin Flip Lost $25. | 28s | https://youtu.be/WOyn4JuBi7I (scheduled after the last analytics pull) |
+| 232 |  | 25 | `ep25-short2-million-times.mp4` | Have You Ever Pasted an API Key Into an AI? | 12s | https://youtu.be/OMT1Eoy1vXw (scheduled after the last analytics pull) |
+| 233 |  | 25 | `ep25-short3-super-hacked.mp4` | Committing Your API Key to GitHub Is Getting Hacked a Little | 18s | https://youtu.be/mRvT_7jv68s (scheduled after the last analytics pull) |
+| 234 |  | 25 | `ep25-short4-is-negative.mp4` | A JavaScript Library Just to Check If a Number Is Negative | 23s | https://youtu.be/7iTjOgXleUA (scheduled after the last analytics pull) |
+| 235 |  | 25 | `ep25-short5-heat-your-home.mp4` | Heat Your Home With Nvidia Chips | 14s | https://youtu.be/qD51Znu9OlQ (scheduled after the last analytics pull) |
+| 236 |  | 25 | `ep25-short6-barely-know-llms.mp4` | I Tried Fine-Tuning an AI on My Laptop | 23s | https://youtu.be/CzGfHDOc4_s (scheduled after the last analytics pull) |
+| 237 |  | 25 | `ep25-short7-browser-garbage.mp4` | The Internet Browser Is a Piece of Garbage | 22s | https://youtu.be/bMG6gjbd9nI (scheduled after the last analytics pull) |
+| 238 |  | 25 | `ep25-short8-dartboard.mp4` | How Does Amazon Know You're Not a Bot? | 13s | https://youtu.be/vmjJhgiQ9JE (scheduled after the last analytics pull) |
+| 239 |  | 25 | `ep25-short9-captcha.mp4` | Some AI Agents Can Solve Captchas. Mine Can't. | 21s | https://youtu.be/ZcR_QHTjUoc (scheduled after the last analytics pull) |

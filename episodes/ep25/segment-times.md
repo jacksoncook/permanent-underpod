@@ -9,7 +9,7 @@ pauses trimmed (18.8 s).**
 
 ## Episode video
 
-- **URL:** not uploaded yet (Jackson's upload).
+- **URL:** https://youtu.be/mTf4gX1Zt78 (Jackson's manual upload, live 2026-11-27 as "These AI Prompts Were Supposed to Stay Private", 47:18). Captions + 15 tags patched via API 2026-11-30.
 - **File:** `media/ep25/Underpod - Ep 25 (Final Cut).mp4` (2.63 GB)
 - **Thumbnail:** `media/ep25/ep25-thumbnail.png` — "YOUR AI PRIVACY IS FAKE" (Chris + Jackson).
 - **Loudness:** delivered −15.37 LUFS integrated, −2.76 dBTP, LRA 3.9 (Ep 24 chain with `volume=8dB`,
@@ -23,7 +23,7 @@ pauses trimmed (18.8 s).**
 - **The flip result:** the Bitcoin flip did not resolve on the pod. "POST-SHOW UPDATE · the Bitcoin flip
   lost: −$25" callout at 46:33 (9 s) and again on the end card. Cold open and the perp segment both tease
   "result at the end".
-- **Captions:** `episodes/ep25/transcript-attributed.srt` — regenerated from the FINAL cut.
+- **Captions:** `episodes/ep25/transcript-attributed.srt` — regenerated from the FINAL cut. Uploaded 2026-11-30 (track `standard`).
 - **On-screen corrections:** "CORRECTION · Jackson means encode, not encrypt" at 27:18; the probe callout
   at 28:01 reads "93%. Beat the LoRA's 92%." over Jackson's "I believe 91%" (92 is what he said first).
 - **Jev exchange restored (29:22–31:31)** at the end of the fine-tune segment, with a "PROBING VS JEV"
@@ -45,7 +45,11 @@ pauses trimmed (18.8 s).**
 - **"−$25"** is your number. The dashboard showed $40.88 staked on the flip.
 - **Two mild profanities** left in ("not eating that shit", "not shit").
 
-## Title (pick one)
+## Title (live: Jackson's own)
+
+**These AI Prompts Were Supposed to Stay Private**
+
+Drafts not used:
 
 1. **We Put Fake API Keys in AI Prompts. Someone Used Them.**
 2. Your AI Privacy Setting Is Fake
@@ -194,3 +198,90 @@ across the splice in `edited_raw.mov`. The 16 dead-air trims are in `media/ep25/
 | 38:44.37 | cut: "on to the final topic" + topic-order aside | 2886.40 → 2898.63 |
 | 42:18.40 | cut: "what else do I have for you" | 3112.66 → 3120.03 |
 | 47:09.93 | end card; tail after "press the bell button" dropped | 3413.50 →  |
+
+## Clips
+
+13 shorts, one a day Wed Dec 23 → Mon Jan 4, 2 PM PT (22:00 UTC), after Ep 24's run ends Dec 22. 12 face-crop verticals off `edited_raw.mov` plus the perp-arc supercut (`supercut-perp.json`), branded ender; spec `media/clips/ep25/clips.json`. Scheduled-private via `yt_upload.py` 2026-11-30. `verify_clips.py --rendered`: 4 tail-hot WARNs (short3, 6, 7, 9), each ends on a complete word per whisper. TikTok: same 13 as doubles Dec 1–7 (19:00 + 21:00 local), see `episodes/tiktok.md`. Funnel comments auto-post via the LaunchAgent (`pin-comments.json`); related-video + pinning are Jackson's in Studio.
+
+| Date | Clip | Final | Title | URL |
+|---|---|---|---|---|
+| Wed Dec 23 | short10-600-flight | 37:03 | My AI Tried to Pay $600 for a $25 Flight | https://youtu.be/pfb6fPGqYjo |
+| Thu Dec 24 | short1-turkey-trash | 1:06 | I Just Throw the Turkey in the Trash | https://youtu.be/8-8Tm53-ey4 |
+| Fri Dec 25 | short7-browser-garbage | 31:59 | The Internet Browser Is a Piece of Garbage | https://youtu.be/bMG6gjbd9nI |
+| Sat Dec 26 | short2-million-times | 3:47 | Have You Ever Pasted an API Key Into an AI? | https://youtu.be/OMT1Eoy1vXw |
+| Sun Dec 27 | short13-perp-arc | 18:52 | The Dumbest AI Picked Our Trade. The Coin Flip Lost $25. | https://youtu.be/WOyn4JuBi7I |
+| Mon Dec 28 | short9-captcha | 36:28 | Some AI Agents Can Solve Captchas. Mine Can't. | https://youtu.be/ZcR_QHTjUoc |
+| Tue Dec 29 | short12-tiny-computer | 39:13 | A Tiny Computer or a Big Computer. What's the Difference? | https://youtu.be/-qvGp_wePis |
+| Wed Dec 30 | short3-super-hacked | 7:31 | Committing Your API Key to GitHub Is Getting Hacked a Little | https://youtu.be/mRvT_7jv68s |
+| Thu Dec 31 | short11-bad-takes | 38:32 | Our Bad Takes Are on the Internet Forever | https://youtu.be/wWKAC-P2n0I |
+| Fri Jan 1 | short5-heat-your-home | 18:10 | Heat Your Home With Nvidia Chips | https://youtu.be/qD51Znu9OlQ |
+| Sat Jan 2 | short6-barely-know-llms | 20:30 | I Tried Fine-Tuning an AI on My Laptop | https://youtu.be/CzGfHDOc4_s |
+| Sun Jan 3 | short8-dartboard | 35:02 | How Does Amazon Know You're Not a Bot? | https://youtu.be/vmjJhgiQ9JE |
+| Mon Jan 4 | short4-is-negative | 16:36 | A JavaScript Library Just to Check If a Number Is Negative | https://youtu.be/7iTjOgXleUA |
+
+### Posting copy
+
+**short10-600-flight** (9:16) · Dec 23 2 PM PT
+- Title:   My AI Tried to Pay $600 for a $25 Flight
+- Caption: Jackson let an agent book a domestic flight in Turkey. It picked the $600 ticket on a route that costs $25 and runs 30 times a day. Full episode: https://youtu.be/mTf4gX1Zt78
+- Tags:    #shorts #ai #aiagents
+
+**short1-turkey-trash** (9:16) · Dec 24 2 PM PT
+- Title:   I Just Throw the Turkey in the Trash
+- Caption: No Tyler this week, no Thanksgiving for Jackson and Chris, and no pardon for the turkey. Full episode: https://youtu.be/mTf4gX1Zt78
+- Tags:    #shorts #thanksgiving #funny
+
+**short7-browser-garbage** (9:16) · Dec 25 2 PM PT
+- Title:   The Internet Browser Is a Piece of Garbage
+- Caption: Chris on how long the web browser has left, and whether anyone will miss it. Full episode: https://youtu.be/mTf4gX1Zt78
+- Tags:    #shorts #ai #tech
+
+**short2-million-times** (9:16) · Dec 26 2 PM PT
+- Title:   Have You Ever Pasted an API Key Into an AI?
+- Caption: Fake API keys leaked out of AI prompts this month. Jackson and Chris admit how often they paste real ones in. Full episode: https://youtu.be/mTf4gX1Zt78
+- Tags:    #shorts #ai #cybersecurity
+
+**short13-perp-arc** (9:16) · Dec 27 2 PM PT
+- Title:   The Dumbest AI Picked Our Trade. The Coin Flip Lost $25.
+- Caption: This week's bet, start to finish: the smallest model picks the trade, it goes up 39 cents, and the Bitcoin coin flip loses $25 after the show. Full episode: https://youtu.be/mTf4gX1Zt78
+- Tags:    #shorts #bitcoin #trading
+
+**short9-captcha** (9:16) · Dec 28 2 PM PT
+- Title:   Some AI Agents Can Solve Captchas. Mine Can't.
+- Caption: Chris can't get his agent past a captcha, and nobody knows why some can. Full episode: https://youtu.be/mTf4gX1Zt78
+- Tags:    #shorts #ai #aiagents
+
+**short12-tiny-computer** (9:16) · Dec 29 2 PM PT
+- Title:   A Tiny Computer or a Big Computer. What's the Difference?
+- Caption: Jackson asks Chris to explain secure enclaves. Chris did not prep for this one. Full episode: https://youtu.be/mTf4gX1Zt78
+- Tags:    #shorts #tech #funny
+
+**short3-super-hacked** (9:16) · Dec 30 2 PM PT
+- Title:   Committing Your API Key to GitHub Is Getting Hacked a Little
+- Caption: AI providers say attackers read their logs of every prompt. One of them leaked its own key first. Full episode: https://youtu.be/mTf4gX1Zt78
+- Tags:    #shorts #cybersecurity #ai
+
+**short11-bad-takes** (9:16) · Dec 31 2 PM PT
+- Title:   Our Bad Takes Are on the Internet Forever
+- Caption: The plan for when these predictions age badly: new name, new face. Full episode: https://youtu.be/mTf4gX1Zt78
+- Tags:    #shorts #podcast #funny
+
+**short5-heat-your-home** (9:16) · Jan 1 2 PM PT
+- Title:   Heat Your Home With Nvidia Chips
+- Caption: Jackson's security advice: stop trusting AI providers and run the model in your living room. Full episode: https://youtu.be/mTf4gX1Zt78
+- Tags:    #shorts #ai #nvidia
+
+**short6-barely-know-llms** (9:16) · Jan 2 2 PM PT
+- Title:   I Tried Fine-Tuning an AI on My Laptop
+- Caption: Jackson fine-tuned a small open model on a MacBook and learned how little he knew. Full episode: https://youtu.be/mTf4gX1Zt78
+- Tags:    #shorts #ai #machinelearning
+
+**short8-dartboard** (9:16) · Jan 3 2 PM PT
+- Title:   How Does Amazon Know You're Not a Bot?
+- Caption: Jackson asks what is stopping AI agents from shopping, and whether it is just a bad captcha day. Full episode: https://youtu.be/mTf4gX1Zt78
+- Tags:    #shorts #ai #amazon
+
+**short4-is-negative** (9:16) · Jan 4 2 PM PT
+- Title:   A JavaScript Library Just to Check If a Number Is Negative
+- Caption: Chris remembers the joke library that mocked how developers pull in a dependency for everything. Full episode: https://youtu.be/mTf4gX1Zt78
+- Tags:    #shorts #programming #javascript
