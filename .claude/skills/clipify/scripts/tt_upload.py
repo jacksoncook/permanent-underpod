@@ -109,8 +109,8 @@ def run(manifest_path, dry, headful, max_uploads, cdp=None, pause=0.0):
             username = check_login(page, manifest.get("account"))
             for n, (it, when) in enumerate(plan):
                 if n and pause:
-                    nap = random.uniform(pause, 2 * pause)
-                    print(f"{stamp()} pausing {nap:.0f}s before the next item"); time.sleep(nap)
+                    gap = random.uniform(pause, 2 * pause)
+                    print(f"{stamp()} pausing {gap:.0f}s before the next item"); time.sleep(gap)
                 path = os.path.abspath(it["file"])
                 if not os.path.exists(path):
                     raise FileNotFoundError(path)

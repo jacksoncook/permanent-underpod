@@ -200,3 +200,19 @@ Captions = YouTube hook + sentence + "Full episode: Underpod." + dropdown-picked
 | 2026-11-28 19:00 | `ep24/short1-new-router` | https://www.tiktok.com/@underpodpodcast/video/7710169663895768342 |
 | 2026-11-28 21:00 | `ep24/short9-10000-claudes` | https://www.tiktok.com/@underpodpodcast/video/7710170948988603670 |
 | 2026-11-29 19:00 | `ep24/short11-curry-math` | https://www.tiktok.com/@underpodpodcast/video/7710172590286982422 |
+
+## Ep 25 batch (scheduled 2026-11-30, doubles — 13 clips)
+
+| Date (ET) | Clip | URL |
+|---|---|---|
+| 2026-12-01 19:00 | `ep25/short10-600-flight` | https://www.tiktok.com/@underpodpodcast/video/7714074516023954710 |
+| 2026-12-01 21:00 | `ep25/short1-turkey-trash` | https://www.tiktok.com/@underpodpodcast/video/7714076178423893270 |
+| 2026-12-02 19:00 | `ep25/short7-browser-garbage` | https://www.tiktok.com/@underpodpodcast/video/7714077813145652502 |
+| 2026-12-02 21:00 | `ep25/short2-million-times` | https://www.tiktok.com/@underpodpodcast/video/7714079617014844694 |
+| 2026-12-03 19:00 | `ep25/short13-perp-arc` | https://www.tiktok.com/@underpodpodcast/video/7714081020030569750 |
+| 2026-12-03 21:00 | `ep25/short9-captcha` | https://www.tiktok.com/@underpodpodcast/video/7714082992947252502 |
+| 2026-12-04 19:00 | `ep25/short12-tiny-computer` | https://www.tiktok.com/@underpodpodcast/video/7714084418876427542 |
+| 2026-12-04 21:00 | `ep25/short3-super-hacked` | https://www.tiktok.com/@underpodpodcast/video/7714086662669618454 |
+| 2026-12-05 19:00 | `ep25/short11-bad-takes` | https://www.tiktok.com/@underpodpodcast/video/7714088024983817494 |
+| 2026-12-05 21:00 | `ep25/short5-heat-your-home` | https://www.tiktok.com/@underpodpodcast/video/7714089509494852886 |
+| 2026-12-06 19:00 | `ep25/short6-barely-know-llms` | https://www.tiktok.com/@underpodpodcast/video/7714091201007226134 |
