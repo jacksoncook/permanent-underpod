@@ -4,16 +4,15 @@
 **Panel: Jackson (AI / Bitcoin products) · Chris (stablecoins / security) · Tyler (Bitcoin / Lightning, back this week)**
 **Conflicts of interest: OpenAI and Chainalysis stay off, including as asides. Where they could slip in: the eight-company statement backing the NSA (say "eight big tech firms"), a footnote in the cryptographers' review (say "an AI lab"), and any "which coding tool" tangent in Tyler's story. No employer names.**
 **Third episode of the four-week test (Ep 24–27): "a named victim and a number." Welcome ≤40 s, the lead straight after, perp in the back half.**
-**Four topics from Jackson (Dec 3): the NSA quantum move, Ark and Cashu, AI food photos on menus, Tyler's Gemini ban. Agentic commerce is the standing topic. USD1 added from the news sweep (proposed; cut it if the slate runs long). Everything else is prepared bench.**
-**Debt: Ep 25's end card promised a witness encryption deep dive with Tyler. It is on the bench, not the slate. Either pay it in two minutes inside L or say on tape that it moves to Ep 27.**
+**Four topics from Jackson (Dec 3): the NSA quantum move, Ark and Cashu, AI food photos on menus, Tyler's Gemini ban. Witness encryption added (Jackson, Dec 3): Ep 25's end card promised it with Tyler's return. Agentic commerce is the standing topic. Everything else is prepared bench, USD1 first.**
 
 > **1. The NSA says change the locks now, and won't say why (lead).** Dec 2: an advisory telling national security systems to "immediately accelerate" the move to new cryptography. The trigger is not a quantum computer. AI companies privately told the government about discoveries. About 6 million bitcoin sit behind keys that are already public.
 > **2. Tyler got banned from Gemini.** Tyler tells it. Same week, a developer lost his whole Google account, hit 5 million views, and Google rewrote its coding tool's rules.
 > **3. Bacon floating in cola.** A delivery app made the menu photos itself. Scampi came out as sushi. Pennsylvania starts fining misleading AI ads on Dec 21.
-> **4. USD1: 94 cents.** A top-five dollar stablecoin lost six cents on a Saturday. On Tuesday the bank regulator told Congress he'd look into it.
-> **5. Ark and Cashu (layer-2 series, entry four).** Sixty days since an Ark operator lost 0.75 BTC, still no postmortem. One keeps your exit. The other keeps your privacy and holds all the money.
+> **4. Ark and Cashu (layer-2 series, entry four).** Sixty days since an Ark operator lost 0.75 BTC, still no postmortem. One keeps your exit. The other keeps your privacy and holds all the money.
+> **5. Witness encryption (Praxis), the Ep 25 promise.** Chainflip named the library that leaked its key shares. Praxis says: no keys at all, in 7.88 GB instead of a hundred billion. Twelve days old, paper only, and not quantum-safe.
 > **6. Agentic commerce.** Wells Fargo, in capitals: your AI agent is "AT YOUR OWN RISK." Visa's test: agents failed 43% of shopping runs.
-> **Ceiling 52 minutes.** Slate runs ~47. If it runs long, U drops first, then D goes to 2 minutes.
+> **Ceiling 52 minutes.** Slate runs ~48. If it runs long, M goes to 3 minutes, then D to 2.
 
 ## Title candidates (pick before the edit; packaging is a launch-day gate)
 
@@ -31,14 +30,14 @@
 | G | Tyler got banned from Gemini | Tyler, grilled by Jackson and Chris | "The government got a warning. Tyler didn't. Tyler, what did you do?" | 7 |
 | F | Perp of Fortune + the Bitcoin flip | Robot | "Last time the dumbest robot made us thirty-nine cents and a coin flip took twenty-five dollars." | 4 |
 | M | AI food photos on menus | Jackson | "A bakery in Northern Ireland sells breakfast sandwiches. The app showed bacon and eggs floating in a pint of cola." | 5 |
-| U | USD1: the six-cent Saturday | Chris | "The fifth-biggest dollar stablecoin spent Saturday worth 94 cents." | 5 |
 | L | Layer-2 series, entry four: Ark and Cashu | Tyler | "Sixty days ago an Ark operator lost 0.75 bitcoin. There's still no postmortem." | 8 |
+| W | Witness encryption (Praxis) | Tyler explains, Jackson sets up | "Last week a hacker took a vault by collecting pieces of the key. What if there were no key at all?" | 7 |
 | D | Agentic commerce: at your own risk | Chris | "If your AI agent blows your rent money, Wells Fargo's new terms say that's on you. In capital letters." | 4 |
 | Z | Close | All | Perp final, one prediction each | 2 |
 
-- Cold open ≤45 s. Candidates: "it won't say what somebody found," Tyler's first line about the ban, "bacon floating in a pint of cola," "worth 94 cents," "AT YOUR OWN RISK," the perp reveal.
+- Cold open ≤45 s. Candidates: "it won't say what somebody found," Tyler's first line about the ban, "bacon floating in a pint of cola," "what if there were no key at all," "AT YOUR OWN RISK," the perp reveal.
 - Q hands to G on one line: "the government got a warning before the locks changed. Tyler didn't."
-- The perp reveal lands at ~18:30, straight after G. L hands to D: Wavelength is pitched at AI agents.
+- The perp reveal lands at ~18:30, straight after G. L hands to W on the operator losses. W hands to D: "a safe with no key is years out; your agent has your bank login today."
 - Edit note: Tyler is back, so the stored like-sub bite goes in at ~2 min and at the end.
 
 ## Intros in Jackson's voice (one per segment; riff, don't read)
@@ -67,13 +66,13 @@
 
 > Okay, lighter one. You're hungry. You open the app. And there's a picture of the breakfast sandwich. Except it's bacon and eggs floating in a glass of cola. That's real. Just Eat had an AI making the menu photos. Scampi came out as sushi. A jacket potato came out as a coat. They said sorry and paused it. And in a couple weeks Pennsylvania starts fining people for this. Boys: would you order from the AI picture?
 
-**U, USD1**
-
-> Stablecoin corner. Chris. There's a dollar stablecoin called USD1. Top five. On Saturday it was worth ninety-four cents. By Tuesday the head bank regulator is in front of Congress saying, yeah, we're going to look into that six-cent loss of peg. And the stablecoin law kicks in in January. Chris, the reserves were there on paper. So how does a dollar lose six cents?
-
 **L, Ark and Cashu**
 
 > Tyler. Layer-two series, entry four, and it's a two-for-one. Ark and Cashu. Both get you instant bitcoin on your phone with no Lightning channel. One of them, you can always leave, and the operator sees everything. The other one, nobody sees anything, and the operator holds all the money. And sixty days ago an Ark operator lost three quarters of a bitcoin and still hasn't told us how. Let it flow like water.
+
+**W, witness encryption**
+
+> Tyler, stay right there. We owe the people one. Last week: Chainflip. The key's chopped into pieces, a guy joins as a validator and collects the pieces. Twelve point six million. Same weekend a paper drops that says: what if there's no key at all? A safe that opens for whoever brings the right proof. It's called witness encryption, the idea's from 2013, and it used to need a hundred billion gigabytes. They say they got it to eight. Is it real?
 
 **D, agentic commerce**
 
@@ -81,7 +80,7 @@
 
 **Z, close**
 
-> That's the pod. The NSA changed the locks, Google changed Tyler's, and a potato became a coat. Nobody watches till the end, but if you did: like, subscribe, and don't reuse a bitcoin address. Say your farewells, boys.
+> That's the pod. The NSA changed the locks, Google changed Tyler's, a potato became a coat, and there's a safe with no key. Nobody watches till the end, but if you did: like, subscribe, and don't reuse a bitcoin address. Say your farewells, boys.
 
 ### Q — LEAD: the NSA says hurry, and won't say why (Jackson sets up, Tyler + Chris; ≤10 min)
 
@@ -211,23 +210,6 @@
 
 **Clip question:** "You order a breakfast sandwich. The app's AI shows bacon and eggs floating in a glass of cola. Who's on the hook?"
 
-### U — USD1: the six-cent Saturday (Chris, ≤5 min) — proposed, first to cut
-
-- **Sat Nov 28.** USD1 hit a low near $0.94, then recovered to about $0.999.
-- **Tue Dec 1, under oath.** Comptroller Jonathan Gould to House Financial Services: "that is something that we would plan to look into, to understand better what the facts were around that six-cent loss of peg." He didn't name the issuer. [Decrypt](https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress)
-- **Who issues it.** BitGo Bank & Trust, a federally chartered trust bank, for World Liberty under a white-label deal. World Liberty's own charter has conditional approval and is still pending.
-- **The backdrop.** In April about 5B of World Liberty's own token was pledged on Dolomite, a lending market co-founded by a World Liberty advisor, to borrow $75M in stablecoins. That token fell by more than half over the weekend. Dec 1, World Liberty: "We fully repaid all debt secured by WLFI and withdrew all WLFI collateral from Dolomite."
-- **The paper.** The Oct 31 attestation showed $3.88B of reserves against $3.85B of tokens. Supply has since dropped to about 2.42B.
-- **The clock.** The stablecoin law takes effect Jan 18, 45 days after we record. A Fed governor told the same committee the Fed's rules may not be final by then (search summary).
-- **Chris's question to answer:** full reserves on paper and a six-cent gap in the market. Where did the six cents go?
-- **Debate:**
-  1. **Chris:** if a depeg can come from the sponsor's other token and not the reserves, what does a reserve law protect?
-  2. **Tyler:** is a stablecoin only as good as the worst loan somebody took against its sponsor?
-  3. **Jackson:** a regulator says "we'll look into it" 45 days before the law starts. What should the first exam ask?
-- **Do NOT say:** the Dolomite loan caused the depeg (alleged, not shown); reserves were short; the "$91M stuck" figure (one weak source); who owns or backs the issuer beyond the above; anything about the politics of the sponsor. Stick to the peg, the regulator and the date.
-
-**Clip question:** "A dollar stablecoin with full reserves traded at 94 cents on a Saturday. How?"
-
 ### L — Layer-2 series, entry four: Ark and Cashu (Tyler, ≤8 min)
 
 **Why together:** both give you instant bitcoin payments without opening a Lightning channel. Ark keeps your exit. Cashu gives it up and buys privacy. Start on the loss, then explain. Record each 90-second explainer as a clean standalone take. This rewrites the Ep 24 segment; five of its lines went stale.
@@ -250,17 +232,64 @@
 | Worst 2026 event found | Second: 0.75 BTC of operator money. | None with a number. |
 
 - **Series status lines.** Liquid: no blog post since Oct 20; nothing says federation peg-outs reopened. Utexo's USDT on Bitcoin missed Nov 28 and its docs still say "Bitcoin mainnet is not available yet." Lightning and Core were not quiet: crash bugs fixed in Eclair and Core Lightning, a block-stall bug in Bitcoin Core, fund-safety fixes in LDK; no funds reported lost. [Optech #433](https://bitcoinops.org/en/newsletters/2026/11/27/)
-- **Ep 25 follow-up, 30 seconds: Chainflip named the library.** Part 2, Nov 27: a use-after-free bug in libzmq, a messaging library on every validator. It says its contracts and threshold signatures were not broken. Still paused. A recovery fund is proposed with no size and nothing paid. It wants to whitelist validators: "decentralised but add a permissioned layer." [Chainflip, Part 2](https://chainflip.io/blog/incident-report-vault-exploit-21-november-2026-part-2)
-- **The witness encryption debt (pick one).** Two minutes here from Ep 25's guide (the safe with a puzzle on the door; 7.88 GB; paper only), or say it moves to Ep 27. Status: no attack and no outside review; one independent prototype; others still call the performance numbers unverified.
 - **Grades:** Tyler picks two letters. Ranked against Spark (Ep 17), Lightning (Ep 19), Liquid (Ep 23). Is Cashu a layer two at all? Its own developers call it custodial ecash. Tyler rules.
 - **Tie to Q:** every Ark exit and every Cashu token rests on the same 256-bit curve.
 - **Debate:**
   1. **Tyler:** Ark passes the exit test only if your phone wakes up before the coin expires. Pass, pass-minus, or fail?
   2. **Chris:** this fall the money was lost in operator software, not in the cryptography: Chainflip, Liquid, Second. Is one hackable mint more or less dangerous than a set of validators? And what would you require: a postmortem inside 60 days, proof of reserves, both?
   3. **Jackson:** Wavelength is pitched at AI agents, capped and auto-refreshing. Cashu tokens fit an agent paying per call, but the mint holds everything. Which wallet do you hand an agent?
-- **Do NOT say:** Second published a postmortem; Second or Bark users lost funds; Wavelength is invite-only, raised its cap, supports stablecoins, or is a full Ark (Optech says "Ark-like"); Spark is an Ark; Arkade left beta or has any user count; Cashu is non-custodial or trustless; the mint can see your payments (it can't link them; it does hold the money); a mint rugged users this year; enclave mints are live; BitNotes is on iPhone; Turbo UNIT is on mainnet; Liquid peg-outs reopened; Utexo launched; Chainflip's signatures were broken, users were repaid, or it ran an old library version (undisclosed); Praxis was broken or peer-reviewed; a dollar value for the 0.75 BTC.
+- **Hand-off to W:** "Second, Liquid, Chainflip: this fall the money was lost wherever someone held a key. What if nobody did?"
+- **Do NOT say:** Second published a postmortem; Second or Bark users lost funds; Wavelength is invite-only, raised its cap, supports stablecoins, or is a full Ark (Optech says "Ark-like"); Spark is an Ark; Arkade left beta or has any user count; Cashu is non-custodial or trustless; the mint can see your payments (it can't link them; it does hold the money); a mint rugged users this year; enclave mints are live; BitNotes is on iPhone; Turbo UNIT is on mainnet; Liquid peg-outs reopened; Utexo launched; a dollar value for the 0.75 BTC.
 
 **Clip question:** "Two ways to hold bitcoin on your phone. In one you can always leave, and the operator sees everything. In the other nobody sees anything, and the operator holds all the money. Which do you pick?"
+
+### W — Witness encryption and Praxis (Tyler explains, ≤7 min)
+
+**Shape:** Chainflip's Part 2 as the stakes (1 min) · what witness encryption is (2 min) · what Praxis claims and the catches (3 min) · the grade (1 min). Record the 75-second explainer as a clean standalone take. The full write-up is Ep 25's segment W; this is the trimmed version with twelve days of updates.
+
+- **The stakes: Chainflip named the library.** Part 2, Nov 27: a use-after-free bug in libzmq, a messaging library on every validator. The attacker registered as a validator, ran code on the others, copied enough key shares and signed alone. Chainflip says its contracts and threshold signatures were not broken. Still paused. A recovery fund is proposed with no size and nothing paid. It wants to whitelist validators: "decentralised but add a permissioned layer." [Chainflip, Part 2](https://chainflip.io/blog/incident-report-vault-exploit-21-november-2026-part-2)
+
+**Read this (Tyler or Jackson), about 75 seconds:**
+
+> Normal encryption locks a message to a person. You need their key.
+>
+> Witness encryption locks a message to a question. Anyone who shows up with a valid answer can open it. Nobody holds a key. The person who locked it doesn't even need to know the answer.
+>
+> Picture a safe with a puzzle printed on the door. Bring a correct solution and it opens. There's no locksmith, no spare key, nobody to phish.
+>
+> Now make the puzzle "prove this bitcoin was burned on the other chain." Bring the proof, and the key to the bitcoin drops out. No committee signs. No validator holds a share.
+>
+> The idea is from 2013. The problem was size. The best general version, by its own authors' math, needed over a hundred billion gigabytes.
+>
+> Two weeks ago a paper called Praxis said: 7.88 gigabytes.
+
+- **Who.** David Tse, Nikhil Vanjani and Psi Vesely, posted Nov 21–23. Tse is at Stanford and Byzantine Research; **Byzantine Research is the company behind Babylon, the Bitcoin staking protocol, and Tse co-founded it.** Headlines say "Stanford." Say both. [ePrint 2026/2971](https://eprint.iacr.org/2026/2971)
+- **What.** Witness encryption for any statement a Groth16 proof can check, 7.88 GiB at 100-bit security, with machine-checked Lean 4 proofs of the reduction.
+- **Twelve days on (checked Dec 3).** No attack, no break, no revision to the paper, no code from the authors. One independent prototype appeared Nov 24. Two outside teams looking at it still call the performance numbers the authors' own claims and say peer review isn't done. The rival team's "we were first" dispute is unsettled. [prototype](https://github.com/redstar-systems/praxis-demo) · [Midnight's assessment](https://github.com/midnightntwrk/midnight-zk/issues/690)
+- **The catches, pick three.**
+  - It needs a trusted setup. Whoever keeps the leftover secret opens everything.
+  - Whoever builds the lock held the bitcoin key, and it has to be provably forgotten.
+  - 8 GB doesn't fit on chain. Someone hosts the file. No file, no exit.
+  - You can't patch a published lock. A bug on the other chain opens every lock tied to it.
+  - **Not quantum-safe.** The curve it uses is on the wrong side of this week's NSA list. That's the tie to Q.
+
+| System | You trust |
+|---|---|
+| Threshold validators (Chainflip) | That nobody collects the shares |
+| Federation (Liquid) | A majority of named signers |
+| Ark | The operator for liveness; you keep an exit |
+| Cashu | The mint, completely |
+| Witness encryption | The math, the setup ceremony, the circuit, and a file host |
+
+- **The grade (Tyler).** Proposed: provisional pass, three asterisks, incomplete until someone ships. Ranked against today's two.
+- **Callbacks:** Ep 25 11:41 (Chainflip) and the end-card promise; Q, today.
+- **Debate:**
+  1. **Tyler:** Praxis bridges or a covenant soft fork. Pick one.
+  2. **Chris:** would you put $100M of stablecoin collateral behind a twelve-day-old paper? What's your bar?
+  3. **Jackson:** the NSA says get off small curves and this is built on one. Is it obsolete before it ships?
+- **Do NOT say:** "Praxies"; "Stanford's paper" without Byzantine Research and Babylon; trustless bridges are here or shipped; "the first practical witness encryption" (say "first claimed practical for any statement"); "proven secure" (proven in idealized models); quantum-safe; "no trust at all"; "8 GB on chain"; "takes seconds" as verified; the 110 billion figure as independent; that Praxis was broken or peer-reviewed; Chainflip's signatures were broken, users were repaid, or it ran an old library version (undisclosed); the AI vendor credited on the paper Praxis builds on.
+
+**Clip question:** "What if you could lock bitcoin in a safe that has no key, and it opens for whoever brings the right proof?"
 
 ### D — Agentic commerce: at your own risk (Chris, ≤4 min)
 
@@ -283,7 +312,26 @@
 
 ## Prepared bench (each opens on the victim)
 
-Pull in this order if a block runs short.
+Pull in this order if a block runs short. U is written up in full so Chris has a stablecoin block ready.
+
+### U — USD1: the six-cent Saturday (Chris, ≤5 min) — first off the bench
+
+- **Sat Nov 28.** USD1 hit a low near $0.94, then recovered to about $0.999.
+- **Tue Dec 1, under oath.** Comptroller Jonathan Gould to House Financial Services: "that is something that we would plan to look into, to understand better what the facts were around that six-cent loss of peg." He didn't name the issuer. [Decrypt](https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress)
+- **Who issues it.** BitGo Bank & Trust, a federally chartered trust bank, for World Liberty under a white-label deal. World Liberty's own charter has conditional approval and is still pending.
+- **The backdrop.** In April about 5B of World Liberty's own token was pledged on Dolomite, a lending market co-founded by a World Liberty advisor, to borrow $75M in stablecoins. That token fell by more than half over the weekend. Dec 1, World Liberty: "We fully repaid all debt secured by WLFI and withdrew all WLFI collateral from Dolomite."
+- **The paper.** The Oct 31 attestation showed $3.88B of reserves against $3.85B of tokens. Supply has since dropped to about 2.42B.
+- **The clock.** The stablecoin law takes effect Jan 18, 45 days after we record. A Fed governor told the same committee the Fed's rules may not be final by then (search summary).
+- **Chris's question to answer:** full reserves on paper and a six-cent gap in the market. Where did the six cents go?
+- **Debate:**
+  1. **Chris:** if a depeg can come from the sponsor's other token and not the reserves, what does a reserve law protect?
+  2. **Tyler:** is a stablecoin only as good as the worst loan somebody took against its sponsor?
+  3. **Jackson:** a regulator says "we'll look into it" 45 days before the law starts. What should the first exam ask?
+- **Do NOT say:** the Dolomite loan caused the depeg (alleged, not shown); reserves were short; the "$91M stuck" figure (one weak source); who owns or backs the issuer beyond the above; anything about the politics of the sponsor. Stick to the peg, the regulator and the date.
+
+**Clip question:** "A dollar stablecoin with full reserves traded at 94 cents on a Saturday. How?"
+
+**More, in order:**
 
 - **ApeChain: one APE became 268 million.** Dec 2. Yuga's VP of blockchain: "From 1 ape to 268M ape in 28 rounds, all within a single transaction." A bug in the chain's own yield code doubled a balance each round. About 138M real APE was bridged out and sold; the chain is paused and about 130M is frozen. "This was not a bug within the token or the bridge contracts, but the chain itself." Tyler's block. Do not give the dollar loss as settled (two estimates), blame the bridge, or talk about the token's price. [Decrypt](https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape)
 - **Nvidia (Ep 23 follow-up).** Huang testified to Senate Banking on Dec 3. He denied selling to anyone Nvidia believed would divert chips to China and admitted one case: "a system maker who had employees that work to divert some computer systems." Sen. Kennedy: "What was the first clue, Sherlock?" Lutnick testifies Dec 17. The hearing was still running when we checked; no outcome. [CNBC](https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html)
@@ -292,14 +340,13 @@ Pull in this order if a block runs short.
 - **Sky (Ep 25 bench follow-up).** The savings pool is unfrozen after a Galaxy-led group bought about 3.23B SKY for $103M on Nov 30. Rune Christensen resigned as foundation director Dec 3 and stays as an advisor; no reason given. Don't repeat "still owes 77M." [The Block](https://www.theblock.co/news/defi/2026-12-03-sky-co-founder-rune-christensen-resigns-from-foundation-board-stays-on-advisor-449690)
 - **The fee bump that pays the thief.** Dec 1: the Litecoin Foundation warned that old Electrum-LTC wallets are being robbed. A malicious server shows a fake stuck payment; you hit "Bump Fee" and sign the attacker's transaction. The same bug was fixed in Bitcoin's Electrum 4.8.3 about five weeks ago. No loss total. Search summaries only. [TFTC](https://www.tftc.io/electrum-malicious-servers-fee-bump-attack)
 - **Hydration.** Dec 3: a hundredth of a fake S&P token priced at $2B on a spoofed price message, 19 loans in about 90 seconds, about $2.23M gone. Root cause is one security firm's read, unconfirmed. [Crypto Times](https://www.cryptotimes.io/2026/12/03/hydration-exploit-fake-wormhole-price-feed-lets-hacker-drain-2-23m-in-eth/)
-- **Witness encryption (Ep 25's unrecorded W).** Use that write-up as is. Updates: no attack, no outside review, one independent prototype (Nov 24), no code from the authors.
 - **Ep 25 follow-ups.** OpenRouter: nothing new since Nov 24, no lawsuits, no user counts. The Binance freeze: a reported agreement in principle at the Dec 1 hearing, terms unconfirmed; a related Arbitrum vote closes Dec 4.
 - **Gossip corner (unconfirmed, label it).** F5 is reported to be in talks to buy Zenity, an AI-agent security startup, for about $1B. Neither company has confirmed.
 - **Upcoming:** Fed Dec 9 · Anthropic lockup step Dec 15 · Lutnick at the Senate Dec 17 · Pennsylvania's AI ad law Dec 21 · Korean exchanges rule on SKY Dec 21–24 · new NSA purchase rule Jan 1 · stablecoin law Jan 18.
 
 ## Evergreen bench
 
-- **Layer-2 series:** Spark (Ep 17) · Lightning (Ep 19) · Liquid (Ep 23) · **Ark and Cashu (Ep 26)** · next: witness encryption if it isn't paid here, then RGB when Utexo ships.
+- **Layer-2 series:** Spark (Ep 17) · Lightning (Ep 19) · Liquid (Ep 23) · **Ark and Cashu (Ep 26)** · **witness encryption (Ep 26, a bridge primitive, same test)** · next: RGB when Utexo ships.
 - **Secure enclaves:** retired until mid-December. One line allowed in L (enclave mints).
 - **Open vs. closed weights:** paid in Q, debate 3 (labs sitting on crypto findings). Needs a new peg after this airs.
 - **Agentic commerce:** standing. Aired in Ep 25 (31:31–38:44) after seven unaired weeks.
@@ -307,17 +354,18 @@ Pull in this order if a block runs short.
 ## Host pre-read / before recording
 
 - **Everyone (10 min):** the [joint statement](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities), [Valsorda's post](https://words.filippo.io/nsa-advisory/), the [Just Eat piece](https://www.thejournal.ie/justeat-ai-pictures-takeaway-mistakes-7198965-Oct2026/).
-- **Jackson:** rehearse the Q script twice; pick the cold-open beats and the title; decide U in or out; decide whether witness encryption is paid in L or moved to Ep 27.
+- **Jackson:** rehearse the Q script twice; pick the cold-open beats and the title; decide whether U comes off the bench.
 - **Chris:** read the Decrypt piece on USD1 and have an answer for "where did the six cents go"; check Wells Fargo's section 15 text yourself (we read it through search excerpts); check for a Chainflip recovery-fund size.
-- **Tyler:** bring the Gemini notice and the facts list in G; rehearse the Ark and Cashu explainers to 90 seconds each; pick two grades; have a position on freeze versus voluntary for Q; check Optech's Dec 4 issue (not out when we checked).
+- **Tyler:** bring the Gemini notice and the facts list in G; rehearse the Ark and Cashu explainers to 90 seconds each and the witness encryption one to 75; reread Ep 25's W catches list; pick three grades; have a position on freeze versus voluntary for Q; check Optech's Dec 4 issue (not out when we checked).
 - **Whoever runs the perp:** confirm `xyz:ANT` and its leverage cap, place the flip in a market that resolves before the close, confirm the dashboard share.
 - **Unverified, check before quoting:**
   - Q: every NSA advisory quote (via press; the NSA pages blocked us); the Jan 1 and 2030 dates (press); Back's and Lopp's quotes (press quoting X); the 6.26M breakdown (syndicated thread); BIP-360 and BIP-361 details (search summaries); the Cloudflare CEO's remarks (single outlet).
   - G: Noah's and Pichai's posts (via press); the exact date text unlocks widened; the Anthropic comparison (blogs).
   - M: the cola, coat and tiger-cub examples (search summaries); the DoorDash and Deliveroo rules (a vendor's blog quoting help pages); whether Pennsylvania's law kept a "knowing" standard.
   - U: the $0.94 low and supply figures (press); the Fed governor's timing remark (search summary).
-  - L: Second's "no user funds" line (its X thread, via search); Arkade's expiry window; Chainflip's loss total (press; Part 2 gives none).
+  - L: Second's "no user funds" line (its X thread, via search); Arkade's expiry window.
+  - W: Praxis's size and timing numbers (authors' claims, not reproduced); the 110-billion-GiB baseline; Chainflip's loss total (press; Part 2 gives none).
   - D: Wells Fargo's wording (search excerpts of the primary page); the Visa benchmark split (press); the x402 day figure (press citing a tracker).
   - Bench: everything on ApeChain's dollar loss, Hydration, Electrum-LTC and the F5 rumor.
 - **Fact guardrails:** no BTC price or ETF numbers anywhere, including Q and the perp wrap; no OpenAI, no Chainalysis; no employer names; no buy or sell calls; the NSA did not say bitcoin is broken; nobody has shown an RSA break; don't guess at Tyler's ban.
-- **Close:** perp and flip result, one prediction each. Tease only what a host claims: witness encryption, whatever the labs disclose next, Pennsylvania's Dec 21 start, Lutnick on Dec 17.
+- **Close:** perp and flip result, one prediction each. Tease only what a host claims: the first outside review of Praxis, whatever the labs disclose next, Pennsylvania's Dec 21 start, Lutnick on Dec 17.
