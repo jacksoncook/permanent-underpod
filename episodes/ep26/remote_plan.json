@@ -1,0 +1,962 @@
+{
+ "blocks": [
+  {
+   "id": "COLD_D",
+   "m0": 2309.55,
+   "m1": 2319.28,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": []
+  },
+  {
+   "id": "COLD_A",
+   "m0": 1095.03,
+   "m1": 1108.2,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": [
+    [
+     "chris",
+     1092.0,
+     1100.3
+    ],
+    [
+     "jackson",
+     1092.0,
+     1094.5
+    ]
+   ]
+  },
+  {
+   "id": "COLD_B",
+   "m0": 2652.82,
+   "m1": 2660.9,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": []
+  },
+  {
+   "id": "COLD_C",
+   "m0": 3155.45,
+   "m1": 3180.1,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": [
+    [
+     "tyler",
+     3177.72,
+     3180.3
+    ]
+   ]
+  },
+  {
+   "id": "CARD_TITLE",
+   "card": "card_title.mov"
+  },
+  {
+   "id": "INTRO_A",
+   "m0": 1.4,
+   "m1": 43.05,
+   "hard_m1": true
+  },
+  {
+   "id": "INTRO_B",
+   "m0": 52.4,
+   "m1": 58.67,
+   "hard_m0": true
+  },
+  {
+   "id": "BITE1",
+   "insert": "/Users/jcook/Personal/permanent-underpod/media/brand/likesub/likesub-bite-short.mp4"
+  },
+  {
+   "id": "NSA_A",
+   "m0": 60.17,
+   "m1": 128.61
+  },
+  {
+   "id": "NSA_B",
+   "m0": 155.68,
+   "m1": 575.05,
+   "hard_m0": true,
+   "hard_m1": true
+  },
+  {
+   "id": "PERP",
+   "m0": 2271.7,
+   "m1": 2419.45
+  },
+  {
+   "id": "BTC_A",
+   "m0": 615.7,
+   "m1": 639.13
+  },
+  {
+   "id": "BTC_B",
+   "m0": 705.3,
+   "m1": 1245.2
+  },
+  {
+   "id": "PQ",
+   "m0": 1293.5,
+   "m1": 1409.9
+  },
+  {
+   "id": "POLL",
+   "m0": 1413.6,
+   "m1": 1800.87,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": [
+    [
+     "jackson",
+     1413.0,
+     1415.4
+    ]
+   ]
+  },
+  {
+   "id": "WHITE_A",
+   "m0": 1942.25,
+   "m1": 2098.55,
+   "hard_m1": true
+  },
+  {
+   "id": "WHITE_B",
+   "m0": 2194.83,
+   "m1": 2257.6,
+   "hard_m0": true
+  },
+  {
+   "id": "GEM_A",
+   "m0": 2420.8,
+   "m1": 2775.4
+  },
+  {
+   "id": "GEM_B",
+   "m0": 2819.2,
+   "m1": 2868.35,
+   "hard_m0": true
+  },
+  {
+   "id": "GEM_C",
+   "m0": 2874.38,
+   "m1": 2950.66,
+   "hard_m1": true
+  },
+  {
+   "id": "GEM_D",
+   "m0": 2958.05,
+   "m1": 3087.55,
+   "hard_m0": true
+  },
+  {
+   "id": "ENCL",
+   "m0": 3127.19,
+   "m1": 3521.0,
+   "hard_m0": true
+  },
+  {
+   "id": "ETH",
+   "m0": 3741.0,
+   "m1": 3757.25
+  },
+  {
+   "id": "BET",
+   "m0": 3797.95,
+   "m1": 4039.9,
+   "hard_m0": true,
+   "mute": [
+    [
+     "chris",
+     3797.5,
+     3799.0
+    ],
+    [
+     "tyler",
+     3797.5,
+     3799.0
+    ]
+   ]
+  },
+  {
+   "id": "BITE2",
+   "insert": "/Users/jcook/Personal/permanent-underpod/media/brand/likesub/likesub-bite-full.mp4"
+  },
+  {
+   "id": "CARD_END",
+   "card": "card_end.mov"
+  }
+ ],
+ "protect": [
+  [
+   2309.55,
+   2319.28
+  ],
+  [
+   1095.03,
+   1108.2
+  ],
+  [
+   2652.82,
+   2660.9
+  ],
+  [
+   3155.45,
+   3180.1
+  ],
+  [
+   1.4,
+   12.0
+  ],
+  [
+   2341.0,
+   2351.0
+  ],
+  [
+   4028.0,
+   4040.0
+  ]
+ ],
+ "force_shots": [
+  {
+   "m0": 2309.55,
+   "m1": 2319.28,
+   "type": "solo",
+   "people": [
+    "chris"
+   ]
+  },
+  {
+   "m0": 1095.03,
+   "m1": 1106.2,
+   "type": "solo",
+   "people": [
+    "tyler"
+   ]
+  },
+  {
+   "m0": 2652.82,
+   "m1": 2660.9,
+   "type": "solo",
+   "people": [
+    "tyler"
+   ]
+  },
+  {
+   "m0": 3155.45,
+   "m1": 3168.0,
+   "type": "solo",
+   "people": [
+    "tyler"
+   ]
+  },
+  {
+   "m0": 3168.0,
+   "m1": 3180.1,
+   "type": "duo",
+   "people": [
+    "tyler",
+    "chris"
+   ]
+  },
+  {
+   "m0": 1.4,
+   "m1": 8.0,
+   "type": "solo",
+   "people": [
+    "jackson"
+   ]
+  },
+  {
+   "m0": 1413.6,
+   "m1": 1419.0,
+   "type": "solo",
+   "people": [
+    "tyler"
+   ]
+  },
+  {
+   "m0": 4029.5,
+   "m1": 4039.9,
+   "type": "trio"
+  }
+ ],
+ "face_cx": {
+  "jackson": 680,
+  "chris": 560,
+  "tyler": 800
+ },
+ "panel_order": [
+  "jackson",
+  "chris",
+  "tyler"
+ ],
+ "params": {
+  "idle_gain": 0.12,
+  "group_thresh": 0.25,
+  "group_hold": 1.0,
+  "react_thresh": 0.6,
+  "min_shot": 3.0,
+  "gain_target": 0.022,
+  "dead_air_min": 1.2,
+  "dead_air_keep": 0.4,
+  "dead_air_net": 0.6
+ },
+ "gain_spans": {
+  "jackson": [
+   [
+    16,
+    42
+   ],
+   [
+    1131,
+    1158
+   ],
+   [
+    2278,
+    2300
+   ],
+   [
+    3000,
+    3018
+   ]
+  ],
+  "chris": [
+   [
+    74,
+    120
+   ],
+   [
+    396,
+    430
+   ],
+   [
+    1990,
+    2040
+   ],
+   [
+    2330,
+    2370
+   ]
+  ],
+  "tyler": [
+   [
+    180,
+    230
+   ],
+   [
+    720,
+    760
+   ],
+   [
+    2520,
+    2560
+   ],
+   [
+    3340,
+    3380
+   ]
+  ]
+ },
+ "pips": [
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep26/raw/Untitled_recording-chris-screen-00h_39m_02s_550ms-StreamYard.mp4",
+   "block": "PERP",
+   "m0": 2342.6,
+   "m1": 2350.5,
+   "anchor": 2342.034,
+   "mode": "full",
+   "crop": [
+    928,
+    522,
+    495,
+    125
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep26/raw/Untitled_recording-chris-screen-00h_39m_02s_550ms-StreamYard.mp4",
+   "block": "PERP",
+   "m0": 2350.5,
+   "m1": 2419.45,
+   "anchor": 2342.034,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep26/raw/Untitled_recording-chris-screen-00h_39m_02s_550ms-StreamYard.mp4",
+   "block": "BTC_A",
+   "m0": 615.7,
+   "m1": 639.13,
+   "anchor": 535.7,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep26/raw/Untitled_recording-chris-screen-00h_39m_02s_550ms-StreamYard.mp4",
+   "block": "BTC_B",
+   "m0": 705.3,
+   "m1": 1245.2,
+   "anchor": 601.87,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep26/raw/Untitled_recording-chris-screen-00h_39m_02s_550ms-StreamYard.mp4",
+   "block": "PQ",
+   "m0": 1293.5,
+   "m1": 1409.9,
+   "anchor": 650.17,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep26/raw/Untitled_recording-chris-screen-00h_39m_02s_550ms-StreamYard.mp4",
+   "block": "POLL",
+   "m0": 1413.6,
+   "m1": 1800.87,
+   "anchor": 653.8699999999998,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep26/raw/Untitled_recording-chris-screen-00h_39m_02s_550ms-StreamYard.mp4",
+   "block": "WHITE_A",
+   "m0": 1942.25,
+   "m1": 2098.55,
+   "anchor": 795.25,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep26/raw/Untitled_recording-chris-screen-00h_39m_02s_550ms-StreamYard.mp4",
+   "block": "WHITE_B",
+   "m0": 2194.83,
+   "m1": 2257.6,
+   "anchor": 891.5299999999997,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep26/raw/Untitled_recording-chris-screen-00h_39m_02s_550ms-StreamYard.mp4",
+   "block": "GEM_A",
+   "m0": 2420.8,
+   "m1": 2775.4,
+   "anchor": 2342.034,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep26/raw/Untitled_recording-chris-screen-00h_39m_02s_550ms-StreamYard.mp4",
+   "block": "GEM_B",
+   "m0": 2819.2,
+   "m1": 2868.35,
+   "anchor": 2342.034,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep26/raw/Untitled_recording-chris-screen-00h_39m_02s_550ms-StreamYard.mp4",
+   "block": "GEM_C",
+   "m0": 2874.38,
+   "m1": 2950.66,
+   "anchor": 2342.034,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep26/raw/Untitled_recording-chris-screen-00h_39m_02s_550ms-StreamYard.mp4",
+   "block": "GEM_D",
+   "m0": 2958.05,
+   "m1": 3087.55,
+   "anchor": 2342.034,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep26/raw/Untitled_recording-chris-screen-00h_39m_02s_550ms-StreamYard.mp4",
+   "block": "ENCL",
+   "m0": 3127.19,
+   "m1": 3521.0,
+   "anchor": 2342.034,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep26/raw/Untitled_recording-chris-screen-00h_39m_02s_550ms-StreamYard.mp4",
+   "block": "BET",
+   "m0": 3797.95,
+   "m1": 4039.9,
+   "anchor": 2342.034,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep26/raw/Untitled_recording-chris-screen-00h_39m_02s_550ms-StreamYard.mp4",
+   "block": "ETH",
+   "m0": 3741.0,
+   "m1": 3746.6,
+   "anchor": 2342.034,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep26/raw/Untitled_recording-chris-screen-00h_39m_02s_550ms-StreamYard.mp4",
+   "block": "ETH",
+   "m0": 3746.6,
+   "m1": 3752.3,
+   "anchor": 2342.034,
+   "mode": "full",
+   "crop": [
+    928,
+    522,
+    495,
+    125
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep26/raw/Untitled_recording-chris-screen-00h_39m_02s_550ms-StreamYard.mp4",
+   "block": "ETH",
+   "m0": 3752.3,
+   "m1": 3757.25,
+   "anchor": 2342.034,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "name": "st_coldopen",
+   "block": "COLD_D",
+   "rel": 0.0,
+   "dur": 6,
+   "kind": "st"
+  },
+  {
+   "name": "st_tease",
+   "block": "COLD_C",
+   "rel": 15.5,
+   "dur": 8,
+   "kind": "st"
+  },
+  {
+   "name": "lt_intro",
+   "block": "INTRO_A",
+   "m": 18.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_nsa",
+   "block": "NSA_A",
+   "m": 76.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_hype",
+   "block": "NSA_B",
+   "m": 174.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_lines",
+   "block": "NSA_B",
+   "m": 300.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_hints",
+   "block": "NSA_B",
+   "m": 392.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_perp",
+   "block": "PERP",
+   "m": 2279.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_btc",
+   "block": "BTC_B",
+   "m": 709.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_satoshi",
+   "block": "BTC_B",
+   "m": 858.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_harvest",
+   "block": "BTC_B",
+   "m": 1133.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_pq",
+   "block": "PQ",
+   "m": 1303.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_poll",
+   "block": "POLL",
+   "m": 1422.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_drake",
+   "block": "POLL",
+   "m": 1681.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_stable",
+   "block": "WHITE_A",
+   "m": 1985.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_gem",
+   "block": "GEM_A",
+   "m": 2424.5,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_seeds",
+   "block": "GEM_A",
+   "m": 2592.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_neon",
+   "block": "GEM_B",
+   "m": 2821.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_amzn",
+   "block": "GEM_D",
+   "m": 2995.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_encl",
+   "block": "ENCL",
+   "m": 3131.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_prax",
+   "block": "ENCL",
+   "m": 3289.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_bets",
+   "block": "BET",
+   "m": 3801.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "st_galaxy",
+   "block": "NSA_B",
+   "m": 240.0,
+   "dur": 7,
+   "kind": "st"
+  },
+  {
+   "name": "st_picker",
+   "block": "PERP",
+   "m": 2353.0,
+   "dur": 7,
+   "kind": "st2"
+  },
+  {
+   "name": "st_eight",
+   "block": "BTC_B",
+   "m": 764.0,
+   "dur": 8,
+   "kind": "st2"
+  },
+  {
+   "name": "st_cheese",
+   "block": "BTC_B",
+   "m": 1095.0,
+   "dur": 6,
+   "kind": "st2"
+  },
+  {
+   "name": "st_sigs",
+   "block": "PQ",
+   "m": 1391.0,
+   "dur": 7,
+   "kind": "st2"
+  },
+  {
+   "name": "st_forks",
+   "block": "POLL",
+   "m": 1492.0,
+   "dur": 8,
+   "kind": "st2"
+  },
+  {
+   "name": "st_white",
+   "block": "WHITE_A",
+   "m": 1948.0,
+   "dur": 7,
+   "kind": "st2"
+  },
+  {
+   "name": "st_email",
+   "block": "GEM_A",
+   "m": 2657.5,
+   "dur": 7,
+   "kind": "st2"
+  },
+  {
+   "name": "st_soul",
+   "block": "ENCL",
+   "m": 3167.0,
+   "dur": 6,
+   "kind": "st2"
+  },
+  {
+   "name": "st_gb",
+   "block": "ENCL",
+   "m": 3416.0,
+   "dur": 7,
+   "kind": "st2"
+  },
+  {
+   "name": "st_heart",
+   "block": "BET",
+   "m": 3923.0,
+   "dur": 6,
+   "kind": "st2"
+  },
+  {
+   "name": "st_won",
+   "block": "BET",
+   "m": 3993.0,
+   "dur": 8,
+   "kind": "st2"
+  }
+ ],
+ "sheet": [
+  {
+   "label": "Cold open",
+   "block": "COLD_D"
+  },
+  {
+   "label": "Title",
+   "block": "CARD_TITLE"
+  },
+  {
+   "label": "Six months of Underpod, and the NSA says hurry",
+   "block": "INTRO_A"
+  },
+  {
+   "label": "What the NSA advisory actually says",
+   "block": "NSA_A"
+  },
+  {
+   "label": "The build-up: vague posts and a galaxy-sized computer",
+   "block": "NSA_B"
+  },
+  {
+   "label": "Reading between the lines: is the break even quantum?",
+   "block": "NSA_B",
+   "m": 280.0
+  },
+  {
+   "label": "The hints: a new paper and models that refuse",
+   "block": "NSA_B",
+   "m": 386.0
+  },
+  {
+   "label": "Perp of Fortune: long Cloudflare 10×, Bitcoin down",
+   "block": "PERP"
+  },
+  {
+   "label": "What Bitcoin does now",
+   "block": "BTC_A"
+  },
+  {
+   "label": "Satoshi's coins: burn them or let them be stolen?",
+   "block": "BTC_B",
+   "m": 856.0
+  },
+  {
+   "label": "Government cheese, government Bitcoin",
+   "block": "BTC_B",
+   "m": 1072.0
+  },
+  {
+   "label": "Harvest now, decrypt later",
+   "block": "BTC_B",
+   "m": 1130.0
+  },
+  {
+   "label": "Are the new algorithms safe?",
+   "block": "PQ"
+  },
+  {
+   "label": "The poll: team burn or team let the hackers take them",
+   "block": "POLL"
+  },
+  {
+   "label": "Justin Drake apology form",
+   "block": "POLL",
+   "m": 1676.0
+  },
+  {
+   "label": "White pill: AI invents better cryptography",
+   "block": "WHITE_A"
+  },
+  {
+   "label": "Stablecoin issuers pick the winning fork",
+   "block": "WHITE_A",
+   "m": 1981.0
+  },
+  {
+   "label": "Tyler vs. Google: the warning email",
+   "block": "GEM_A"
+  },
+  {
+   "label": "Is Google's new model actually good?",
+   "block": "GEM_B"
+  },
+  {
+   "label": "Amazon's open-weight model",
+   "block": "GEM_D",
+   "m": 2992.0
+  },
+  {
+   "label": "Private inference, and Claude in a hot car",
+   "block": "ENCL"
+  },
+  {
+   "label": "Witness encryption: Praxis and the trustless bridge",
+   "block": "ENCL",
+   "m": 3285.0
+  },
+  {
+   "label": "The Bitcoin flip goes live",
+   "block": "ETH"
+  },
+  {
+   "label": "Tyler's tennis betting model",
+   "block": "BET"
+  },
+  {
+   "label": "Perp final: last week actually won",
+   "block": "BET",
+   "m": 3964.0
+  },
+  {
+   "label": "Like and subscribe",
+   "block": "BITE2"
+  },
+  {
+   "label": "End card",
+   "block": "CARD_END"
+  }
+ ]
+}

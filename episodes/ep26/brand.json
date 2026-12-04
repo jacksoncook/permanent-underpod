@@ -1,0 +1,226 @@
+{
+ "show": "UNDERPOD",
+ "show_main": "UNDERPOD",
+ "accent": [
+  255,
+  210,
+  74
+ ],
+ "source": "/Users/jcook/Personal/permanent-underpod/media/ep26/work/src/jackson_720.mp4",
+ "title_card": {
+  "bg_frame": 600,
+  "line": "EPISODE 26   ·   The NSA Says Change the Locks",
+  "dur": 4.5
+ },
+ "end_card": {
+  "bg_frame": 3990,
+  "kicker": "NEXT WEEK ON",
+  "lines": [
+   "Perp of Fortune  ·  Did the Bitcoin flip land?",
+   "Not financial advice. Our opinions are ours, not our employers'."
+  ],
+  "cta": "LIKE  +  SUBSCRIBE",
+  "dur": 7
+ },
+ "lower_thirds": [
+  {
+   "name": "intro",
+   "kicker": "EPISODE 26",
+   "title": "THE NSA SAYS CHANGE THE LOCKS"
+  },
+  {
+   "name": "nsa",
+   "kicker": "THE NSA ADVISORY",
+   "title": "MOVE TO POST-QUANTUM CRYPTOGRAPHY. NOW."
+  },
+  {
+   "name": "hype",
+   "kicker": "THE BUILD-UP",
+   "title": "TWO WEEKS OF VAGUE POSTS, THEN A PAPER"
+  },
+  {
+   "name": "lines",
+   "kicker": "READING BETWEEN THE LINES",
+   "title": "WHAT IF THE BREAK ISN'T QUANTUM AT ALL?"
+  },
+  {
+   "name": "hints",
+   "kicker": "THE HINTS",
+   "title": "A NEW PAPER, AND MODELS THAT REFUSE"
+  },
+  {
+   "name": "perp",
+   "kicker": "PERP OF FORTUNE",
+   "title": "LONG CLOUDFLARE 10×  ·  BITCOIN DOWN"
+  },
+  {
+   "name": "btc",
+   "kicker": "WHAT BITCOIN DOES NOW",
+   "title": "THE FIX IS EASY. THE OLD COINS ARE THE FIGHT."
+  },
+  {
+   "name": "satoshi",
+   "kicker": "SATOSHI'S COINS",
+   "title": "BURN THEM, OR LET THEM BE STOLEN?"
+  },
+  {
+   "name": "harvest",
+   "kicker": "HARVEST NOW, DECRYPT LATER",
+   "title": "HAS IT ALL BEEN COLLECTED ALREADY?"
+  },
+  {
+   "name": "pq",
+   "kicker": "THE NEW ALGORITHMS",
+   "title": "ARE THEY SAFE? THERE'S NO FREE LUNCH."
+  },
+  {
+   "name": "poll",
+   "kicker": "THE POLL",
+   "title": "TEAM BURN, OR TEAM LET THE HACKERS TAKE THEM?"
+  },
+  {
+   "name": "drake",
+   "kicker": "JUSTIN DRAKE APOLOGY FORM",
+   "title": "HE SAID BUNKER MODE. HE WAS RIGHT."
+  },
+  {
+   "name": "stable",
+   "kicker": "STABLECOINS",
+   "title": "IF A CHAIN FORKS, THE ISSUER PICKS THE WINNER"
+  },
+  {
+   "name": "gem",
+   "kicker": "TYLER VS. GOOGLE",
+   "title": "NOT BANNED. WARNED."
+  },
+  {
+   "name": "seeds",
+   "kicker": "CALL ME ISHMAEL",
+   "title": "BITCOIN KEYS MADE FROM FAMOUS PHRASES"
+  },
+  {
+   "name": "neon",
+   "kicker": "GOOGLE'S NEW MODEL",
+   "title": "IS IT ACTUALLY GOOD?"
+  },
+  {
+   "name": "amzn",
+   "kicker": "AMAZON'S OPEN MODEL",
+   "title": "THE BEST AMERICAN OPEN WEIGHTS?"
+  },
+  {
+   "name": "encl",
+   "kicker": "PRIVATE INFERENCE",
+   "title": "MODELS INSIDE NITRO ENCLAVES"
+  },
+  {
+   "name": "prax",
+   "kicker": "WITNESS ENCRYPTION",
+   "title": "PRAXIS AND THE TRUSTLESS BITCOIN BRIDGE"
+  },
+  {
+   "name": "bets",
+   "kicker": "PREDICTION MARKETS",
+   "title": "TYLER'S TENNIS MODEL VS. TYLER'S HEART"
+  }
+ ],
+ "stats": [
+  {
+   "name": "coldopen",
+   "kicker": "EPISODE 26",
+   "main": "In this pod…"
+  },
+  {
+   "name": "tease",
+   "kicker": "PERP OF FORTUNE",
+   "main": "last week's flip result lands at the end"
+  },
+  {
+   "name": "galaxy",
+   "kicker": "THE LATTICE PAPER",
+   "main": "the attack needs a computer the size of a galaxy"
+  },
+  {
+   "name": "picker",
+   "kicker": "TODAY'S PICKER",
+   "main": "Claude Fable went long Cloudflare"
+  },
+  {
+   "name": "eight",
+   "kicker": "TYLER'S COUNT",
+   "main": "8 million bitcoin sit behind an exposed public key"
+  },
+  {
+   "name": "cheese",
+   "kicker": "CHRIS",
+   "main": "\"government cheese, government Bitcoin\""
+  },
+  {
+   "name": "sigs",
+   "kicker": "SIGNATURE SIZE",
+   "main": "about 1,000 bytes vs. 32 today"
+  },
+  {
+   "name": "forks",
+   "kicker": "TYLER'S CALL",
+   "main": "two forks: one burns the coins, one lets them go"
+  },
+  {
+   "name": "white",
+   "kicker": "WHITE PILL",
+   "main": "AI could invent better cryptography"
+  },
+  {
+   "name": "email",
+   "kicker": "GOOGLE, TWO DAYS LATER",
+   "main": "\"don't do that ever again, or we'll ban you\""
+  },
+  {
+   "name": "soul",
+   "kicker": "TYLER",
+   "main": "\"they think Claude has a soul\""
+  },
+  {
+   "name": "gb",
+   "kicker": "PRAXIS",
+   "main": "the proof shrank to about 8 GB"
+  },
+  {
+   "name": "heart",
+   "kicker": "CHRIS",
+   "main": "\"never follow your heart\""
+  },
+  {
+   "name": "won",
+   "kicker": "CORRECTION",
+   "main": "last week's flip won $38. We said it lost."
+  }
+ ],
+ "thumbnail": {
+  "text": "CHANGE THE LOCKS. NOW.",
+  "out": "/Users/jcook/Personal/permanent-underpod/media/ep26/ep26-thumbnail.png",
+  "faces": [
+   {
+    "track": "chris",
+    "t": 2320.5,
+    "cx": 640,
+    "top": 60,
+    "h": 660
+   },
+   {
+    "track": "jackson",
+    "t": 1109.0,
+    "cx": 240,
+    "top": 130,
+    "h": 590
+   },
+   {
+    "track": "tyler",
+    "t": 1105.6,
+    "cx": 1040,
+    "top": 140,
+    "h": 580
+   }
+  ]
+ }
+}
