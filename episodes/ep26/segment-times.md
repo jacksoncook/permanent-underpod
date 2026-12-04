@@ -35,10 +35,9 @@ moved up from 37:52 to 10:00 · 14 content cuts (12.6 min) · 39 dead-air pauses
 
 ## Flags for Jackson
 
-- **Two incidental OpenAI mentions kept.** Tyler at ~38:05 ("banned by Anthropic or OpenAI", it sets up
-  the Gmail punchline) and ~43:35 ("Anthropic and OpenAI models" in Nitro enclaves). Cut: Tyler's "OpenAI
-  is not a great writer", the $200-plan price comparison, and Chris's GPT Astra line. Say the word and
-  the two leftovers go.
+- **Two incidental OpenAI mentions kept** (Jackson OK'd, 12/4): Tyler at ~38:05 and ~43:35.
+- **The 1:48 bite is Jackson and Chris only.** Tyler's "I'll let you guys handle it" is in the end bite
+  (54:02). Jackson: fine as is.
 - **Tyler said "Claude, cut that"** about the flip being placed on his Kalshi account. That exchange is
   out. His tennis-betting story (50:04) also names Kalshi; kept because he told it on purpose.
 - **Price mentions.** Your "Bitcoin started to dump" and "one year time horizon" are cut from the intro.
