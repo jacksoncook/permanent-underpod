@@ -1,0 +1,63 @@
+{
+ "source": "/Users/jcook/Personal/permanent-underpod/media/ep26/work/edited_raw.mov",
+ "out_dir": "/Users/jcook/Personal/permanent-underpod/media/clips/ep26",
+ "logo": "/Users/jcook/Personal/permanent-underpod/media/ep26/work/logo.png",
+ "audio_chain": "highpass=f=80,afftdn=nr=14:nf=-50:tn=1,volume=8dB,adynamicequalizer=dfrequency=6800:dqfactor=2.5:tfrequency=6800:tqfactor=2.5:mode=cutabove:threshold=0.01:ratio=4:range=8:attack=2:release=40,acompressor=threshold=-20dB:ratio=3:attack=15:release=250:knee=6,treble=f=9500:width_type=q:w=0.8:g=1.5,loudnorm=I=-16:TP=-1.5:LRA=5",
+ "workdir": "/Users/jcook/Personal/permanent-underpod/media/ep26/work",
+ "name": "short12-perp-arc",
+ "caption": {
+  "kicker": "PERP OF FORTUNE",
+  "title": "+$0.94 ON $100"
+ },
+ "snap": 0.2,
+ "pad": 0.06,
+ "pieces": [
+  {
+   "start": 638.5,
+   "end": 650.7,
+   "caption": {
+    "kicker": "PERP OF FORTUNE",
+    "title": "$100 ON THE ENCRYPTION PANIC"
+   },
+   "x": 394
+  },
+  {
+   "start": 674.77,
+   "end": 679.3,
+   "caption": {
+    "kicker": "PERP OF FORTUNE",
+    "title": "LONG CLOUDFLARE 10×"
+   },
+   "x": 408
+  },
+  {
+   "start": 712.05,
+   "end": 720.6,
+   "caption": {
+    "kicker": "PERP OF FORTUNE",
+    "title": "STOCK +15% AFTER HOURS"
+   },
+   "x": 177
+  },
+  {
+   "start": 3194.4,
+   "end": 3201.6,
+   "caption": {
+    "kicker": "PERP OF FORTUNE",
+    "title": "+$0.94 ON $100"
+   },
+   "face_crops": [
+    [
+     0.0,
+     510,
+     "cut"
+    ],
+    [
+     4.488,
+     185,
+     "cut"
+    ]
+   ]
+  }
+ ]
+}

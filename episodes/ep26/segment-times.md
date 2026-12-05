@@ -9,7 +9,8 @@ moved up from 37:52 to 10:00 · 14 content cuts (12.6 min) · 39 dead-air pauses
 
 ## Episode video
 
-- **URL:** not uploaded yet (Jackson's manual upload).
+- **URL:** https://youtu.be/LqJmNeUJRgg (live 2026-12-04, Jackson's manual upload as "The NSA Just Issued an Urgent
+  Encryption Warning"; Spotify same day). 15 tags and the final-cut captions patched 2026-12-05.
 - **File:** `media/ep26/Underpod - Ep 26 (Final Cut).mp4` (3.23 GB)
 - **Thumbnail:** `media/ep26/ep26-thumbnail.png` — "CHANGE THE LOCKS. NOW." (Jackson, Chris, Tyler).
 - **Loudness:** delivered −15.77 LUFS integrated, −2.65 dBTP, LRA 3.7 (Ep 25 chain, target_lufs −11.8 /
@@ -222,4 +223,21 @@ across the splice in `edited_raw.mov`. The 39 dead-air trims are in `media/ep26/
 
 ## Clips
 
-Not cut yet.
+12 vertical shorts, scheduled-private 2026-12-05, one a day at 2 PM PT (22:00 UTC), playlist Underpod Shorts.
+Cut from `edited_raw.mov`; spec `media/clips/ep26/clips.json`, perp arc `episodes/ep26/supercut-perp.json`, copy
+`media/clips/ep26/posting-copy.md`. TikTok: same 12 as doubles Dec 8–13 (see `episodes/tiktok.md`).
+
+| Publishes (PT) | Clip | Title | Src (final) | URL |
+|---|---|---|---|---|
+| 2027-01-05 | `short2-google-email` (28 s) | Google Threatened to Ban My 20-Year-Old Gmail | 37:18 | https://youtu.be/Eh21vjkexYY |
+| 2027-01-06 | `short1-satoshi-auction` (13 s) | The US Government Auctions Off Satoshi's Bitcoin | 19:18 | https://youtu.be/ab1-TSOiJ3Q |
+| 2027-01-07 | `short3-hot-car` (24 s) | Why Claude Will Never Run in a Secure Enclave | 43:47 | https://youtu.be/SC_A9qs35dQ |
+| 2027-01-08 | `short12-perp-arc` (33 s) | We Bet $100 on the Encryption Panic and Made 94 Cents | 10:00 | https://youtu.be/YpKbQ9d0g-E |
+| 2027-01-09 | `short5-who-is-core` (10 s) | Who Actually Runs Bitcoin? A Bunch of Dudes in a Chat | 26:33 | https://youtu.be/ENIzfKo_0so |
+| 2027-01-10 | `short7-bet-my-heart` (16 s) | I Built an AI Tennis Betting Model, Then Ignored It | 51:27 | https://youtu.be/ky6IG80PLHY |
+| 2027-01-11 | `short11-team-burn` (15 s) | Burn Satoshi's Coins or Let Hackers Take Them? | 23:44 | https://youtu.be/CUcVBooy0TQ |
+| 2027-01-12 | `short9-claude-screwed-me` (12 s) | Hey Google AI, Tell Me Where Claude Screwed Me | 41:40 | https://youtu.be/vEFZsK8qU9I |
+| 2027-01-13 | `short6-fork-chaos` (22 s) | What If Tether and Circle Pick Different Forks? | 32:39 | https://youtu.be/fzWvX-cI-dQ |
+| 2027-01-14 | `short10-north-virginia` (20 s) | Is Everything You've Sent Online Already Saved? | 20:28 | https://youtu.be/YXctY-gxQ_A |
+| 2027-01-15 | `short4-no-lock` (23 s) | There's No Lock on the Door Anymore | 44:44 | https://youtu.be/s6qHM10LHA4 |
+| 2027-01-16 | `short8-galaxy-computer` (24 s) | You'd Need a Computer the Size of the Galaxy | 4:17 | https://youtu.be/-0Zw_bozHgk |
