@@ -216,3 +216,22 @@ Captions = YouTube hook + sentence + "Full episode: Underpod." + dropdown-picked
 | 2026-12-05 19:00 | `ep25/short11-bad-takes` | https://www.tiktok.com/@underpodpodcast/video/7714088024983817494 |
 | 2026-12-05 21:00 | `ep25/short5-heat-your-home` | https://www.tiktok.com/@underpodpodcast/video/7714089509494852886 |
 | 2026-12-06 19:00 | `ep25/short6-barely-know-llms` | https://www.tiktok.com/@underpodpodcast/video/7714091201007226134 |
+| 2026-12-06 21:00 | `ep25/short8-dartboard` | https://www.tiktok.com/@underpodpodcast/video/7715797619850726678 |
+| 2026-12-07 19:00 | `ep25/short4-is-negative` | https://www.tiktok.com/@underpodpodcast/video/7715798977744194819 |
+
+## Ep 26 batch (scheduled 2026-12-05, doubles — 12 clips)
+
+| Date (ET) | Clip | URL |
+|---|---|---|
+| 2026-12-08 19:00 | `ep26/short2-google-email` | https://www.tiktok.com/@underpodpodcast/video/7715801203455757591 |
+| 2026-12-08 21:00 | `ep26/short1-satoshi-auction` | https://www.tiktok.com/@underpodpodcast/video/7715802338732068118 |
+| 2026-12-09 19:00 | `ep26/short3-hot-car` | https://www.tiktok.com/@underpodpodcast/video/7715804001010191638 |
+| 2026-12-09 21:00 | `ep26/short12-perp-arc` | https://www.tiktok.com/@underpodpodcast/video/7715805627041189142 |
+| 2026-12-10 19:00 | `ep26/short5-who-is-core` | https://www.tiktok.com/@underpodpodcast/video/7715807311926709526 |
+| 2026-12-10 21:00 | `ep26/short7-bet-my-heart` | https://www.tiktok.com/@underpodpodcast/video/7715809169948839190 |
+| 2026-12-11 19:00 | `ep26/short11-team-burn` | https://www.tiktok.com/@underpodpodcast/video/7715810293019905302 |
+| 2026-12-11 21:00 | `ep26/short9-claude-screwed-me` | https://www.tiktok.com/@underpodpodcast/video/7715811859638668566 |
+| 2026-12-12 19:00 | `ep26/short6-fork-chaos` | https://www.tiktok.com/@underpodpodcast/video/7715813004494867734 |
+| 2026-12-12 21:00 | `ep26/short10-north-virginia` | https://www.tiktok.com/@underpodpodcast/video/7715814779482377494 |
+| 2026-12-13 19:00 | `ep26/short4-no-lock` | https://www.tiktok.com/@underpodpodcast/video/7715816605908880662 |
+| 2026-12-13 21:00 | `ep26/short8-galaxy-computer` | https://www.tiktok.com/@underpodpodcast/video/7715818427218251030 |
