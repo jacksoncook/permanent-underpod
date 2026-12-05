@@ -211,33 +211,37 @@ def set_schedule(page, when):
     if allow.count() and allow.first.is_visible():
         allow.first.click()
         nap(page, 1200)
-    time_input, date_input = (page.locator(".scheduled-picker input.TUXTextInputCore-input").nth(i) for i in (0, 1))
+    date_box = page.locator(".scheduled-picker [role=combobox][aria-label='Select date']")
+    time_box = page.locator(".scheduled-picker [role=combobox][aria-label='Select time']")
 
-    time_input.click()
-    nap(page, 600)
-    page.locator("span.tiktok-timepicker-left", has_text=re.compile(rf"^{when:%H}$")).first.click()
-    nap(page, 300)
-    page.locator("span.tiktok-timepicker-right", has_text=re.compile(rf"^{when:%M}$")).first.click()
-    nap(page, 600)
-    page.keyboard.press("Escape")
-    nap(page, 400)
-
-    date_input.click()
+    date_box.click()
     nap(page, 600)
     for _ in range(3):
-        month = page.locator(".month-title").first.inner_text().strip()
-        year = page.locator(".year-title").first.inner_text().strip()
+        month = page.locator(".DatePicker__titleMonth").first.inner_text().strip()
+        year = page.locator(".DatePicker__titleYear").first.inner_text().strip()
         if month == MONTHS[when.month - 1] and year == str(when.year):
             break
-        page.locator("span.arrow").last.click()
+        page.locator("button[aria-label='Next month']").first.click()
         nap(page, 500)
-    page.locator("span.day.valid", has_text=re.compile(rf"^{when.day}$")).first.click()
+    page.locator("button.DatePicker__day[data-outside=false][data-disabled=false]",
+                 has_text=re.compile(rf"^{when.day}$")).first.click()
     nap(page, 600)
-    page.keyboard.press("Escape")
-    nap(page, 400)
+    if date_box.get_attribute("data-open") == "true":
+        page.keyboard.press("Escape")
+        nap(page, 400)
 
-    got = (time_input.input_value(), date_input.input_value())
-    want = (when.strftime("%H:%M"), when.strftime("%Y-%m-%d"))
+    time_box.click()
+    nap(page, 600)
+    page.locator(f"button.TimePicker__item[aria-label='Hours {when:%H}']").first.click()
+    nap(page, 300)
+    page.locator(f"button.TimePicker__item[aria-label='Minutes {when:%M}']").first.click()
+    nap(page, 600)
+    if time_box.get_attribute("data-open") == "true":
+        page.keyboard.press("Escape")
+        nap(page, 400)
+
+    got = (time_box.locator(".Picker__value").inner_text().strip(), date_box.locator(".Picker__value").inner_text().strip())
+    want = (when.strftime("%H:%M"), f"{when:%b} {when.day}, {when.year}")
     if got != want:
         raise RuntimeError(f"schedule mismatch: want {want} got {got}")
     print(f"scheduled for {want[1]} {want[0]} local")
