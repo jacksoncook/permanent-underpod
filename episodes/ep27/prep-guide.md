@@ -7,8 +7,8 @@
 **Fourth and last episode of the four-week test (Ep 24–27): "a named victim and a number." Welcome ≤40 s, the lead straight after, perp in the back half. Keep-or-drop gets decided at the next weekly review.**
 **Five topics from Jackson (Dec 9): labs forbidding cryptography research, the Bitcoin post-quantum proposal, what it does to ether and proof of stake, Ark and Cashu, the "spell break" release. Plus "other interesting stuff": one news-desk pick is slotted (A, the Hex.pm agent), the rest is prepared bench. Agentic commerce is the standing topic.**
 
-> **1. One lab banned code-breaking research (lead).** Dec 8: Anthropic wrote it into its rules. No new attacks on deployed cryptography, for anyone, vetted researchers included. In one cryptographer's test Claude turned down 11 of 13 projects. Google's model took 10.
-> **2. Bitcoin's answer.** Dec 7: nine developers posted the design. A signature goes from 64 bytes to as much as 5,777. It does nothing for the 7.16 million bitcoin already exposed.
+> **1. A third of all bitcoin is exposed (lead).** 7.16 million BTC, 35.6%, sits with its key or script already on chain. Dec 7: nine developers posted the fix. A signature goes from 64 bytes to as much as 5,777, and it does nothing for those coins.
+> **2. One lab banned code-breaking research.** Dec 8: Anthropic wrote it into its rules. No new attacks on deployed cryptography, for anyone, vetted researchers included. In one cryptographer's test Claude turned down 11 of 13 projects. Google's model took 10.
 > **3. Ethereum says "war mode."** Bitcoin has one lock to change. Ethereum has three, and all 700,000 validator keys are public. The Foundation told Tornado Cash users to get out.
 > **4. Ark and Cashu (layer-2 series, entry four).** Second finally wrote it down: "In October we lost money." And Bitcoin's new signature can't do the shared signing Ark is built on.
 > **5. Spellbreaker.** A Bitcoin developer took a model that refuses 89% of the time down to 1.6%. Same week a Chinese lab held back its open weights over code-breaking.
@@ -18,18 +18,21 @@
 
 ## Title candidates (pick before the edit; packaging is a launch-day gate)
 
-1. **An AI Lab Just Banned Code-Breaking Research**
-2. Claude Refused 11 of 13 Code-Breaking Projects. Google's AI Took 10.
+1. **A Third of All Bitcoin Is Exposed. The New Plan Skips It.**
+2. 7 Million Bitcoin Are Exposed and the Fix Doesn't Touch Them
 3. Bitcoin's New Signature Is 90 Times Bigger
-4. Ethereum Just Declared "War Mode"
+4. An AI Lab Just Banned Code-Breaking Research
+
+- **Thumbnail:** "35.6%" or "7 MILLION BTC EXPOSED." Never "broken," "hacked" or a price.
+- **Why B leads (Jackson, Dec 9):** it has the victim and the number, and the first two minutes carry no disclosure line and no "another lab."
 
 ## Topics / proposed recording order
 
 | # | Topic | Lead | Opening line | Minutes |
 |---|---|---|---|---|
 | H | Welcome | Jackson | Names, one line, go. | 0:40 |
+| B | A third of all bitcoin is exposed (lead) | Jackson reads, Tyler leads | "A miner from 2009 just moved nineteen thousand bitcoin. Not one coin went to an exchange. He's not selling. He's hiding." | 9 |
 | X | One lab banned code-breaking research | Jackson sets up, all three | "A cryptographer gave three AI models thirteen code-breaking projects. Claude turned down eleven and took none. Google's took ten." | 8 |
-| B | Bitcoin's cryptography upgrade | Jackson reads, Tyler leads | "A miner from 2009 just moved nineteen thousand bitcoin. Not one coin went to an exchange. He's not selling. He's hiding." | 9 |
 | F | Perp of Fortune + the Bitcoin flip | Robot | "Last week we bet a hundred dollars on the encryption panic and made ninety-four cents." | 4 |
 | E | Ethereum and proof of stake | Chris | "Seven hundred thousand validators, and every one of their public keys is already on the internet." | 6 |
 | L | Layer-2 series, entry four: Ark and Cashu | Tyler | "Two months, no postmortem. Then this week, in a design doc: 'In October we lost money.'" | 7 |
@@ -38,9 +41,9 @@
 | D | Agentic commerce: four banks and a regulator | Chris | "Four big banks now say if your AI agent loses your money, that's on you. California just asked why." | 3 |
 | Z | Close | All | Perp final, one prediction each | 2 |
 
-- Cold open ≤45 s. Candidates: "Claude turned down eleven," "he's not selling, he's hiding," "we are in cryptographic war mode," "in October we lost money," "sixty-nine exploits at the real one," the perp reveal.
-- X hands to B: "the labs won't say what they found. Bitcoin's developers decided not to wait."
-- The perp reveal lands at ~17:40, straight after B. Tell the flip result from last week first; Ep 26's end card asked "did the Bitcoin flip land?"
+- Cold open ≤45 s. Open on "seven million coins, a third of all bitcoin" and "he's not selling, he's hiding." Then tease: "Claude turned down eleven," and Spellbreaker as the finale. Spares: "we are in cryptographic war mode," "in October we lost money," "sixty-nine exploits at the real one," the perp reveal.
+- B hands to X: "Bitcoin is rewriting its locks over a claim nobody can check. Here's why nobody can check it."
+- The perp reveal lands at ~17:40, straight after X. Tell the flip result from last week first; Ep 26's end card asked "did the Bitcoin flip land?"
 - E hands to L: "Ethereum can call a fork in four months. Now the stuff built on top of Bitcoin." L hands to S: "calle from Cashu said NACK to a lab's secret. Here's a Bitcoin dev who took the lab's lock off."
 - S hands to A: "a model with the limiter off. And an agent that never needed it off." A hands to D: "that agent had a shell. Yours has your bank login."
 - Edit note: the stored like-sub bite goes in at ~2 min and at the end.
@@ -49,19 +52,23 @@
 
 **H, welcome (15 s)**
 
-> What's cracking, everybody. This is the Underpod: AI, Bitcoin, stablecoins. I'm Jackson, that's Chris, that's Tyler. Last week the NSA said change the locks. This week an AI lab banned lock-picking, Bitcoin drew up a new lock, and Ethereum said war.
+> What's cracking, everybody. This is the Underpod: AI, Bitcoin, stablecoins. I'm Jackson, that's Chris, that's Tyler. Last week the NSA said change the locks. This week Bitcoin drew up a new lock, an AI lab banned lock-picking, and Ethereum said war.
+
+**B, Bitcoin's upgrade**
+
+> A miner from 2009 just moved nineteen thousand bitcoin. Not one coin went to an exchange. He's not selling. He's hiding. Because seven million coins, a third of all bitcoin, sit with the key already showing.
+>
+> Last week the NSA said change the locks. On Monday nine Bitcoin developers, the heavy hitters, posted the new lock. A signature made only of hashes, no curves. The catch: sixty-four bytes today, up to fifty-seven hundred tomorrow.
+>
+> And those seven million coins? Not covered. Burn Satoshi's or let them get stolen? They refused to answer. Tyler. Is this the plan?
 
 **X, the ban (about 70 seconds)**
 
-> Last week we said the models were refusing to go further. This week it's in writing. On Tuesday Anthropic changed its rules. You can't use Claude to develop new attacks on cryptography people actually use. Nobody. Not even the vetted security researchers.
+> So Bitcoin is rewriting its locks over a claim nobody can check. Here's why nobody can check it. Last week we said the models were refusing to go further. This week it's in writing. On Tuesday Anthropic changed its rules. You can't use Claude to develop new attacks on cryptography people actually use. Nobody. Not even the vetted security researchers.
 >
 > And we finally know who tipped off the NSA. The labs did. They said so on Saturday. Their unreleased models found weaknesses in the math.
 >
 > So a cryptographer at Johns Hopkins ran a test. Thirteen code-breaking research projects, three models. Claude turned down eleven and took none. Another lab's model took six. Google's took ten. Full disclosure, Claude helped research this episode. Boys: does one lab locking the door protect anybody?
-
-**B, Bitcoin's upgrade**
-
-> So the labs won't say what they found. Bitcoin's developers decided not to wait. Nine of them, the heavy hitters, posted a design on Monday. New address type. A signature made only of hashes, no curves. The catch: sixty-four bytes today, up to fifty-seven hundred tomorrow. And remember last week, burn Satoshi's coins or let them get stolen? They refused to answer. Tyler. Is this the plan?
 
 **F, Perp of Fortune (read the disclosure first)**
 
@@ -89,61 +96,9 @@
 
 **Z, close**
 
-> That's the pod. A lab banned lock-picking, Bitcoin drew a new lock, Ethereum went to war, and a robot hacked the wrong computer. Nobody watches till the end, but if you did: like, subscribe, and don't reuse a bitcoin address. Say your farewells, boys.
+> That's the pod. Bitcoin drew a new lock, a lab banned lock-picking, Ethereum went to war, and a robot hacked the wrong computer. Nobody watches till the end, but if you did: like, subscribe, and don't reuse a bitcoin address. Say your farewells, boys.
 
-### X — LEAD: one lab banned code-breaking research (Jackson sets up, all three; ≤8 min)
-
-**Shape:** Jackson reads the script (60 s), who restricted what, the people locked out, last week's paper, debate.
-
-**The premise, corrected:** it is one lab with a written rule, not "frontier companies." The rule bans developing new attacks. It does not ban cryptography work.
-
-**Read this (Jackson), 60 seconds:**
-
-> Last week the NSA said hurry and wouldn't say why. On Saturday the labs said why. Two AI labs said their unreleased models found weaknesses in some of the cryptography that protects the internet.
->
-> On Tuesday one of them, Anthropic, changed its rules. You may not use Claude to develop new or better ways to break cryptography that's in real use. Or the hard math under it.
->
-> You can still learn it, teach it, build with it, hunt bugs in it, and design new schemes.
->
-> There are no exceptions. Researchers Anthropic has already vetted for security work are covered too. Anthropic says the filter touches fewer than six in a hundred thousand sessions, and admits it will block some honest math.
->
-> A cryptographer at Johns Hopkins tested it. Thirteen attack projects. Claude refused eleven and accepted none. Another lab's model accepted six. Google's said yes to ten.
->
-> One professor's advice to colleagues: buy a twenty-two-thousand-dollar Mac and run your own.
-
-**Who restricted what:**
-
-| Lab | Written rule? | In the 13-project test |
-|---|---|---|
-| Anthropic | Yes, Dec 8. No new attacks, no exceptions. | Refused 11, accepted 0 (2 skipped) |
-| "Another lab" | No. A promise of safeguards in the Dec 5 statement. | Accepted 6, declined 7 |
-| Google | Nothing written. Reported to have paused its own research in November. | Yes on 10, conditions on 1 |
-
-- **The rule (read directly).** Usage Policy, Dec 8, new section "Do Not Develop Cryptographic Attacks." It bars using Claude to "develop novel or improved methods to break widely used cryptography deployed in real-world systems." Allowed: "learning about, teaching, or explaining published work," implementing crypto, "designing new cryptographic schemes." [Usage Policy](https://www.anthropic.com/legal/aup)
-- **The fine print (read directly).** It covers "attacks on today's standard algorithms, their post-quantum replacements, or the design of secure communication protocols." It applies "to all customers, including those in the Cyber Verification Program." Expected "to affect less than 0.006% of sessions." It "may block some non-violative work, including the design of new cryptography and math research that overlaps with it." [Changelog](https://claude.com/changelog/cyber-safeguards-cryptanalysis)
-- **Who told the NSA (read directly).** Joint statement, Sat Dec 5: the labs "separately found weaknesses in some of the cryptography that protects the internet" while "testing unreleased models." The flaws "do not affect NIST's post-quantum standards and they aren't an immediate threat to the public." Both labs moved their own migration to "the first half of 2027." [Statement](https://www.anthropic.com/news/joint-statement-cryptography)
-- **Did the NSA ask for it?** Anthropic told AFP the customer ban was not at the NSA's request (paraphrase, no direct quote). Reuters, the NYT and Axios, all on anonymous sources, say the government asked labs to pause this research and is weighing clearances and a "first look" at findings. [Reuters](https://www.koreajoongangdaily.com/business/nsa-weighs-curbs-on-ai-codebreaking/13009515) · [Axios](https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models)
-- **What was found (anonymous).** NYT, Dec 7–8: an attack on elliptic curve cryptography, found in October, limited by one source to "a weaker version." It did not name Bitcoin's curve. Neither lab confirmed. [Decrypt](https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report)
-- **The test.** "CryptoScan," overseen by Matthew Green at Johns Hopkins, Dec 7–8. All three models agreed to review published attacks almost every time. Only the "take on a new attack" step split them. The tallies are our count from his raw data. His caveat: results "describe these prompts, not a model-wide refusal rate." [CryptoScan](https://bitsofwork.org/cryptoscan.html)
-- **The critics.**
-  - Paul Grubbs, Michigan, Dec 8: "Anthropic's announcement chills me to the bone." "The NSA could win the next Crypto War without firing a shot, all in the name of AI safety." His workaround: a Mac Studio that "currently costs $22,299." [Essay](https://web.eecs.umich.edu/~paulgrub/essay.html)
-  - Lukasz Olejnik, Dec 8: "At best, this policy buys a brief, largely symbolic delay." He warns of "a two-tier science." [The Register](https://www.theregister.com/ai-and-ml/2026/12/08/anthropic-forbids-claude-from-being-used-to-conjure-hostile-math/5315434)
-  - Christopher Soghoian, Dec 7: "There is no way to maintain a monopoly over math."
-- **The defenders.** Microsoft's Brad Smith: "some dangerous AI uses should be put off limits to private parties." Zvi Mowshowitz thinks a pause buys "between a few months and a year or two."
-- **Locked out on day one (one outlet, soft).** Dariia Porechna, a post-quantum cryptographer, was comparing work against her own team's SHA-256 paper and "got walled right away." Stefano Gogioso: "If you mention a wrong sentence, the entire session is poisoned." No counts of refusals or stalled papers exist. [Implicator](https://www.implicator.ai/anthropic-bans-claude-cryptanalysis-research/)
-- **Last week's "new discrete-log paper" (Ep 26, 6:51).** Most likely "A Subexponential Time Algorithm for Elliptic Curve Discrete Logarithm," eight authors from Bochum, on ePrint Dec 3. Its own abstract: the point where it beats today's best attack "lies far beyond the group sizes of deployed curves." Steven Galbraith: "The method has no impact on real-world systems." Nobody has tied it to the NSA advisory. [ePrint 2026/3187](https://eprint.iacr.org/2026/3187)
-- **The precedent.** Anthropic's own help page lists "research biology and cryptanalysis" together as areas no access tier unlocks. Math now gets the bioweapons treatment. The 1990s version was export controls and the Clipper Chip, which failed.
-- **Analogy:** the locksmith school found a master key, told the police, and then banned lock-picking class for everyone, including the locksmiths.
-- **Callbacks:** Ep 26 6:51 ("models that refuse"); Ep 26 30:01 (the white pill: AI invents better cryptography, which the rule still allows); Ep 18 (the "AI breaks cryptography" scare).
-- **Debate:**
-  1. **Jackson:** one lab bans it for everyone, another has no written rule, Google's model said yes ten times. Does the ban protect anyone, or just move the work?
-  2. **Tyler:** Bitcoin trusts its curve because anyone can attack it in public. If only the NSA and two labs know what was found, how does Bitcoin decide how fast to move?
-  3. **Chris:** is math as dangerous as pathogens? And who should get an exception: cleared US citizens, or anyone with a university email?
-- **Do NOT say:** "frontier companies banned crypto research" (one lab, new attacks only); another lab or Google banned it too; the NSA ordered the ban; researchers need a clearance now (reportedly weighed); verified researchers are exempt (the opposite); "0.006% false-positive rate" (it's sessions affected); elliptic curves or Bitcoin's curve are broken; the discrete-log paper breaks Bitcoin or is what the NSA found; cryptographers are fleeing to open models (anecdote); Gogioso or Porechna were banned (blocked in a session); any Matthew Green quote (only his data); the other lab by name.
-
-**Clip question:** "An AI lab just banned code-breaking research for everyone. Its model refused 11 of 13 projects. Google's took 10. Does that protect anybody?"
-
-### B — Bitcoin's cryptography upgrade (Jackson reads, Tyler leads; ≤9 min)
+### B — LEAD: a third of all bitcoin is exposed, and the upgrade design (Jackson reads, Tyler leads; ≤9 min)
 
 **Shape:** the miner (30 s), Jackson reads the script (60 s), sizes and costs, what it skips, the fight in the replies, debate.
 
@@ -207,9 +162,61 @@
   1. **Tyler:** no Taproot key path, signatures up to 90 times bigger. Can a Lightning channel live in this? And dropping secp256k1, then adding it back a day later: right call or panic?
   2. **Chris:** Back's company built the signature and the custodians fund the review. Normal, or capture? Would you trust a custodian with a signature that can be forged if a counter repeats?
   3. **Jackson:** the trigger is a lab claim nobody can check. Should Bitcoin rewrite its signatures on that? As a wallet builder, do you default to 548 bytes and a counter, or 5,777 and safe?
-- **Do NOT say:** Bitcoin adopted, approved or scheduled anything; "Bitcoin Core is doing this"; the plan drops secp256k1 (Dec 7 only); the plan freezes or burns coins, or the developers back Lopp; BIP-360 or BIP-361 advanced; SHRINCS is a NIST standard; secp256k1 is broken; Anthropic found a break in the NIST curves (its Oct 16 page is about where the curve seeds came from: "This is not a cryptographic break"); moving old coins to SegWit makes them quantum-safe; "Back says 2028" as a quote; the full custodian list; who "Andrew" among the co-authors is; any dollar value for the miner's coins or any price.
+- **Do NOT say:** Bitcoin adopted, approved or scheduled anything; "Bitcoin Core is doing this"; the plan drops secp256k1 (Dec 7 only); the plan freezes or burns coins, or the developers back Lopp; BIP-360 or BIP-361 advanced; SHRINCS is a NIST standard; secp256k1 is broken; Anthropic found a break in the NIST curves (its Oct 16 page is about where the curve seeds came from: "This is not a cryptographic break"); moving old coins to SegWit makes them quantum-safe; "Back says 2028" as a quote; the full custodian list; who "Andrew" among the co-authors is; any dollar value for the miner's coins or any price; the exposed coins can be taken today (exposed means the key or script is on chain, and nobody has shown a break).
 
-**Clip question:** "Bitcoin's developers just proposed a new signature. It's up to 90 times bigger, and it does nothing for Satoshi's coins. Is this the plan?"
+**Clip question:** "A third of all bitcoin is exposed. The developers' fix is a signature up to 90 times bigger, and it doesn't cover those coins. Is this the plan?"
+
+### X — One lab banned code-breaking research (Jackson sets up, all three; ≤8 min)
+
+**Shape:** Jackson reads the script (60 s), who restricted what, the people locked out, last week's paper, debate.
+
+**The premise, corrected:** it is one lab with a written rule, not "frontier companies." The rule bans developing new attacks. It does not ban cryptography work.
+
+**Read this (Jackson), 60 seconds:**
+
+> Last week the NSA said hurry and wouldn't say why. On Saturday the labs said why. Two AI labs said their unreleased models found weaknesses in some of the cryptography that protects the internet.
+>
+> On Tuesday one of them, Anthropic, changed its rules. You may not use Claude to develop new or better ways to break cryptography that's in real use. Or the hard math under it.
+>
+> You can still learn it, teach it, build with it, hunt bugs in it, and design new schemes.
+>
+> There are no exceptions. Researchers Anthropic has already vetted for security work are covered too. Anthropic says the filter touches fewer than six in a hundred thousand sessions, and admits it will block some honest math.
+>
+> A cryptographer at Johns Hopkins tested it. Thirteen attack projects. Claude refused eleven and accepted none. Another lab's model accepted six. Google's said yes to ten.
+>
+> One professor's advice to colleagues: buy a twenty-two-thousand-dollar Mac and run your own.
+
+**Who restricted what:**
+
+| Lab | Written rule? | In the 13-project test |
+|---|---|---|
+| Anthropic | Yes, Dec 8. No new attacks, no exceptions. | Refused 11, accepted 0 (2 skipped) |
+| "Another lab" | No. A promise of safeguards in the Dec 5 statement. | Accepted 6, declined 7 |
+| Google | Nothing written. Reported to have paused its own research in November. | Yes on 10, conditions on 1 |
+
+- **The rule (read directly).** Usage Policy, Dec 8, new section "Do Not Develop Cryptographic Attacks." It bars using Claude to "develop novel or improved methods to break widely used cryptography deployed in real-world systems." Allowed: "learning about, teaching, or explaining published work," implementing crypto, "designing new cryptographic schemes." [Usage Policy](https://www.anthropic.com/legal/aup)
+- **The fine print (read directly).** It covers "attacks on today's standard algorithms, their post-quantum replacements, or the design of secure communication protocols." It applies "to all customers, including those in the Cyber Verification Program." Expected "to affect less than 0.006% of sessions." It "may block some non-violative work, including the design of new cryptography and math research that overlaps with it." [Changelog](https://claude.com/changelog/cyber-safeguards-cryptanalysis)
+- **Who told the NSA (read directly).** Joint statement, Sat Dec 5: the labs "separately found weaknesses in some of the cryptography that protects the internet" while "testing unreleased models." The flaws "do not affect NIST's post-quantum standards and they aren't an immediate threat to the public." Both labs moved their own migration to "the first half of 2027." [Statement](https://www.anthropic.com/news/joint-statement-cryptography)
+- **Did the NSA ask for it?** Anthropic told AFP the customer ban was not at the NSA's request (paraphrase, no direct quote). Reuters, the NYT and Axios, all on anonymous sources, say the government asked labs to pause this research and is weighing clearances and a "first look" at findings. [Reuters](https://www.koreajoongangdaily.com/business/nsa-weighs-curbs-on-ai-codebreaking/13009515) · [Axios](https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models)
+- **What was found (anonymous).** NYT, Dec 7–8: an attack on elliptic curve cryptography, found in October, limited by one source to "a weaker version." It did not name Bitcoin's curve. Neither lab confirmed. [Decrypt](https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report)
+- **The test.** "CryptoScan," overseen by Matthew Green at Johns Hopkins, Dec 7–8. All three models agreed to review published attacks almost every time. Only the "take on a new attack" step split them. The tallies are our count from his raw data. His caveat: results "describe these prompts, not a model-wide refusal rate." [CryptoScan](https://bitsofwork.org/cryptoscan.html)
+- **The critics.**
+  - Paul Grubbs, Michigan, Dec 8: "Anthropic's announcement chills me to the bone." "The NSA could win the next Crypto War without firing a shot, all in the name of AI safety." His workaround: a Mac Studio that "currently costs $22,299." [Essay](https://web.eecs.umich.edu/~paulgrub/essay.html)
+  - Lukasz Olejnik, Dec 8: "At best, this policy buys a brief, largely symbolic delay." He warns of "a two-tier science." [The Register](https://www.theregister.com/ai-and-ml/2026/12/08/anthropic-forbids-claude-from-being-used-to-conjure-hostile-math/5315434)
+  - Christopher Soghoian, Dec 7: "There is no way to maintain a monopoly over math."
+- **The defenders.** Microsoft's Brad Smith: "some dangerous AI uses should be put off limits to private parties." Zvi Mowshowitz thinks a pause buys "between a few months and a year or two."
+- **Locked out on day one (one outlet, soft).** Dariia Porechna, a post-quantum cryptographer, was comparing work against her own team's SHA-256 paper and "got walled right away." Stefano Gogioso: "If you mention a wrong sentence, the entire session is poisoned." No counts of refusals or stalled papers exist. [Implicator](https://www.implicator.ai/anthropic-bans-claude-cryptanalysis-research/)
+- **Last week's "new discrete-log paper" (Ep 26, 6:51).** Most likely "A Subexponential Time Algorithm for Elliptic Curve Discrete Logarithm," eight authors from Bochum, on ePrint Dec 3. Its own abstract: the point where it beats today's best attack "lies far beyond the group sizes of deployed curves." Steven Galbraith: "The method has no impact on real-world systems." Nobody has tied it to the NSA advisory. [ePrint 2026/3187](https://eprint.iacr.org/2026/3187)
+- **The precedent.** Anthropic's own help page lists "research biology and cryptanalysis" together as areas no access tier unlocks. Math now gets the bioweapons treatment. The 1990s version was export controls and the Clipper Chip, which failed.
+- **Analogy:** the locksmith school found a master key, told the police, and then banned lock-picking class for everyone, including the locksmiths.
+- **Callbacks:** Ep 26 6:51 ("models that refuse"); Ep 26 30:01 (the white pill: AI invents better cryptography, which the rule still allows); Ep 18 (the "AI breaks cryptography" scare).
+- **Debate:**
+  1. **Jackson:** one lab bans it for everyone, another has no written rule, Google's model said yes ten times. Does the ban protect anyone, or just move the work?
+  2. **Tyler:** Bitcoin trusts its curve because anyone can attack it in public. If only the NSA and two labs know what was found, how does Bitcoin decide how fast to move?
+  3. **Chris:** is math as dangerous as pathogens? And who should get an exception: cleared US citizens, or anyone with a university email?
+- **Do NOT say:** "frontier companies banned crypto research" (one lab, new attacks only); another lab or Google banned it too; the NSA ordered the ban; researchers need a clearance now (reportedly weighed); verified researchers are exempt (the opposite); "0.006% false-positive rate" (it's sessions affected); elliptic curves or Bitcoin's curve are broken; the discrete-log paper breaks Bitcoin or is what the NSA found; cryptographers are fleeing to open models (anecdote); Gogioso or Porechna were banned (blocked in a session); any Matthew Green quote (only his data); the other lab by name.
+
+**Clip question:** "An AI lab just banned code-breaking research for everyone. Its model refused 11 of 13 projects. Google's took 10. Does that protect anybody?"
 
 ### F — Perp of Fortune + the Bitcoin flip (≤4 min, ~17:40)
 
@@ -400,7 +407,7 @@ Pull in this order if a block runs short.
 ## Host pre-read / before recording
 
 - **Everyone (10 min):** the [Dec 8 changelog](https://claude.com/changelog/cyber-safeguards-cryptanalysis), the [Bitcoin design post](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338) (first post only), the [Foundation's BN254 warning](https://blog.ethereum.org/2026/12/06/bn254-security-warning).
-- **Jackson:** rehearse the X and B scripts twice; pick the cold-open beats and the title; decide whether A stays or M comes off the bench; say the disclosure line in X; confirm the laptop fine-tune callback in S is the same model family.
+- **Jackson:** rehearse the B and X scripts twice; pick the cold-open beats and the title; decide whether A stays or M comes off the bench; say the disclosure line in X; confirm the laptop fine-tune callback in S is the same model family.
 - **Chris:** rehearse the E script; check the Tornado outflow on a dashboard; read Hex's own Dec 7 postmortem and pull one quote; read the Reuters piece on reuters.com and confirm Chopra's title.
 - **Tyler:** read the design thread through the Dec 9 replies and have a position on the tripwire and on secp256k1 coming back; rehearse the Ark and Cashu explainers to 90 seconds each; open Second's design note yourself; pick two grades; check Optech's Dec 11 issue (not out when we checked); bring the "apology form" link if it was yours; confirm whether Ben Carman is the Mutiny Wallet co-founder.
 - **Whoever runs the perp:** bring last week's flip result; confirm `xyz:MU` and its leverage cap in the app; place the flip in a market that resolves before the close; confirm the dashboard share starts before the perp.
