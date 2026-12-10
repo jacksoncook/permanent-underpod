@@ -277,6 +277,354 @@
      "end": 946.6
     }
    ]
+  },
+  {
+   "name": "14-satoshi-coins",
+   "title": "What happens to Satoshi's bitcoin if the encryption breaks? Burn the coins or let them be stolen?",
+   "hook": {
+    "source": "media/ep26/Underpod - Ep 26 (Final Cut).mp4",
+    "srt": "episodes/ep26/transcript-attributed.srt",
+    "start": 1423.9,
+    "end": 1437.6
+   },
+   "parts": [
+    {
+     "source": "media/ep26/Underpod - Ep 26 (Final Cut).mp4",
+     "srt": "episodes/ep26/transcript-attributed.srt",
+     "start": 771.8,
+     "end": 907.95
+    },
+    {
+     "source": "media/ep26/Underpod - Ep 26 (Final Cut).mp4",
+     "srt": "episodes/ep26/transcript-attributed.srt",
+     "start": 917.2,
+     "end": 1067.3
+    },
+    {
+     "source": "media/ep26/Underpod - Ep 26 (Final Cut).mp4",
+     "srt": "episodes/ep26/transcript-attributed.srt",
+     "start": 1071.85,
+     "end": 1191.5
+    },
+    {
+     "source": "media/ep26/Underpod - Ep 26 (Final Cut).mp4",
+     "srt": "episodes/ep26/transcript-attributed.srt",
+     "start": 1423.9,
+     "end": 1634.4
+    }
+   ]
+  },
+  {
+   "name": "15-lora",
+   "title": "What is LoRA? Fine-tuning a model on a laptop, and why a probe beat it",
+   "hook": {
+    "source": "media/ep25/Underpod - Ep 25 (Final Cut).mp4",
+    "srt": "episodes/ep25/transcript-attributed.srt",
+    "start": 1672.72,
+    "end": 1687.7
+   },
+   "parts": [
+    {
+     "source": "media/ep25/Underpod - Ep 25 (Final Cut).mp4",
+     "srt": "episodes/ep25/transcript-attributed.srt",
+     "start": 1230.1,
+     "end": 1357.2
+    },
+    {
+     "source": "media/ep25/Underpod - Ep 25 (Final Cut).mp4",
+     "srt": "episodes/ep25/transcript-attributed.srt",
+     "start": 1378.02,
+     "end": 1523.2
+    },
+    {
+     "source": "media/ep25/Underpod - Ep 25 (Final Cut).mp4",
+     "srt": "episodes/ep25/transcript-attributed.srt",
+     "start": 1523.2,
+     "end": 1672.72
+    },
+    {
+     "source": "media/ep25/Underpod - Ep 25 (Final Cut).mp4",
+     "srt": "episodes/ep25/transcript-attributed.srt",
+     "start": 1672.72,
+     "end": 1761.9
+    },
+    {
+     "source": "media/ep25/Underpod - Ep 25 (Final Cut).mp4",
+     "srt": "episodes/ep25/transcript-attributed.srt",
+     "start": 1855.27,
+     "end": 1891.36
+    }
+   ]
+  },
+  {
+   "name": "16-openrouter",
+   "title": "Is OpenRouter safe? Where your prompts and API keys actually go",
+   "hook": {
+    "source": "media/ep25/Underpod - Ep 25 (Final Cut).mp4",
+    "srt": "episodes/ep25/transcript-attributed.srt",
+    "start": 451.4,
+    "end": 462.08
+   },
+   "parts": [
+    {
+     "source": "media/ep25/Underpod - Ep 25 (Final Cut).mp4",
+     "srt": "episodes/ep25/transcript-attributed.srt",
+     "start": 99.88,
+     "end": 133.35
+    },
+    {
+     "source": "media/ep25/Underpod - Ep 25 (Final Cut).mp4",
+     "srt": "episodes/ep25/transcript-attributed.srt",
+     "start": 140.74,
+     "end": 308.95
+    },
+    {
+     "source": "media/ep25/Underpod - Ep 25 (Final Cut).mp4",
+     "srt": "episodes/ep25/transcript-attributed.srt",
+     "start": 332.84,
+     "end": 547.09
+    },
+    {
+     "source": "media/ep25/Underpod - Ep 25 (Final Cut).mp4",
+     "srt": "episodes/ep25/transcript-attributed.srt",
+     "start": 547.09,
+     "end": 580.7
+    },
+    {
+     "source": "media/ep25/Underpod - Ep 25 (Final Cut).mp4",
+     "srt": "episodes/ep25/transcript-attributed.srt",
+     "start": 600.62,
+     "end": 679.85
+    }
+   ]
+  },
+  {
+   "name": "17-mech-interp",
+   "title": "What is mechanistic interpretability? Editing an AI one neuron at a time",
+   "hook": {
+    "source": "media/ep22/Underpod - Ep 22 (Final Cut).mp4",
+    "srt": "episodes/ep22/transcript-attributed.srt",
+    "start": 894.55,
+    "end": 907.78
+   },
+   "parts": [
+    {
+     "source": "media/ep22/Underpod - Ep 22 (Final Cut).mp4",
+     "srt": "episodes/ep22/transcript-attributed.srt",
+     "start": 568.9,
+     "end": 578.9
+    },
+    {
+     "source": "media/ep22/Underpod - Ep 22 (Final Cut).mp4",
+     "srt": "episodes/ep22/transcript-attributed.srt",
+     "start": 592.0,
+     "end": 843.8
+    },
+    {
+     "source": "media/ep22/Underpod - Ep 22 (Final Cut).mp4",
+     "srt": "episodes/ep22/transcript-attributed.srt",
+     "start": 886.9,
+     "end": 1049.1
+    }
+   ]
+  },
+  {
+   "name": "18-private-inference",
+   "title": "What is private AI inference? Running a model inside a secure enclave",
+   "hook": {
+    "source": "media/ep23/Underpod - Ep 23 (Final Cut).mp4",
+    "srt": "episodes/ep23/transcript-attributed.srt",
+    "start": 1440.85,
+    "end": 1448.95
+   },
+   "parts": [
+    {
+     "source": "media/ep23/Underpod - Ep 23 (Final Cut).mp4",
+     "srt": "episodes/ep23/transcript-attributed.srt",
+     "start": 1335.1,
+     "end": 1480.6
+    },
+    {
+     "source": "media/ep23/Underpod - Ep 23 (Final Cut).mp4",
+     "srt": "episodes/ep23/transcript-attributed.srt",
+     "start": 1515.05,
+     "end": 1642.5
+    },
+    {
+     "source": "media/ep23/Underpod - Ep 23 (Final Cut).mp4",
+     "srt": "episodes/ep23/transcript-attributed.srt",
+     "start": 1782.42,
+     "end": 1911.4
+    },
+    {
+     "source": "media/ep23/Underpod - Ep 23 (Final Cut).mp4",
+     "srt": "episodes/ep23/transcript-attributed.srt",
+     "start": 2154.35,
+     "end": 2241.4
+    },
+    {
+     "source": "media/ep23/Underpod - Ep 23 (Final Cut).mp4",
+     "srt": "episodes/ep23/transcript-attributed.srt",
+     "start": 2272.65,
+     "end": 2294.98
+    },
+    {
+     "source": "media/ep23/Underpod - Ep 23 (Final Cut).mp4",
+     "srt": "episodes/ep23/transcript-attributed.srt",
+     "start": 2342.7,
+     "end": 2475.06
+    },
+    {
+     "source": "media/ep23/Underpod - Ep 23 (Final Cut).mp4",
+     "srt": "episodes/ep23/transcript-attributed.srt",
+     "start": 2511.05,
+     "end": 2532.4
+    }
+   ]
+  },
+  {
+   "name": "19-low-float-high-fdv",
+   "title": "What does low float, high FDV mean? Why Anthropic's IPO looks like a token launch",
+   "hook": {
+    "source": "media/ep24/Underpod - Ep 24 (Final Cut).mp4",
+    "srt": "episodes/ep24/transcript-attributed.srt",
+    "start": 2493.5,
+    "end": 2507.5
+   },
+   "parts": [
+    {
+     "source": "media/ep24/Underpod - Ep 24 (Final Cut).mp4",
+     "srt": "episodes/ep24/transcript-attributed.srt",
+     "start": 2039.85,
+     "end": 2164.75
+    },
+    {
+     "source": "media/ep24/Underpod - Ep 24 (Final Cut).mp4",
+     "srt": "episodes/ep24/transcript-attributed.srt",
+     "start": 2164.75,
+     "end": 2356.6
+    },
+    {
+     "source": "media/ep24/Underpod - Ep 24 (Final Cut).mp4",
+     "srt": "episodes/ep24/transcript-attributed.srt",
+     "start": 2472.7,
+     "end": 2521.4
+    }
+   ]
+  },
+  {
+   "name": "20-amazon-agents",
+   "title": "Why does Amazon block AI shopping agents?",
+   "hook": {
+    "source": "media/ep25/Underpod - Ep 25 (Final Cut).mp4",
+    "srt": "episodes/ep25/transcript-attributed.srt",
+    "start": 2223.64,
+    "end": 2238.7
+   },
+   "parts": [
+    {
+     "source": "media/ep25/Underpod - Ep 25 (Final Cut).mp4",
+     "srt": "episodes/ep25/transcript-attributed.srt",
+     "start": 1896.8,
+     "end": 1995.4
+    },
+    {
+     "source": "media/ep25/Underpod - Ep 25 (Final Cut).mp4",
+     "srt": "episodes/ep25/transcript-attributed.srt",
+     "start": 1995.4,
+     "end": 2195.48
+    },
+    {
+     "source": "media/ep25/Underpod - Ep 25 (Final Cut).mp4",
+     "srt": "episodes/ep25/transcript-attributed.srt",
+     "start": 2212.82,
+     "end": 2283.25
+    }
+   ]
+  },
+  {
+   "name": "21-witness-encryption",
+   "title": "What is witness encryption? The trustless Bitcoin bridge",
+   "parts": [
+    {
+     "source": "media/ep26/Underpod - Ep 26 (Final Cut).mp4",
+     "srt": "episodes/ep26/transcript-attributed.srt",
+     "start": 2759.1,
+     "end": 2913.6
+    },
+    {
+     "source": "media/ep26/Underpod - Ep 26 (Final Cut).mp4",
+     "srt": "episodes/ep26/transcript-attributed.srt",
+     "start": 2956.4,
+     "end": 2987.2
+    }
+   ]
+  },
+  {
+   "name": "22-p-vs-np",
+   "title": "What is P vs NP? 3-SAT and the Exponential Time Hypothesis, explained",
+   "hook": {
+    "source": "media/ep21/Underpod - Ep 21 (Final Cut, no PiP).mp4",
+    "srt": "episodes/ep21/transcript-attributed.srt",
+    "start": 3161.95,
+    "end": 3177.35
+   },
+   "parts": [
+    {
+     "source": "media/ep21/Underpod - Ep 21 (Final Cut, no PiP).mp4",
+     "srt": "episodes/ep21/transcript-attributed.srt",
+     "start": 2510.35,
+     "end": 2571.96
+    },
+    {
+     "source": "media/ep21/Underpod - Ep 21 (Final Cut, no PiP).mp4",
+     "srt": "episodes/ep21/transcript-attributed.srt",
+     "start": 2578.03,
+     "end": 2806.5
+    },
+    {
+     "source": "media/ep21/Underpod - Ep 21 (Final Cut, no PiP).mp4",
+     "srt": "episodes/ep21/transcript-attributed.srt",
+     "start": 2817.6,
+     "end": 3063.5
+    },
+    {
+     "source": "media/ep21/Underpod - Ep 21 (Final Cut, no PiP).mp4",
+     "srt": "episodes/ep21/transcript-attributed.srt",
+     "start": 3115.8,
+     "end": 3215.9
+    }
+   ]
+  },
+  {
+   "name": "23-eip-7702",
+   "title": "What is EIP-7702? How one signature can drain a wallet",
+   "hook": {
+    "source": "media/ep21/Underpod - Ep 21 (Final Cut, no PiP).mp4",
+    "srt": "episodes/ep21/transcript-attributed.srt",
+    "start": 480.12,
+    "end": 490.7
+   },
+   "parts": [
+    {
+     "source": "media/ep21/Underpod - Ep 21 (Final Cut, no PiP).mp4",
+     "srt": "episodes/ep21/transcript-attributed.srt",
+     "start": 323.25,
+     "end": 347.3
+    },
+    {
+     "source": "media/ep21/Underpod - Ep 21 (Final Cut, no PiP).mp4",
+     "srt": "episodes/ep21/transcript-attributed.srt",
+     "start": 366.93,
+     "end": 440.3
+    },
+    {
+     "source": "media/ep21/Underpod - Ep 21 (Final Cut, no PiP).mp4",
+     "srt": "episodes/ep21/transcript-attributed.srt",
+     "start": 452.05,
+     "end": 609.45
+    }
+   ]
   }
  ]
 }

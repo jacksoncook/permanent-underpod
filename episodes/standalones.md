@@ -52,7 +52,7 @@ Ep 4 soul.md clones (0.82 but dated AI gimmick, already a 98-view clip),
 Ep 11 mind viruses (dated x2), Ep 12 tokenomics (3 min), Ep 1/2 stablecoin contrarian
 pieces (already pulled as clips).
 
-## Schedule (all 13 scheduled private via `yt_upload.py`, 2026-10-20; thumbnails owed before each date)
+## Schedule (#1–13 scheduled 2026-10-20, #14–23 on 2026-12-10, all private via `yt_upload.py`; thumbnails owed before each date)
 
 | Date (Tue 6 PM PT) | # | Video | URL |
 |---|---|---|---|
@@ -69,9 +69,24 @@ pieces (already pulled as clips).
 | 2027-01-05 | 11 | How stablecoin issuers make money: the mint/redeem glitch and the burn desk | https://youtu.be/s1uQuRlfjNM |
 | 2027-01-12 | 12 | The 5 levels of AGI (DeepMind) and where ChatGPT sits | https://youtu.be/LpgBiBG24JI |
 | 2027-01-19 | 13 | Is Arbitrum still a Layer 2? The $352M Bitget hack and the rollback | https://youtu.be/qztigBMo3OA (split out of #3, Ep 16 6:40–15:47; slot proposed, confirm or override) |
+| 2027-01-26 | 14 | What happens to Satoshi's bitcoin if the encryption breaks? Burn the coins or let them be stolen? | https://youtu.be/pz7ci3B7N24 (Ep 26 12:51–27:14, 10.6 min) |
+| 2027-02-02 | 15 | What is LoRA? Fine-tuning a model on a laptop, and why a probe beat it | https://youtu.be/e_FIXu2OLvM (Ep 25 20:30–31:31, 9.4 min) |
+| 2027-02-09 | 16 | Is OpenRouter safe? Where your prompts and API keys actually go | https://youtu.be/oTGpX890kso (Ep 25 1:39–11:19, 9.0 min) |
+| 2027-02-16 | 17 | What is mechanistic interpretability? Editing an AI one neuron at a time | https://youtu.be/77lw1vMycFY (Ep 22 9:28–17:29, 7.3 min) |
+| 2027-02-23 | 18 | What is private AI inference? Running a model inside a secure enclave | https://youtu.be/PKNBWqDTcIU (Ep 23 22:15–42:12, 11.3 min) |
+| 2027-03-02 | 19 | What does low float, high FDV mean? Why Anthropic's IPO looks like a token launch | https://youtu.be/zdsYaBreZks (Ep 24 33:59–42:01, 6.4 min) |
+| 2027-03-09 | 20 | Why does Amazon block AI shopping agents? | https://youtu.be/I_ruKW3z2b0 (Ep 25 31:36–38:03, 6.5 min) |
+| 2027-03-16 | 21 | What is witness encryption? The trustless Bitcoin bridge | https://youtu.be/M2RXPkEqkIk (Ep 26 45:59–49:47, 3.1 min, no hook) |
+| 2027-03-23 | 22 | What is P vs NP? 3-SAT and the Exponential Time Hypothesis, explained | https://youtu.be/FJX2OcHjqCA (Ep 21 41:50–53:35, 10.9 min) |
+| 2027-03-30 | 23 | What is EIP-7702? How one signature can drain a wallet | https://youtu.be/RvVdD5dk5wQ (Ep 21 5:23–10:09, 4.5 min) |
 
 All 12 uploaded 2026-10-20; #3 re-cut and #13 added 2026-10-22 (scheduled private, captions attached). Exact cut points: `episodes/standalones.json`
 (every boundary passed `verify_clips.py` incl. `--whisper`); copy: `episodes/standalones-copy.json`.
+
+Batch 2 (#14–23) cut from Eps 21–26 and uploaded 2026-12-10, scheduled private, captions attached, thumbnails owed.
+Ep 21 pieces come from a no-PiP re-render (the published master was purged). Source media for Eps 21–26 was
+purged after upload, so a re-cut needs the masters back from Takeout. Skipped: Ep 23 Liquid (dup of #6),
+Ep 24 screening-vendor block (off-limits). Ep 27 picks wait until it is live.
 
 ## How to cut one
 
