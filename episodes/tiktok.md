@@ -235,3 +235,21 @@ Captions = YouTube hook + sentence + "Full episode: Underpod." + dropdown-picked
 | 2026-12-12 21:00 | `ep26/short10-north-virginia` | https://www.tiktok.com/@underpodpodcast/video/7715814779482377494 |
 | 2026-12-13 19:00 | `ep26/short4-no-lock` | https://www.tiktok.com/@underpodpodcast/video/7715816605908880662 |
 | 2026-12-13 21:00 | `ep26/short8-galaxy-computer` | https://www.tiktok.com/@underpodpodcast/video/7715818427218251030 |
+
+## Ep 27 batch (scheduled 2026-12-10, doubles — 13 clips)
+
+| Date (ET) | Clip | URL |
+|---|---|---|
+| 2026-12-14 19:00 | `ep27/short1-ban-on-math` | https://www.tiktok.com/@underpodpodcast/video/7717799113928068374 |
+| 2026-12-14 21:00 | `ep27/short5-quail-legs` | https://www.tiktok.com/@underpodpodcast/video/7717800781755239702 |
+| 2026-12-15 19:00 | `ep27/short13-perp-arc` | https://www.tiktok.com/@underpodpodcast/video/7717802611184897302 |
+| 2026-12-15 21:00 | `ep27/short9-twitter` | https://www.tiktok.com/@underpodpodcast/video/7717804045808848150 |
+| 2026-12-16 19:00 | `ep27/short3-croissant` | https://www.tiktok.com/@underpodpodcast/video/7717805292448173334 |
+| 2026-12-16 21:00 | `ep27/short8-snowden` | https://www.tiktok.com/@underpodpodcast/video/7717806600295140630 |
+| 2026-12-17 19:00 | `ep27/short2-dog-fields-medal` | https://www.tiktok.com/@underpodpodcast/video/7717808079517027606 |
+| 2026-12-17 21:00 | `ep27/short6-8mm-film` | https://www.tiktok.com/@underpodpodcast/video/7717809749282131222 |
+| 2026-12-18 19:00 | `ep27/short10-ferrari` | https://www.tiktok.com/@underpodpodcast/video/7717811441616686358 |
+| 2026-12-18 21:00 | `ep27/short4-waterwheel` | https://www.tiktok.com/@underpodpodcast/video/7717813412000058627 |
+| 2026-12-19 19:00 | `ep27/short7-quantum-scam` | https://www.tiktok.com/@underpodpodcast/video/7717814809214897430 |
+| 2026-12-19 21:00 | `ep27/short11-soapbox` | https://www.tiktok.com/@underpodpodcast/video/7717816361355037955 |
+| 2026-12-20 19:00 | `ep27/short12-hungry-tokens` | owed: past the 10-day window, rerun tt_upload on/after 2026-12-11 |

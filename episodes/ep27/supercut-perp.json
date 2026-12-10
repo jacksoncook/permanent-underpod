@@ -1,0 +1,74 @@
+{
+ "source": "/Users/jcook/Personal/permanent-underpod/media/ep27/work/edited_raw.mov",
+ "out_dir": "/Users/jcook/Personal/permanent-underpod/media/clips/ep27",
+ "logo": "/Users/jcook/Personal/permanent-underpod/media/ep27/work/logo.png",
+ "audio_chain": "highpass=f=80,afftdn=nr=14:nf=-50:tn=1,volume=8dB,adynamicequalizer=dfrequency=6800:dqfactor=2.5:tfrequency=6800:tqfactor=2.5:mode=cutabove:threshold=0.01:ratio=4:range=8:attack=2:release=40,acompressor=threshold=-20dB:ratio=3:attack=15:release=250:knee=6,treble=f=9500:width_type=q:w=0.8:g=1.5,loudnorm=I=-16:TP=-1.5:LRA=5",
+ "workdir": "/Users/jcook/Personal/permanent-underpod/media/ep27/work",
+ "name": "short13-perp-arc",
+ "caption": {
+  "kicker": "PERP OF FORTUNE",
+  "title": "FLIP +$39.40, ETH +$2.87"
+ },
+ "snap": 0.05,
+ "pad": 0.06,
+ "pieces": [
+  {
+   "start": 1083.0,
+   "end": 1091.4,
+   "caption": {
+    "kicker": "PERP OF FORTUNE",
+    "title": "BITCOIN DOWN + SHORT ETH 25\u00d7"
+   },
+   "face_crops": [
+    [
+     0.0,
+     382,
+     "cut"
+    ],
+    [
+     4.52,
+     757,
+     "cut"
+    ]
+   ]
+  },
+  {
+   "start": 2872.97,
+   "end": 2878.4,
+   "caption": {
+    "kicker": "PERP OF FORTUNE",
+    "title": "-$30 TO +$35, 30 SEC LEFT"
+   },
+   "x": 864
+  },
+  {
+   "start": 2882.22,
+   "end": 2887.85,
+   "caption": {
+    "kicker": "PERP OF FORTUNE",
+    "title": "THE FLIP: +$38"
+   },
+   "face_crops": [
+    [
+     0.0,
+     10,
+     "cut"
+    ],
+    [
+     1.533,
+     382,
+     "cut"
+    ]
+   ]
+  },
+  {
+   "start": 3298.3,
+   "end": 3309.3,
+   "caption": {
+    "kicker": "PERP OF FORTUNE",
+    "title": "FLIP +$39.40, ETH +$2.87"
+   },
+   "x": 497
+  }
+ ]
+}

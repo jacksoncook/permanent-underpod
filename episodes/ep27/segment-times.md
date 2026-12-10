@@ -11,7 +11,7 @@ NSA section · 18 content cuts (10.5 min).**
 
 ## Episode video
 
-- **URL:** not uploaded (Jackson's manual upload).
+- **URL:** https://youtu.be/FyfmFWMCGZg (Jackson's manual upload; scheduled 2026-12-10 10 PM PT).
 - **File:** `media/ep27/Underpod - Ep 27 (Final Cut).mp4` (3.08 GB)
 - **Thumbnail:** `media/ep27/ep27-thumbnail.png` — "THE FIX BREAKS THE L2s" (Jackson, Chris, Tyler).
 - **Loudness:** delivered −15.65 LUFS integrated, −2.73 dBTP, LRA 3.8 (Ep 26 chain, target_lufs −11.8 /
@@ -49,6 +49,30 @@ NSA section · 18 content cuts (10.5 min).**
   Runtime is 68 s over the 45–55 target.
 - **Sync is unverified by ear.** Offsets rest on StreamYard filename start times. Sync bench on request.
 - **Not recorded:** agentic commerce, the Hex.pm agent, Cashu.
+
+## Clips
+
+13 vertical shorts, scheduled-private 2026-12-10, one a day at 2 PM PT (22:00 UTC), playlist Underpod Shorts.
+Cut from `edited_raw.mov`; spec `media/clips/ep27/clips.json`, perp arc `episodes/ep27/supercut-perp.json`, copy
+`media/clips/ep27/posting-copy.md`. TikTok: same 13 as doubles Dec 14–20 (see `episodes/tiktok.md`).
+`short12-hungry-tokens` is cut from `media/clips/ep27/_src/bite_fixed.mov`: the v2 bite has a 2-frame flash of
+stock Tyler at 55:51.9 (also in `likesub-bite-v2-full.mp4` at 13.47 s), frozen out for the short only.
+
+| Publishes (PT) | Clip | Title | Src (final) | URL |
+|---|---|---|---|---|
+| 2027-01-17 | `short1-ban-on-math` (12 s) | There's a Ban on Math Now, for Everyone but One Guy | 21:42 | https://youtu.be/f16G3d_EnEg |
+| 2027-01-18 | `short5-quail-legs` (16 s) | This AI Food Photo Is Just Rice | 34:07 | https://youtu.be/O2l8O9vjwH0 |
+| 2027-01-19 | `short13-perp-arc` (32 s) | Our Coin Flip Went From -$30 to +$39 in 30 Seconds | 18:03 | https://youtu.be/EIHh4oZsPRk |
+| 2027-01-20 | `short9-twitter` (12 s) | Believe Everything You See on Twitter, Immediately | 11:34 | https://youtu.be/KrRqq7e5qbw |
+| 2027-01-21 | `short3-croissant` (12 s) | All the French AI Model Can Do Is Draw a Croissant | 29:20 | https://youtu.be/4gtN8RBaOsk |
+| 2027-01-22 | `short8-snowden` (15 s) | You Can't Trust the NSA | 52:57 | https://youtu.be/Sdv9ZiyuKtE |
+| 2027-01-23 | `short2-dog-fields-medal` (16 s) | Can a Dog Win a Fields Medal? | 23:47 | https://youtu.be/C7gMleMjK6I |
+| 2027-01-24 | `short6-8mm-film` (16 s) | We Would Never Use AI. Except for Thumbnails. | 35:28 | https://youtu.be/I8FGrhe7p_U |
+| 2027-01-25 | `short10-ferrari` (19 s) | Ethereum Is a Ferrari Designed by a Committee | 16:40 | https://youtu.be/tADUmBOSxZo |
+| 2027-01-26 | `short4-waterwheel` (27 s) | A Data Center Powered by a Water Wheel | 29:38 | https://youtu.be/vGHTauTh3Ew |
+| 2027-01-27 | `short7-quantum-scam` (16 s) | What If AI Proves Quantum Computing Is a Scam? | 49:20 | https://youtu.be/WO4fk8W9d-s |
+| 2027-01-28 | `short11-soapbox` (11 s) | He Explained It So Well I Don't Have to Read It | 7:38 | https://youtu.be/8XvQqcITNr8 |
+| 2027-01-29 | `short12-hungry-tokens` (21 s) | Chris Spent His Food Money on AI Tokens | 55:40 | https://youtu.be/zv-aPy2Nn9g |
 
 ## Flags for Jackson
 

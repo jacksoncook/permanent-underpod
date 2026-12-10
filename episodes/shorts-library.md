@@ -1,6 +1,6 @@
 # Shorts library
 
-Every rendered vertical master, hardlinked flat into `media/clips/library/` (gitignored, 239 files). Ranked by lifetime YouTube views as of 2026-11-18 (`analytics/channel-data.json`); clips the pull predates and never-published alternates sort last; superseded re-uploads (ids no longer live) are left out. Regenerate: `python3 .claude/skills/clipify/scripts/shorts_library.py`.
+Every rendered vertical master, hardlinked flat into `media/clips/library/` (gitignored, 274 files). Ranked by lifetime YouTube views as of 2026-11-18 (`analytics/channel-data.json`); clips the pull predates and never-published alternates sort last; superseded re-uploads (ids no longer live) are left out. Regenerate: `python3 .claude/skills/clipify/scripts/shorts_library.py`.
 
 | # | Views | Ep | File | Title | Len | YouTube |
 |---|---|---|---|---|---|---|
@@ -243,3 +243,38 @@ Every rendered vertical master, hardlinked flat into `media/clips/library/` (git
 | 237 |  | 25 | `ep25-short7-browser-garbage.mp4` | The Internet Browser Is a Piece of Garbage | 22s | https://youtu.be/bMG6gjbd9nI (scheduled after the last analytics pull) |
 | 238 |  | 25 | `ep25-short8-dartboard.mp4` | How Does Amazon Know You're Not a Bot? | 13s | https://youtu.be/vmjJhgiQ9JE (scheduled after the last analytics pull) |
 | 239 |  | 25 | `ep25-short9-captcha.mp4` | Some AI Agents Can Solve Captchas. Mine Can't. | 21s | https://youtu.be/ZcR_QHTjUoc (scheduled after the last analytics pull) |
+| 240 |  | 26 | `ep26-_short12-perp-arc_pieces-body.mp4` | body | 33s | never published |
+| 241 |  | 26 | `ep26-_short12-perp-arc_pieces-p00.mp4` | p00 | 12s | never published |
+| 242 |  | 26 | `ep26-_short12-perp-arc_pieces-p01.mp4` | p01 | 5s | never published |
+| 243 |  | 26 | `ep26-_short12-perp-arc_pieces-p02.mp4` | p02 | 9s | never published |
+| 244 |  | 26 | `ep26-_short12-perp-arc_pieces-p03.mp4` | p03 | 7s | never published |
+| 245 |  | 26 | `ep26-short1-satoshi-auction.mp4` | The US Government Auctions Off Satoshi's Bitcoin | 14s | https://youtu.be/ab1-TSOiJ3Q (scheduled after the last analytics pull) |
+| 246 |  | 26 | `ep26-short10-north-virginia.mp4` | Is Everything You've Sent Online Already Saved? | 21s | https://youtu.be/YXctY-gxQ_A (scheduled after the last analytics pull) |
+| 247 |  | 26 | `ep26-short11-team-burn.mp4` | Burn Satoshi's Coins or Let Hackers Take Them? | 16s | https://youtu.be/CUcVBooy0TQ (scheduled after the last analytics pull) |
+| 248 |  | 26 | `ep26-short12-perp-arc.mp4` | We Bet $100 on the Encryption Panic and Made 94 Cents | 34s | https://youtu.be/YpKbQ9d0g-E (scheduled after the last analytics pull) |
+| 249 |  | 26 | `ep26-short2-google-email.mp4` | Google Threatened to Ban My 20-Year-Old Gmail | 29s | https://youtu.be/Eh21vjkexYY (scheduled after the last analytics pull) |
+| 250 |  | 26 | `ep26-short3-hot-car.mp4` | Why Claude Will Never Run in a Secure Enclave | 26s | https://youtu.be/SC_A9qs35dQ (scheduled after the last analytics pull) |
+| 251 |  | 26 | `ep26-short4-no-lock.mp4` | There's No Lock on the Door Anymore | 24s | https://youtu.be/s6qHM10LHA4 (scheduled after the last analytics pull) |
+| 252 |  | 26 | `ep26-short5-who-is-core.mp4` | Who Actually Runs Bitcoin? A Bunch of Dudes in a Chat | 11s | https://youtu.be/ENIzfKo_0so (scheduled after the last analytics pull) |
+| 253 |  | 26 | `ep26-short6-fork-chaos.mp4` | What If Tether and Circle Pick Different Forks? | 24s | https://youtu.be/fzWvX-cI-dQ (scheduled after the last analytics pull) |
+| 254 |  | 26 | `ep26-short7-bet-my-heart.mp4` | I Built an AI Tennis Betting Model, Then Ignored It | 16s | https://youtu.be/ky6IG80PLHY (scheduled after the last analytics pull) |
+| 255 |  | 26 | `ep26-short8-galaxy-computer.mp4` | You'd Need a Computer the Size of the Galaxy | 25s | https://youtu.be/-0Zw_bozHgk (scheduled after the last analytics pull) |
+| 256 |  | 26 | `ep26-short9-claude-screwed-me.mp4` | Hey Google AI, Tell Me Where Claude Screwed Me | 12s | https://youtu.be/vEFZsK8qU9I (scheduled after the last analytics pull) |
+| 257 |  | 27 | `ep27-_short13-perp-arc_pieces-body.mp4` | body | 30s | never published |
+| 258 |  | 27 | `ep27-_short13-perp-arc_pieces-p00.mp4` | p00 | 8s | never published |
+| 259 |  | 27 | `ep27-_short13-perp-arc_pieces-p01.mp4` | p01 | 5s | never published |
+| 260 |  | 27 | `ep27-_short13-perp-arc_pieces-p02.mp4` | p02 | 6s | never published |
+| 261 |  | 27 | `ep27-_short13-perp-arc_pieces-p03.mp4` | p03 | 11s | never published |
+| 262 |  | 27 | `ep27-short1-ban-on-math.mp4` | There's a Ban on Math Now, for Everyone but One Guy | 12s | https://youtu.be/f16G3d_EnEg (scheduled after the last analytics pull) |
+| 263 |  | 27 | `ep27-short10-ferrari.mp4` | Ethereum Is a Ferrari Designed by a Committee | 19s | https://youtu.be/tADUmBOSxZo (scheduled after the last analytics pull) |
+| 264 |  | 27 | `ep27-short11-soapbox.mp4` | He Explained It So Well I Don't Have to Read It | 11s | https://youtu.be/8XvQqcITNr8 (scheduled after the last analytics pull) |
+| 265 |  | 27 | `ep27-short12-hungry-tokens.mp4` | Chris Spent His Food Money on AI Tokens | 21s | https://youtu.be/zv-aPy2Nn9g (scheduled after the last analytics pull) |
+| 266 |  | 27 | `ep27-short13-perp-arc.mp4` | Our Coin Flip Went From -$30 to +$39 in 30 Seconds | 32s | https://youtu.be/EIHh4oZsPRk (scheduled after the last analytics pull) |
+| 267 |  | 27 | `ep27-short2-dog-fields-medal.mp4` | Can a Dog Win a Fields Medal? | 16s | https://youtu.be/C7gMleMjK6I (scheduled after the last analytics pull) |
+| 268 |  | 27 | `ep27-short3-croissant.mp4` | All the French AI Model Can Do Is Draw a Croissant | 12s | https://youtu.be/4gtN8RBaOsk (scheduled after the last analytics pull) |
+| 269 |  | 27 | `ep27-short4-waterwheel.mp4` | A Data Center Powered by a Water Wheel | 27s | https://youtu.be/vGHTauTh3Ew (scheduled after the last analytics pull) |
+| 270 |  | 27 | `ep27-short5-quail-legs.mp4` | This AI Food Photo Is Just Rice | 16s | https://youtu.be/O2l8O9vjwH0 (scheduled after the last analytics pull) |
+| 271 |  | 27 | `ep27-short6-8mm-film.mp4` | We Would Never Use AI. Except for Thumbnails. | 16s | https://youtu.be/I8FGrhe7p_U (scheduled after the last analytics pull) |
+| 272 |  | 27 | `ep27-short7-quantum-scam.mp4` | What If AI Proves Quantum Computing Is a Scam? | 16s | https://youtu.be/WO4fk8W9d-s (scheduled after the last analytics pull) |
+| 273 |  | 27 | `ep27-short8-snowden.mp4` | You Can't Trust the NSA | 15s | https://youtu.be/Sdv9ZiyuKtE (scheduled after the last analytics pull) |
+| 274 |  | 27 | `ep27-short9-twitter.mp4` | Believe Everything You See on Twitter, Immediately | 12s | https://youtu.be/KrRqq7e5qbw (scheduled after the last analytics pull) |
