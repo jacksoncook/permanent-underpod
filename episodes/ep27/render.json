@@ -1,0 +1,276 @@
+{
+ "out": "/Users/jcook/Personal/permanent-underpod/media/ep27/Underpod - Ep 27 (Final Cut).mp4",
+ "chain": "highpass=f=80,afftdn=nr=14:nf=-50:tn=1,volume=8dB,adynamicequalizer=dfrequency=6800:dqfactor=2.5:tfrequency=6800:tqfactor=2.5:mode=cutabove:threshold=0.01:ratio=4:range=8:attack=2:release=40,acompressor=threshold=-20dB:ratio=3:attack=15:release=250:knee=6,treble=f=9500:width_type=q:w=0.8:g=1.5,loudnorm=I=-16:TP=-1.5:LRA=5",
+ "target_lufs": -11.8,
+ "limit": 0.7,
+ "logo": {
+  "file": "logo.png",
+  "width": 170,
+  "alpha": 0.8,
+  "hide_during": [
+   "CARD_TITLE",
+   "CARD_END",
+   "BITE1_J",
+   "BITE1_C",
+   "BITE1_T",
+   "BITE2_J",
+   "BITE2_S",
+   "BITE2_C",
+   "BITE2_T",
+   "GEMINI"
+  ]
+ },
+ "sfx": [
+  {
+   "file": "sfx_whoosh.wav",
+   "block": "COLD_C",
+   "offset": -0.15
+  },
+  {
+   "file": "sfx_whoosh.wav",
+   "block": "COLD_B",
+   "offset": -0.15
+  },
+  {
+   "file": "sfx_whoosh.wav",
+   "block": "COLD_D",
+   "offset": -0.15
+  },
+  {
+   "file": "sfx_whoosh.wav",
+   "block": "INTRO",
+   "offset": -0.3
+  },
+  {
+   "file": "sfx_whoosh.wav",
+   "block": "BITE1_J",
+   "offset": -0.3
+  },
+  {
+   "file": "sfx_whoosh.wav",
+   "block": "B1",
+   "offset": -0.3
+  },
+  {
+   "file": "sfx_whoosh.wav",
+   "block": "B4B",
+   "offset": -0.3
+  },
+  {
+   "file": "sfx_whoosh.wav",
+   "block": "PERP",
+   "offset": -0.3
+  },
+  {
+   "file": "sfx_whoosh.wav",
+   "block": "ANTH_A",
+   "offset": -0.3
+  },
+  {
+   "file": "sfx_whoosh.wav",
+   "block": "SPELL",
+   "offset": -0.3
+  },
+  {
+   "file": "sfx_whoosh.wav",
+   "block": "FOOD",
+   "offset": -0.3
+  },
+  {
+   "file": "sfx_whoosh.wav",
+   "block": "L2_A",
+   "offset": -0.3
+  },
+  {
+   "file": "sfx_whoosh.wav",
+   "block": "NSA_A",
+   "offset": -0.3
+  },
+  {
+   "file": "sfx_whoosh.wav",
+   "block": "PERPFIN",
+   "offset": -0.3
+  },
+  {
+   "file": "sfx_whoosh.wav",
+   "block": "BITE2_J",
+   "offset": -0.3
+  },
+  {
+   "file": "sfx_whoosh.wav",
+   "block": "CARD_END",
+   "offset": -0.3
+  },
+  {
+   "file": "sfx_sting.wav",
+   "block": "CARD_END",
+   "offset": 0.0
+  },
+  {
+   "file": "sfx_likesub.wav",
+   "block": "BITE1_J",
+   "offset": 0.3
+  },
+  {
+   "file": "sfx_likesub.wav",
+   "block": "ANTH_B",
+   "offset": 113.117
+  },
+  {
+   "file": "sfx_likesub.wav",
+   "block": "BITE2_J",
+   "offset": 0.3
+  }
+ ],
+ "anim": [
+  {
+   "file": "wipe.mov",
+   "start": 18.187,
+   "end": 18.587,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "wipe.mov",
+   "start": 24.287,
+   "end": 24.687,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "wipe.mov",
+   "start": 32.187,
+   "end": 32.587,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "wipe.mov",
+   "start": 40.853,
+   "end": 41.253,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "wipe.mov",
+   "start": 107.787,
+   "end": 108.187,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "likesub.mov",
+   "start": 108.267,
+   "end": 114.267,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "wipe.mov",
+   "start": 118.82,
+   "end": 119.22,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "wipe.mov",
+   "start": 793.787,
+   "end": 794.187,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "wipe.mov",
+   "start": 1040.853,
+   "end": 1041.253,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "wipe.mov",
+   "start": 1133.087,
+   "end": 1133.487,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "likesub.mov",
+   "start": 1666.817,
+   "end": 1672.817,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "wipe.mov",
+   "start": 1808.687,
+   "end": 1809.087,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "wipe.mov",
+   "start": 2004.12,
+   "end": 2004.52,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "food1.mov",
+   "start": 2033.193,
+   "end": 2040.193,
+   "x": 0,
+   "y": 0,
+   "hide_logo": true
+  },
+  {
+   "file": "food2.mov",
+   "start": 2091.193,
+   "end": 2097.193,
+   "x": 0,
+   "y": 0,
+   "hide_logo": true
+  },
+  {
+   "file": "wipe.mov",
+   "start": 2151.453,
+   "end": 2151.853,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "wipe.mov",
+   "start": 3177.187,
+   "end": 3177.587,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "wipe.mov",
+   "start": 3298.32,
+   "end": 3298.72,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "wipe.mov",
+   "start": 3338.253,
+   "end": 3338.653,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "likesub.mov",
+   "start": 3338.733,
+   "end": 3344.733,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "wipe.mov",
+   "start": 3360.387,
+   "end": 3360.787,
+   "x": 0,
+   "y": 0
+  }
+ ]
+}

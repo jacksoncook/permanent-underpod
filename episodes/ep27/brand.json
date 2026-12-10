@@ -1,0 +1,221 @@
+{
+ "show": "UNDERPOD",
+ "show_main": "UNDERPOD",
+ "accent": [
+  255,
+  210,
+  74
+ ],
+ "source": "/Users/jcook/Personal/permanent-underpod/media/ep27/work/src/jackson_720.mp4",
+ "title_card": {
+  "bg_frame": 600,
+  "line": "EPISODE 27   ·   Bitcoin Changes the Locks",
+  "dur": 4.5
+ },
+ "end_card": {
+  "bg_frame": 4020,
+  "kicker": "NEXT WEEK ON",
+  "lines": [
+   "Perp of Fortune  ·  Two wins in a row. Can it last?",
+   "Not financial advice. Our opinions are ours, not our employers'."
+  ],
+  "cta": "LIKE  +  SUBSCRIBE",
+  "dur": 7
+ },
+ "lower_thirds": [
+  {
+   "name": "intro",
+   "kicker": "EPISODE 27",
+   "title": "BITCOIN CHANGES THE LOCKS"
+  },
+  {
+   "name": "plan",
+   "kicker": "THE BITCOIN PLAN",
+   "title": "NINE DEVS AND A NEW OUTPUT TYPE"
+  },
+  {
+   "name": "shrincs",
+   "kicker": "THE NEW SIGNATURES",
+   "title": "HASH-BASED, OR A 512-BIT CURVE"
+  },
+  {
+   "name": "fight",
+   "kicker": "THE FIGHT",
+   "title": "KEEP THE OLD CURVE, OR DROP IT?"
+  },
+  {
+   "name": "migrate",
+   "kicker": "THE MIGRATION",
+   "title": "HOW LONG TO MOVE EVERY COIN?"
+  },
+  {
+   "name": "satoshi",
+   "kicker": "SATOSHI'S COINS",
+   "title": "DO THEY HIT THE MARKET ALL AT ONCE?"
+  },
+  {
+   "name": "lattice",
+   "kicker": "WAIT A MINUTE",
+   "title": "WHY IS NOBODY TALKING ABOUT LATTICES?"
+  },
+  {
+   "name": "eth",
+   "kicker": "ETHEREUM",
+   "title": "THREE CURVES TO REPLACE, NOT ONE"
+  },
+  {
+   "name": "perp",
+   "kicker": "PERP OF FORTUNE",
+   "title": "SHORT ETH 25×  ·  BITCOIN DOWN"
+  },
+  {
+   "name": "anth",
+   "kicker": "THE CRYPTOGRAPHY BAN",
+   "title": "ONE AI LAB SAYS NO MORE CODE-BREAKING"
+  },
+  {
+   "name": "math",
+   "kicker": "THE BAN ON MATH",
+   "title": "DO YOU HAVE TO WORK AT THE LAB NOW?"
+  },
+  {
+   "name": "kyc",
+   "kicker": "OPEN MODELS",
+   "title": "A BILL TO KYC THE DOWNLOAD"
+  },
+  {
+   "name": "next",
+   "kicker": "WHAT'S NEXT?",
+   "title": "FIRST MATH. THEN MEDICINE?"
+  },
+  {
+   "name": "open",
+   "kicker": "OPEN LABS",
+   "title": "CAN THE OPEN MODELS KEEP UP?"
+  },
+  {
+   "name": "spell",
+   "kicker": "SPELLBREAKER",
+   "title": "REFUSALS: 89% DOWN TO 1.6%"
+  },
+  {
+   "name": "torn",
+   "kicker": "TORNADO CASH",
+   "title": "IS THE PRIVACY CURVE NEXT?"
+  },
+  {
+   "name": "food",
+   "kicker": "PET PEEVE",
+   "title": "AI FOOD PHOTOS ON THE MENU"
+  },
+  {
+   "name": "l2",
+   "kicker": "BITCOIN'S LAYER 2S",
+   "title": "WHAT SURVIVES THE UPGRADE?"
+  },
+  {
+   "name": "spark",
+   "kicker": "SPARK AND ARK",
+   "title": "\"POTENTIALLY TOTALLY BROKEN\""
+  },
+  {
+   "name": "fees",
+   "kicker": "BLOCK SPACE",
+   "title": "60× BIGGER SIGNATURES, SAME SIZE BLOCKS"
+  },
+  {
+   "name": "thresh",
+   "kicker": "THRESHOLD SIGNATURES",
+   "title": "FROST, GONE. GG20, GONE."
+  },
+  {
+   "name": "curve",
+   "kicker": "CONTRARIAN CORNER",
+   "title": "JUST USE A BIGGER CURVE"
+  },
+  {
+   "name": "nsa",
+   "kicker": "TRUST THE NSA?",
+   "title": "NOBODY WILL SAY WHAT ACTUALLY BROKE"
+  },
+  {
+   "name": "trip",
+   "kicker": "THE TRIPWIRE",
+   "title": "IF THE 512-BIT CURVE BREAKS, IT SHUTS OFF"
+  }
+ ],
+ "stats": [
+  {
+   "name": "coldopen",
+   "kicker": "EPISODE 27",
+   "main": "In this pod…"
+  },
+  {
+   "name": "tease",
+   "kicker": "PERP OF FORTUNE",
+   "main": "the flip settles in the last 30 seconds"
+  },
+  {
+   "name": "asked",
+   "kicker": "AS REQUESTED",
+   "main": "a waterwheel-powered data center"
+  },
+  {
+   "name": "size",
+   "kicker": "SIGNATURE SIZE",
+   "main": "6 to 7 KB, about 60× today's"
+  },
+  {
+   "name": "cost",
+   "kicker": "TYLER'S GUESS",
+   "main": "eight figures to crack one key"
+  },
+  {
+   "name": "ferrari",
+   "kicker": "CHRIS",
+   "main": "\"a Ferrari designed by a committee\""
+  },
+  {
+   "name": "dog",
+   "kicker": "TYLER",
+   "main": "\"I'm not betting on my dog to win a Fields Medal\""
+  },
+  {
+   "name": "fix",
+   "kicker": "CORRECTION",
+   "main": "a 512-bit curve keeps Spark alive, for now"
+  },
+  {
+   "name": "gone",
+   "kicker": "CHRIS",
+   "main": "\"one day you just wake up and your money's gone\""
+  }
+ ],
+ "thumbnail": {
+  "text": "THE FIX BREAKS THE L2s",
+  "out": "/Users/jcook/Personal/permanent-underpod/media/ep27/ep27-thumbnail.png",
+  "faces": [
+   {
+    "track": "chris",
+    "t": 3559.0,
+    "cx": 640,
+    "top": 60,
+    "h": 660
+   },
+   {
+    "track": "jackson",
+    "t": 3150.5,
+    "cx": 240,
+    "top": 130,
+    "h": 590
+   },
+   {
+    "track": "tyler",
+    "t": 3152.0,
+    "cx": 1040,
+    "top": 140,
+    "h": 580
+   }
+  ]
+ }
+}

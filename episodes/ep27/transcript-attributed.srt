@@ -1,0 +1,3023 @@
+1
+00:00:00,000 --> 00:00:06,760
+Chris: I think it's worth mentioning, adjacent to this, that every threshold signature scheme
+
+2
+00:00:06,760 --> 00:00:08,680
+Chris: is also broken.
+
+3
+00:00:08,680 --> 00:00:11,520
+Chris: So like, frost, gone.
+
+4
+00:00:11,520 --> 00:00:13,480
+Chris: This is over.
+
+5
+00:00:13,480 --> 00:00:14,480
+Chris: Done.
+
+6
+00:00:14,480 --> 00:00:16,160
+Chris: Oh my god.
+
+7
+00:00:16,160 --> 00:00:23,560
+Jackson: I'm sure the French model, all it can do is like smoke a cigarette and generate an image
+
+8
+00:00:23,560 --> 00:00:24,760
+Jackson: of a croissant.
+
+9
+00:00:24,760 --> 00:00:31,760
+Tyler: And a dog win a fields medal at this point, like I'm not betting on my dog to win a fields
+
+10
+00:00:31,760 --> 00:00:32,760
+Chris: medal.
+
+11
+00:00:32,760 --> 00:00:41,940
+Insert: Oh my, this is the greatest Delta hedge of all time.
+
+12
+00:00:41,940 --> 00:00:43,480
+Jackson: What's going on everybody?
+
+13
+00:00:43,480 --> 00:00:45,760
+Jackson: Welcome to the second week of December.
+
+14
+00:00:45,760 --> 00:00:48,440
+Jackson: You're here with the Underpod and this is Jackson Keh.
+
+15
+00:00:48,440 --> 00:00:51,080
+Jackson: Who else is here?
+
+16
+00:00:51,080 --> 00:00:54,160
+Tyler: Hey, it's Tyler.
+
+17
+00:00:54,160 --> 00:00:57,000
+Chris: It's Chris.
+
+18
+00:00:57,000 --> 00:01:02,520
+Jackson: This is the Schrodinger's podcast where we are both here and not here at the same time
+
+19
+00:01:02,520 --> 00:01:09,160
+Jackson: living through this quantum reality where everything is broken and nothing is safe.
+
+20
+00:01:09,160 --> 00:01:17,000
+Jackson: The first thing we're going to jump into today is the Bitcoin response to moving to post
+
+21
+00:01:17,000 --> 00:01:19,680
+Jackson: quantum last week.
+
+22
+00:01:19,680 --> 00:01:24,920
+Jackson: As you guys all know, the NSA was like, yo, we got to move post quantum ASAP.
+
+23
+00:01:24,920 --> 00:01:30,640
+Jackson: And then nine core devs came together and said, our top priority is making Bitcoin post
+
+24
+00:01:30,640 --> 00:01:32,120
+Jackson: quantum.
+
+25
+00:01:32,120 --> 00:01:34,120
+Jackson: And now we've got a timeline.
+
+26
+00:01:34,120 --> 00:01:41,460
+Jackson: They're aiming for end of January and even a proposal with shrinks, Tyler, Chris, what
+
+27
+00:01:41,460 --> 00:01:50,480
+Jackson: do you think, uh, about shrinks and, and all this progress, yo, like, and subscribe.
+
+28
+00:01:50,480 --> 00:01:54,120
+Chris: I've been hungry for so long, like several, I thought it was a one-time thing.
+
+29
+00:01:54,120 --> 00:01:56,520
+Chris: I've been hungry for several weeks.
+
+30
+00:01:56,520 --> 00:01:59,600
+Tyler: I'll let you guys handle it.
+
+31
+00:01:59,600 --> 00:02:06,840
+Tyler: Uh, yeah, so it's really awesome to see the Bitcoin dev community kick into high gear.
+
+32
+00:02:06,840 --> 00:02:14,600
+Tyler: I think that this is like, you're getting total legends coming back into the game and
+
+33
+00:02:14,600 --> 00:02:18,960
+Tyler: just like taking the baton, like people like Peter Woolith.
+
+34
+00:02:18,960 --> 00:02:24,360
+Tyler: Um, and I think there's just like a lot of amazing can do energy and Bitcoin dev community
+
+35
+00:02:24,360 --> 00:02:26,160
+Tyler: right now to get this done.
+
+36
+00:02:26,160 --> 00:02:31,940
+Tyler: I think there's nothing like a crisis to try to like kind of catalyze people to, you know,
+
+37
+00:02:31,940 --> 00:02:34,960
+Tyler: to make moves.
+
+38
+00:02:34,960 --> 00:02:40,020
+Tyler: So the proposal, I think it's like nine devs said that they were working on this.
+
+39
+00:02:40,020 --> 00:02:46,000
+Tyler: I think it's just because those were the nine people who kind of like were in the IRC chat
+
+40
+00:02:46,000 --> 00:02:49,360
+Tyler: at the right time to start coordinating and like put out a statement.
+
+41
+00:02:49,360 --> 00:02:56,360
+Tyler: Um, but yeah, basically they, they want to move to, they, they are going to put together
+
+42
+00:02:56,360 --> 00:02:58,100
+Tyler: a proposal by January.
+
+43
+00:02:58,100 --> 00:03:02,500
+Tyler: Uh, I think they've already shared some drafts of that proposal and basically what it looks
+
+44
+00:03:02,500 --> 00:03:06,900
+Tyler: like is that there's going to be a new output type on Bitcoin.
+
+45
+00:03:06,900 --> 00:03:16,640
+Tyler: That output type is going to be a kind of modified taproot where the with, with taproot
+
+46
+00:03:16,640 --> 00:03:22,800
+Tyler: is basically like a Merkel, a tree where you can kind of nest different spending conditions.
+
+47
+00:03:22,800 --> 00:03:29,040
+Tyler: And so it's that combined with, uh, the original taproot had like also just a signing key kind
+
+48
+00:03:29,040 --> 00:03:31,260
+Tyler: of at the top level.
+
+49
+00:03:31,260 --> 00:03:36,020
+Tyler: So you could either sign with the exposed pub key, uh, or you could kind of traverse
+
+50
+00:03:36,020 --> 00:03:39,720
+Tyler: into the tree and sign with some other hidden spending condition.
+
+51
+00:03:39,720 --> 00:03:45,060
+Tyler: Obviously having a exposed pub key in the stand edge is no bueno, uh, cause that is
+
+52
+00:03:45,060 --> 00:03:49,240
+Tyler: something that a, you know, is vulnerable when you have the pub key there, if there's
+
+53
+00:03:49,240 --> 00:03:53,960
+Tyler: some kind of way to, um, you know, factor the private key from the pub key, you don't
+
+54
+00:03:53,960 --> 00:03:54,960
+Tyler: want that exposed.
+
+55
+00:03:54,960 --> 00:03:57,200
+Tyler: Um, and so they're disabling that.
+
+56
+00:03:57,200 --> 00:04:03,560
+Tyler: And then within the possible spending conditions, I think the only types of signatures that
+
+57
+00:04:03,560 --> 00:04:10,580
+Tyler: they will allow is one is shrinks, which is the Bitcoin's hash base signature proposal
+
+58
+00:04:10,580 --> 00:04:14,200
+Tyler: that has been worked on for like one to two years.
+
+59
+00:04:14,200 --> 00:04:17,240
+Tyler: So it's not like this just kicked into gear and in a week they invented this whole new
+
+60
+00:04:17,240 --> 00:04:18,240
+Tyler: proposal.
+
+61
+00:04:18,240 --> 00:04:19,240
+Tyler: This was already a BIP.
+
+62
+00:04:19,240 --> 00:04:21,200
+Tyler: There's already a lot of research that's gone into this.
+
+63
+00:04:21,200 --> 00:04:24,880
+Tyler: It's been something that's, uh, I think the narrative is that the Bitcoin developers like
+
+64
+00:04:24,880 --> 00:04:27,160
+Tyler: dropped the ball, they weren't paying attention.
+
+65
+00:04:27,160 --> 00:04:32,320
+Tyler: I think that that is like absurdly false and misinformation, but yeah, one of the spending
+
+66
+00:04:32,320 --> 00:04:33,840
+Tyler: conditions would be shrinks.
+
+67
+00:04:33,840 --> 00:04:46,040
+Tyler: Another one would be a, um, 512 bit elliptic curve, um, because part of the NSA's disclosure
+
+68
+00:04:46,040 --> 00:04:50,720
+Tyler: said that like, that is one acceptable form of security.
+
+69
+00:04:50,720 --> 00:04:54,240
+Tyler: Um, and so that those are two different spending conditions.
+
+70
+00:04:54,240 --> 00:05:00,080
+Tyler: The trade off there is that, um, the signature size for shrinks is on the order I think of
+
+71
+00:05:00,080 --> 00:05:11,120
+Tyler: like six or seven kilobytes, um, which I believe is yeah, like 60 times bigger than a elliptic
+
+72
+00:05:11,120 --> 00:05:12,120
+Tyler: curve signature.
+
+73
+00:05:12,120 --> 00:05:17,900
+Tyler: And if you think of Bitcoin's block space is like very precious, both, uh, it's limited
+
+74
+00:05:17,900 --> 00:05:19,800
+Tyler: and also you have to pay for it.
+
+75
+00:05:19,800 --> 00:05:24,360
+Tyler: If everyone is going to be transacting in these huge giant signatures on shrinks, that's
+
+76
+00:05:24,360 --> 00:05:25,360
+Tyler: going to be a problem.
+
+77
+00:05:25,360 --> 00:05:26,760
+Tyler: That's going to be expensive for everyone.
+
+78
+00:05:26,760 --> 00:05:33,440
+Tyler: Or you could go in the meantime with this, um, other elliptic curve version that is supposedly
+
+79
+00:05:33,440 --> 00:05:34,440
+Tyler: still safe.
+
+80
+00:05:34,440 --> 00:05:37,240
+Tyler: So those are like two options that I think you can also even just mix and match.
+
+81
+00:05:37,240 --> 00:05:41,480
+Tyler: So you could say like, I want both or I want one or the other.
+
+82
+00:05:41,480 --> 00:05:47,600
+Tyler: Um, and that gives you additional additive security because if the elliptic curve thing
+
+83
+00:05:47,600 --> 00:05:52,040
+Tyler: turns out to be a little bit vulnerable and then you also have it locked behind shrinks,
+
+84
+00:05:52,040 --> 00:05:54,260
+Tyler: you know, that could save you or vice versa.
+
+85
+00:05:54,260 --> 00:05:56,360
+Tyler: Shrinks is a hash basically is your scheme.
+
+86
+00:05:56,360 --> 00:05:58,320
+Tyler: It's much less battle tested.
+
+87
+00:05:58,320 --> 00:06:03,000
+Tyler: If that is vulnerable, then maybe you're glad that you have your coins behind 512 bit you
+
+88
+00:06:03,000 --> 00:06:04,000
+Tyler: CDSA.
+
+89
+00:06:04,000 --> 00:06:09,200
+Tyler: Um, and then there are two other kind of more controversial parts of this proposal, uh, that
+
+90
+00:06:09,200 --> 00:06:11,300
+Tyler: are maybe worth covering.
+
+91
+00:06:11,300 --> 00:06:17,900
+Tyler: So one of them is that they did not include, um, you, you would not be able to spend out
+
+92
+00:06:17,900 --> 00:06:28,320
+Tyler: of this output type from the traditional sec P K 256 K six P sec P 256 K signature.
+
+93
+00:06:28,320 --> 00:06:33,960
+Tyler: Um, and a lot of Bitcoiners want that still not because they necessarily want to keep
+
+94
+00:06:33,960 --> 00:06:38,760
+Tyler: using it solo forever, but like their opinion is basically like, if we're going to have
+
+95
+00:06:38,760 --> 00:06:44,000
+Tyler: this additive thing where, okay, let's say we all want to use shrink signatures.
+
+96
+00:06:44,000 --> 00:06:47,600
+Tyler: That's already 60 times what my old signature was.
+
+97
+00:06:47,600 --> 00:06:51,280
+Tyler: So I might as well tack on like one of the versions of the old signatures and make it,
+
+98
+00:06:51,280 --> 00:06:57,240
+Tyler: you know, 61 times bigger than it was previously because you get like all of the security with
+
+99
+00:06:57,240 --> 00:06:59,900
+Tyler: the old signature plus all the security with the new signature.
+
+100
+00:06:59,900 --> 00:07:06,920
+Tyler: And so like people are a little paranoid that some of this situation is just like people
+
+101
+00:07:06,920 --> 00:07:18,720
+Tyler: kind of manufacture and consent to, um, to get people to upgrade onto NSA, um, you know,
+
+102
+00:07:18,720 --> 00:07:24,320
+Tyler: like owned crypto, uh, you know, NSA, like they have a backdoor, um, and they don't want
+
+103
+00:07:24,320 --> 00:07:28,400
+Tyler: to give up their precious, uh, 256 K curve.
+
+104
+00:07:28,400 --> 00:07:33,040
+Tyler: Um, and that's something that I think is now being considered is adding that in.
+
+105
+00:07:33,040 --> 00:07:38,560
+Tyler: So it could be an additional thing, um, so yeah, that that's controversy there.
+
+106
+00:07:38,560 --> 00:07:40,960
+Tyler: And then there's another thing with a trip wire, but I'm going to take a little bit of
+
+107
+00:07:40,960 --> 00:07:43,440
+Tyler: a breather cause I've just been, uh, on a soapbox.
+
+108
+00:07:43,440 --> 00:07:45,180
+Chris: No, I mean, it's, it's great.
+
+109
+00:07:45,180 --> 00:07:47,080
+Chris: I, I don't even have to read the bib now.
+
+110
+00:07:47,080 --> 00:07:49,080
+Chris: Like I know everything about it.
+
+111
+00:07:49,080 --> 00:07:54,760
+Chris: Um, so I'm wondering, so the proposal is that everybody with like a traditional like segwit
+
+112
+00:07:54,760 --> 00:07:59,440
+Chris: or taproot Bitcoin address migrate their funds to a new Sphinx address.
+
+113
+00:07:59,440 --> 00:08:01,600
+Chris: Is that correct?
+
+114
+00:08:01,600 --> 00:08:05,680
+Tyler: Um, yeah, I think that's the intention.
+
+115
+00:08:05,680 --> 00:08:14,320
+Tyler: Um, and if you were to do that and say every single output and an, uh, old, you know, output
+
+116
+00:08:14,320 --> 00:08:21,960
+Tyler: type needs to get migrated, um, that would take on the order of like two years where
+
+117
+00:08:21,960 --> 00:08:26,880
+Tyler: like every single transaction on Bitcoin is just a migration transaction, uh, which would
+
+118
+00:08:26,880 --> 00:08:27,880
+Tyler: be crazy.
+
+119
+00:08:27,880 --> 00:08:33,240
+Tyler: Um, but if you actually do it on the basis of we need to migrate, let's say the most
+
+120
+00:08:33,240 --> 00:08:39,280
+Tyler: valuable outputs first kind of like stack rank it, then you can migrate, I think 90%
+
+121
+00:08:39,280 --> 00:08:44,120
+Tyler: of vulnerable Bitcoin within like one day, because you basically have like a power law
+
+122
+00:08:44,120 --> 00:08:49,160
+Tyler: where most Bitcoin is in, um, you know, very big outputs.
+
+123
+00:08:49,160 --> 00:08:54,320
+Tyler: And then there's like a long tail of like a bunch of really small outputs, which are
+
+124
+00:08:54,320 --> 00:09:00,360
+Tyler: like, it's debatable how much those are worth salvaging.
+
+125
+00:09:00,360 --> 00:09:05,320
+Tyler: Or like if it, I guess the bigger thing is it's debatable if those would ever be economical
+
+126
+00:09:05,320 --> 00:09:11,640
+Tyler: to attack assuming that there isn't like a full breakage of the CDSA, which it doesn't
+
+127
+00:09:11,640 --> 00:09:15,780
+Tyler: seem like there is because NSA still said that you could do a 512 bit.
+
+128
+00:09:15,780 --> 00:09:24,600
+Tyler: So like that suggests that there is some level of, you know, uh, of, of bits with an easy
+
+129
+00:09:24,600 --> 00:09:26,800
+Tyler: that makes it very safe.
+
+130
+00:09:26,800 --> 00:09:32,680
+Tyler: And then that basically means that there's like, uh, um, like a cost benefit calculation
+
+131
+00:09:32,680 --> 00:09:36,600
+Tyler: of trying to brute force one of these keys and you would never do it for a tiny teen
+
+132
+00:09:36,600 --> 00:09:37,600
+Tyler: tiny output.
+
+133
+00:09:37,600 --> 00:09:39,520
+Tyler: So that's like not something that we should worry about too much.
+
+134
+00:09:39,520 --> 00:09:40,520
+Chris: Right.
+
+135
+00:09:40,520 --> 00:09:41,520
+Chris: Makes perfect sense.
+
+136
+00:09:41,520 --> 00:09:47,560
+Chris: Um, so yeah, I mean, I've heard like 80 bits of entropy or like 80 bits thrown around in
+
+137
+00:09:47,560 --> 00:09:52,880
+Chris: terms of like the weakening of the 256, uh, bit curves.
+
+138
+00:09:52,880 --> 00:09:55,400
+Chris: So I mean, like, even in that case, like it doesn't make sense.
+
+139
+00:09:55,400 --> 00:10:01,820
+Chris: Like you're saying to throw compute at like one Bitcoin, even depending on how expensive
+
+140
+00:10:01,820 --> 00:10:02,820
+Chris: compute is.
+
+141
+00:10:02,820 --> 00:10:03,820
+Tyler: Yeah.
+
+142
+00:10:03,820 --> 00:10:07,520
+Tyler: I've seen people try to do like back of the envelope calculations on that.
+
+143
+00:10:07,520 --> 00:10:13,320
+Tyler: And I think suffice to say it's like eight figures to like, do like one key potentially.
+
+144
+00:10:13,320 --> 00:10:20,240
+Tyler: Um, so even at that degraded security level, it's like probably not an issue for most people.
+
+145
+00:10:20,240 --> 00:10:22,080
+Jackson: All right.
+
+146
+00:10:22,080 --> 00:10:27,760
+Jackson: Back on the like freezing Satoshi's coins are not freezing Satoshi's coins thing.
+
+147
+00:10:27,760 --> 00:10:32,540
+Jackson: I think like a misnomer that at least I had last week, but I've like thought about it
+
+148
+00:10:32,540 --> 00:10:37,840
+Jackson: more is the time that it would take to crack each of the wallets since all of Satoshi's
+
+149
+00:10:37,840 --> 00:10:39,880
+Jackson: coins aren't in a single wallet.
+
+150
+00:10:39,880 --> 00:10:40,880
+Jackson: That's correct.
+
+151
+00:10:40,880 --> 00:10:41,880
+Jackson: Right.
+
+152
+00:10:41,880 --> 00:10:47,880
+Jackson: So wouldn't the Satoshi coins like be introduced over a period of time?
+
+153
+00:10:47,880 --> 00:10:52,480
+Jackson: For example, if it takes one week to crack one of the wallets, then these coins are actually
+
+154
+00:10:52,480 --> 00:10:57,360
+Jackson: coming in like incrementally rather than all at once flooding the market.
+
+155
+00:10:57,360 --> 00:11:03,920
+Jackson: Is that an appropriate understanding depending on how easy it is to crack these curves?
+
+156
+00:11:03,920 --> 00:11:04,920
+Tyler: I think so.
+
+157
+00:11:04,920 --> 00:11:09,960
+Tyler: But I think that there's potentially more like there's different stuff that I don't
+
+158
+00:11:09,960 --> 00:11:13,440
+Tyler: understand that I think could come into play where it's like if you crack one, it might
+
+159
+00:11:13,440 --> 00:11:18,960
+Tyler: be a little bit easier to crack another assuming that they're from some kind of like, um, like
+
+160
+00:11:18,960 --> 00:11:26,960
+Tyler: shared kind of upstream source of entropy or something like a ex pub ex privilege.
+
+161
+00:11:26,960 --> 00:11:30,540
+Tyler: So I don't know the exact answer to that, but I thought I saw people alluding to that
+
+162
+00:11:30,540 --> 00:11:32,560
+Tyler: maybe being the case on Twitter.
+
+163
+00:11:32,560 --> 00:11:33,560
+Jackson: Okay.
+
+164
+00:11:33,560 --> 00:11:38,480
+Tyler: And as you know, you should take everything you see on Twitter at face value and believe
+
+165
+00:11:38,480 --> 00:11:39,480
+Tyler: it immediately.
+
+166
+00:11:39,480 --> 00:11:44,600
+Tyler: If the past week has taught us anything, that's the way to it's on Twitter, freak out, migrate
+
+167
+00:11:44,600 --> 00:11:45,600
+Chris: to lattices.
+
+168
+00:11:45,600 --> 00:11:50,560
+Chris: What I think is interesting is that nobody is talking about lattices like no one on ETH,
+
+169
+00:11:50,560 --> 00:11:51,560
+Chris: no one on Bitcoin.
+
+170
+00:11:51,560 --> 00:11:55,560
+Chris: I haven't heard a single mention of maybe stock net has mentioned lattices, which is
+
+171
+00:11:55,560 --> 00:11:57,160
+Chris: suspicious in of itself.
+
+172
+00:11:57,160 --> 00:11:58,160
+Chris: Yeah.
+
+173
+00:11:58,160 --> 00:12:05,360
+Tyler: Oh, if you were truly a conspiracy person, you'd be like, okay, actually lattices is the
+
+174
+00:12:05,360 --> 00:12:07,160
+Tyler: best of all of these.
+
+175
+00:12:07,160 --> 00:12:13,200
+Tyler: And then they put out this like giga brain, um, galactic constant hit piece on it two
+
+176
+00:12:13,200 --> 00:12:18,280
+Tyler: days before, uh, to make it, people be like, Oh, like lattices, I don't really like that.
+
+177
+00:12:18,280 --> 00:12:22,240
+Tyler: And then they put out like the real FUD against ECDSA and that drives everyone in a hash based
+
+178
+00:12:22,240 --> 00:12:27,800
+Tyler: cryptography, but also my understanding of hash based cryptography is that like literally
+
+179
+00:12:27,800 --> 00:12:30,120
+Tyler: shrinks, which is what Bitcoin is using.
+
+180
+00:12:30,120 --> 00:12:35,640
+Tyler: The only thing it like kind of relies on or assumes is, um, shot two, five, six, which
+
+181
+00:12:35,640 --> 00:12:42,480
+Tyler: is like, you know, Bitcoin already relies on that quite, uh, critically, um, so you're
+
+182
+00:12:42,480 --> 00:12:44,820
+Tyler: not introducing necessarily new primitives.
+
+183
+00:12:44,820 --> 00:12:50,480
+Tyler: You're just kind of reusing something that's already super relied on with shrinks.
+
+184
+00:12:50,480 --> 00:12:58,600
+Tyler: Um, and that, that I think is much less like, I think hash based signatures predate maybe
+
+185
+00:12:58,600 --> 00:13:01,120
+Tyler: even elliptic curve cryptography.
+
+186
+00:13:01,120 --> 00:13:10,160
+Tyler: So it's not, uh, something that's super novel, um, so hopefully that indicates that it's
+
+187
+00:13:10,160 --> 00:13:15,080
+Tyler: not completely backdoored and we've all been played.
+
+188
+00:13:15,080 --> 00:13:22,360
+Jackson: And Chris, uh, what does like, you know, we love Bitcoin here on the, on the under pod,
+
+189
+00:13:22,360 --> 00:13:29,160
+Jackson: but what's going on for Ethereum, Solana and stable coins with the, the developments are
+
+190
+00:13:29,160 --> 00:13:32,200
+Jackson: those chains and impacted at all?
+
+191
+00:13:32,200 --> 00:13:33,200
+Chris: Yeah.
+
+192
+00:13:33,200 --> 00:13:37,000
+Chris: Well, so I, so Bitcoin has one curve to change, right?
+
+193
+00:13:37,000 --> 00:13:42,560
+Chris: They have this sec P two, five, six K one curve that everybody knows and loves.
+
+194
+00:13:42,560 --> 00:13:46,520
+Jackson: Uh, it is, it is an absolute mouthful.
+
+195
+00:13:46,520 --> 00:13:48,040
+Chris: Ethereum has three, I think.
+
+196
+00:13:48,040 --> 00:13:51,800
+Chris: So they have the act is a sec P curve for signing.
+
+197
+00:13:51,800 --> 00:13:58,920
+Chris: There's another curve that's used, um, to like for validators to sign, uh, or something.
+
+198
+00:13:58,920 --> 00:14:01,520
+Chris: Uh, there's a, there's a third one in there somewhere.
+
+199
+00:14:01,520 --> 00:14:07,040
+Chris: So like Ethereum out the gate has like a lot of, uh, cryptographic primitives to replace
+
+200
+00:14:07,040 --> 00:14:12,080
+Chris: in terms of the signing one, which is obviously the one that Bitcoin has to replace, uh, which
+
+201
+00:14:12,080 --> 00:14:14,640
+Chris: you know, is like signing for your wallet.
+
+202
+00:14:14,640 --> 00:14:21,640
+Chris: Um, if they just put out today, the Ethereum foundation, uh, a proposal for lean Sphinx,
+
+203
+00:14:21,640 --> 00:14:26,400
+Chris: which is a version of Sphinx that is substantially bigger than shrinks.
+
+204
+00:14:26,400 --> 00:14:31,920
+Chris: Um, but it uses, you know, the Ethereum hashing function, Kekak two, five, six, uh, so it's
+
+205
+00:14:31,920 --> 00:14:34,280
+Chris: already enshrined in the protocol.
+
+206
+00:14:34,280 --> 00:14:40,040
+Chris: And there's this kind of like weird series of EIPs, which are Ethereum improvement protocols
+
+207
+00:14:40,040 --> 00:14:43,760
+Chris: that they want to jam together to get people to be able to migrate.
+
+208
+00:14:43,760 --> 00:14:49,840
+Chris: So like, um, what, like one of them is this like frame transactions, which is a new transaction
+
+209
+00:14:49,840 --> 00:14:55,240
+Chris: type that allows you to, uh, sort of bring your own sign on, uh, and then that they're
+
+210
+00:14:55,240 --> 00:15:03,540
+Chris: planning to migrate people's EOAs across by, uh, turning them into basically like smart
+
+211
+00:15:03,540 --> 00:15:04,540
+Chris: contract accounts.
+
+212
+00:15:04,540 --> 00:15:09,960
+Chris: There's this thing called EIP 7702 that lets you delegate basically the power of attorney
+
+213
+00:15:09,960 --> 00:15:12,720
+Chris: of your account from one thing to another thing.
+
+214
+00:15:12,720 --> 00:15:15,080
+Chris: Uh, and they're planning to hijack that.
+
+215
+00:15:15,080 --> 00:15:20,400
+Chris: Uh, and, uh, basically, you know, when you log onto Ethereum in this postcard, that was
+
+216
+00:15:20,400 --> 00:15:21,400
+Tyler: the thing that got.
+
+217
+00:15:21,400 --> 00:15:22,400
+Jackson: Yeah, exactly.
+
+218
+00:15:22,400 --> 00:15:23,400
+Jackson: You get it.
+
+219
+00:15:23,400 --> 00:15:24,400
+Jackson: All right.
+
+220
+00:15:24,400 --> 00:15:28,560
+Chris: I went to the rescue EIP 7702.
+
+221
+00:15:28,560 --> 00:15:34,560
+Chris: So the plan is to piggyback that, uh, after asking permission from the Binance hacker,
+
+222
+00:15:34,560 --> 00:15:40,680
+Chris: uh, and then point the existing EOA accounts, so normal Ethereum accounts to these new account
+
+223
+00:15:40,680 --> 00:15:46,800
+Chris: abstracted wallets, which will then have like support a pluggable, uh, basically signer.
+
+224
+00:15:46,800 --> 00:15:53,400
+Chris: So I read a post by Vitalik where he said basically, dude, like everything, Ethereum,
+
+225
+00:15:53,400 --> 00:15:57,600
+Tyler: this just sounds so mindbendingly complex.
+
+226
+00:15:57,600 --> 00:15:58,920
+Tyler: And I don't know if it's needlessly.
+
+227
+00:15:58,920 --> 00:16:05,980
+Chris: So no, you have to, you have to have a certain level of taste, but yeah, the pointing at
+
+228
+00:16:05,980 --> 00:16:11,600
+Chris: things and several EIPs are required to do something very basic here.
+
+229
+00:16:11,600 --> 00:16:16,600
+Chris: Um, but, but the, I think the upshot is that like, they don't want to do it again, right?
+
+230
+00:16:16,600 --> 00:16:23,840
+Chris: So if it turns out that lean Sphinx is, uh, not lean or, or, you know, not particularly
+
+231
+00:16:23,840 --> 00:16:28,560
+Chris: secure, um, I think they want to be able to plug in new forms of cryptography and not
+
+232
+00:16:28,560 --> 00:16:31,160
+Chris: have to go through all this again.
+
+233
+00:16:31,160 --> 00:16:36,760
+Chris: And so like that, you know, the plan is to make, to make it pluggable for all Ethereum
+
+234
+00:16:36,760 --> 00:16:40,160
+Chris: EOA is going forward with this frame transactions thing.
+
+235
+00:16:40,160 --> 00:16:41,160
+Jackson: I see.
+
+236
+00:16:41,160 --> 00:16:46,400
+Jackson: So they're potentially over engineering, but also thinking of the future.
+
+237
+00:16:46,400 --> 00:16:50,560
+Jackson: So that's like the give and take of any software project.
+
+238
+00:16:50,560 --> 00:16:53,760
+Chris: Ethereum is like a Ferrari designed by a committee.
+
+239
+00:16:53,760 --> 00:17:03,120
+Chris: So like, you know, not, not, it gets there eventually, uh, you know, like with Bitcoin,
+
+240
+00:17:03,120 --> 00:17:07,920
+Chris: like this seems like it's so important that they've managed to like the, the foundations
+
+241
+00:17:07,920 --> 00:17:11,720
+Chris: have said they're going to drop everything and work only on this and try to get it out
+
+242
+00:17:11,720 --> 00:17:14,000
+Chris: by H one 27.
+
+243
+00:17:14,000 --> 00:17:18,060
+Chris: So why, I mean, we'll see, there's, there's not that much room for controversy in six
+
+244
+00:17:18,060 --> 00:17:26,920
+Jackson: months, you would think what is the purple fortune, by the way, maybe we should jump
+
+245
+00:17:26,920 --> 00:17:33,960
+Jackson: into that where Chris and I stake true USDC on arbitrum on a perpetual future.
+
+246
+00:17:33,960 --> 00:17:38,840
+Jackson: One of the most volatile instruments in the world, even though it doesn't move on the
+
+247
+00:17:38,840 --> 00:17:45,800
+Jackson: pod and Tyler does a coin flip Bitcoin up down challenge that actually does move, but
+
+248
+00:17:45,800 --> 00:17:48,720
+Jackson: also loses a lot more money.
+
+249
+00:17:48,720 --> 00:17:50,000
+Jackson: Where are we at Chris?
+
+250
+00:17:50,000 --> 00:17:51,000
+Chris: Okay.
+
+251
+00:17:51,000 --> 00:17:53,240
+Chris: So I didn't choose this one again.
+
+252
+00:17:53,240 --> 00:17:58,280
+Chris: The model did, uh, but today we're doing a gigantic Delta hedge of my bags.
+
+253
+00:17:58,280 --> 00:18:03,760
+Chris: Uh, so my bags, here we go.
+
+254
+00:18:03,760 --> 00:18:07,080
+Chris: We've got a Bitcoin down on the Calchi flip.
+
+255
+00:18:07,080 --> 00:18:13,400
+Chris: Uh, and we also have short eighth 25 X. Uh, and the, the reason is Bitcoin has one lock
+
+256
+00:18:13,400 --> 00:18:19,080
+Chris: to change so that one sec P curve, uh, Ethereum has three and all 700,000 validated keys are
+
+257
+00:18:19,080 --> 00:18:20,080
+Chris: already public.
+
+258
+00:18:20,080 --> 00:18:24,560
+Chris: Uh, there are foundation declared war mode and once user accounts post quantum.
+
+259
+00:18:24,560 --> 00:18:29,180
+Chris: So so far, uh, short eith, uh, good trades.
+
+260
+00:18:29,180 --> 00:18:31,160
+Chris: I live another day.
+
+261
+00:18:31,160 --> 00:18:33,240
+Jackson: That's not the, not the worst we've had actually.
+
+262
+00:18:33,240 --> 00:18:34,240
+Jackson: It's good.
+
+263
+00:18:34,240 --> 00:18:35,240
+Jackson: I like this one.
+
+264
+00:18:35,240 --> 00:18:45,640
+Jackson: If short eith is our best trade, I'm going to be so pissed Bitcoin up down is looking
+
+265
+00:18:45,640 --> 00:18:48,920
+Jackson: looking rough, but we have 30 minutes to turn around.
+
+266
+00:18:48,920 --> 00:18:57,080
+Jackson: So keep your fingers crossed there, Tyler, maybe your toes to, uh, and back back to the
+
+267
+00:18:57,080 --> 00:19:02,520
+Jackson: pod and continuing on the theme of cryptography.
+
+268
+00:19:02,520 --> 00:19:11,820
+Jackson: One lab AKA our boys over an anthropic are tightening up their refusals on cryptography
+
+269
+00:19:11,820 --> 00:19:20,920
+Jackson: research specifically around breaking existing cryptography and digging into, uh, these encryption
+
+270
+00:19:20,920 --> 00:19:22,920
+Jackson: strategies.
+
+271
+00:19:22,920 --> 00:19:27,840
+Jackson: Uh, but as we've mentioned on the pod before Chris works on smart contracts and tries to
+
+272
+00:19:27,840 --> 00:19:33,400
+Jackson: use Claude to work on them and audit the smart contracts and the refuels were already there.
+
+273
+00:19:33,400 --> 00:19:36,640
+Jackson: So is this much of a change at all?
+
+274
+00:19:36,640 --> 00:19:44,200
+Jackson: And what does it mean that the frontier labs are restricting use of their models for cryptography?
+
+275
+00:19:44,200 --> 00:19:48,840
+Jackson: And like, is this one of the places where we start to see even more growth for open
+
+276
+00:19:48,840 --> 00:19:53,920
+Jackson: source model use, Chris Tyler, tear it up.
+
+277
+00:19:53,920 --> 00:20:00,520
+Chris: I have not used the models on cryptography since the cryptography ban foreshadowing.
+
+278
+00:20:00,520 --> 00:20:03,480
+Chris: Um, I have used them for security though.
+
+279
+00:20:03,480 --> 00:20:08,440
+Chris: Um, and the refusals for general security don't seem better or worse.
+
+280
+00:20:08,440 --> 00:20:14,840
+Chris: Um, so I forked a pen testing framework by paradigm called Cyclops.
+
+281
+00:20:14,840 --> 00:20:15,840
+Chris: Actually I didn't fork it.
+
+282
+00:20:15,840 --> 00:20:20,200
+Chris: I just vibe coded my own version of it based on the exact spec they released because I didn't
+
+283
+00:20:20,200 --> 00:20:21,760
+Chris: want to ask them for it.
+
+284
+00:20:21,760 --> 00:20:25,200
+Chris: Sorry, uh, guys in paradigm, you guys are great.
+
+285
+00:20:25,200 --> 00:20:33,360
+Chris: Um, and, uh, I, I ran it on a lot of code, um, and yeah, there, there were some refusals,
+
+286
+00:20:33,360 --> 00:20:36,080
+Chris: but it didn't seem meaningfully worse.
+
+287
+00:20:36,080 --> 00:20:40,680
+Chris: Uh, but the refusals I did get were like adjacent to like signing.
+
+288
+00:20:40,680 --> 00:20:44,800
+Chris: Uh, so yeah, that's my, that's all I have on that one.
+
+289
+00:20:44,800 --> 00:20:45,800
+Jackson: Nice.
+
+290
+00:20:45,800 --> 00:20:50,640
+Jackson: So it sounds like it's more, it's not like a blanket security restriction.
+
+291
+00:20:50,640 --> 00:20:56,520
+Jackson: It's pretty targeted to the actual like cryptography layer, which is good.
+
+292
+00:20:56,520 --> 00:20:58,740
+Tyler: No, it isn't though.
+
+293
+00:20:58,740 --> 00:21:06,280
+Tyler: If you read it, it's like also, um, discovery is related to like number theory and you know,
+
+294
+00:21:06,280 --> 00:21:09,920
+Tyler: cause cryptography, it's like mathematics.
+
+295
+00:21:09,920 --> 00:21:13,640
+Tyler: And so they need to lock it down to like the theoretical level because that's where these
+
+296
+00:21:13,640 --> 00:21:15,840
+Tyler: breakthroughs are occurring.
+
+297
+00:21:15,840 --> 00:21:20,360
+Tyler: And so, I mean, that's, I think a very different question as like one thing.
+
+298
+00:21:20,360 --> 00:21:28,640
+Tyler: If you say that, you know, you're not going to, you're going to refuse to hack someone.
+
+299
+00:21:28,640 --> 00:21:33,080
+Tyler: It's another thing to say that you're going to restrict this tool that's like the smartest
+
+300
+00:21:33,080 --> 00:21:42,200
+Tyler: thing in the world from letting other people, you know, do knowledge, like, you know, academic
+
+301
+00:21:42,200 --> 00:21:43,200
+Tyler: type mathematics.
+
+302
+00:21:43,200 --> 00:21:48,520
+Chris: There's a ban on math for everyone except for Levant, the mathematician who has solved
+
+303
+00:21:48,520 --> 00:21:49,520
+Chris: number theory.
+
+304
+00:21:49,520 --> 00:21:53,440
+Chris: He's the only guy who's allowed to do maths in the world right now.
+
+305
+00:21:53,440 --> 00:21:58,840
+Tyler: Yeah, it's pretty wild.
+
+306
+00:21:58,840 --> 00:22:02,800
+Tyler: That thing where he was like, by the way, I think I solved all of number theory.
+
+307
+00:22:02,800 --> 00:22:05,160
+Chris: And then they, and then they close, they pulled up the ladder behind him.
+
+308
+00:22:05,160 --> 00:22:07,480
+Chris: They were like, no one else is allowed to do maths.
+
+309
+00:22:07,480 --> 00:22:09,280
+Chris: It's the Levant century.
+
+310
+00:22:09,280 --> 00:22:10,280
+Chris: Yeah.
+
+311
+00:22:10,280 --> 00:22:11,280
+Chris: Okay.
+
+312
+00:22:11,280 --> 00:22:18,200
+Tyler: So, yeah, I mean, I think it's getting like way more fundamental than just like, you know,
+
+313
+00:22:18,200 --> 00:22:20,120
+Tyler: we want to prevent harm.
+
+314
+00:22:20,120 --> 00:22:23,080
+Tyler: It's like we're locking down these tools.
+
+315
+00:22:23,080 --> 00:22:29,800
+Tyler: You can't even use them in this like extremely socially good way of being like, I'm trying
+
+316
+00:22:29,800 --> 00:22:37,960
+Tyler: to push forward the, you know, the collective knowledge base of humanity and like discover
+
+317
+00:22:37,960 --> 00:22:42,120
+Tyler: new mathematics.
+
+318
+00:22:42,120 --> 00:22:47,760
+Tyler: And I think that kind of thing is never, never good for everyone collectively, especially
+
+319
+00:22:47,760 --> 00:22:57,920
+Tyler: when it's maybe well intentioned, but then I think it's just hard to actually prescribe
+
+320
+00:22:57,920 --> 00:23:01,820
+Tyler: some kind of ban on this thing that is as targeted as people want that doesn't catch
+
+321
+00:23:01,820 --> 00:23:09,920
+Tyler: a lot of good activity kind of in the, you know, in the collateral damage.
+
+322
+00:23:09,920 --> 00:23:18,000
+Tyler: And also you see these things tend to like increase in scope over time and get more and
+
+323
+00:23:18,000 --> 00:23:19,000
+Tyler: more.
+
+324
+00:23:19,000 --> 00:23:20,000
+Tyler: Yeah.
+
+325
+00:23:20,000 --> 00:23:21,000
+Tyler: Just like more false positives.
+
+326
+00:23:21,000 --> 00:23:22,600
+Tyler: So I'm a little bit worried about that.
+
+327
+00:23:22,600 --> 00:23:23,600
+Tyler: Or maybe a lot.
+
+328
+00:23:23,600 --> 00:23:27,920
+Jackson: Does that make it so like to be an effective mathematics researcher, you basically have
+
+329
+00:23:27,920 --> 00:23:34,880
+Jackson: to work at anthropic to, to like continue to push math forward in an effective way.
+
+330
+00:23:34,880 --> 00:23:41,360
+Jackson: Even if you don't work there, you're just limping, you know, 10 times slower than, than
+
+331
+00:23:41,360 --> 00:23:42,360
+Jackson: Mr. LaVon.
+
+332
+00:23:42,360 --> 00:23:46,120
+Jackson: I don't know this dude, but it sounds like he's hooked up.
+
+333
+00:23:46,120 --> 00:23:47,320
+Jackson: Is that kind of what we're saying?
+
+334
+00:23:47,320 --> 00:23:50,280
+Tyler: I mean, I don't even think it's 10 times slower.
+
+335
+00:23:50,280 --> 00:23:57,400
+Tyler: I think it's like, can a dog, you know, win a fields medal at this point, like, I'm not
+
+336
+00:23:57,400 --> 00:23:58,400
+Tyler: betting on my dog.
+
+337
+00:23:58,400 --> 00:23:59,400
+Chris: We're sorry.
+
+338
+00:23:59,400 --> 00:24:01,600
+Chris: We're sorry to all mathematicians out there.
+
+339
+00:24:01,600 --> 00:24:03,560
+Chris: We respect you highly by the way.
+
+340
+00:24:03,560 --> 00:24:04,560
+Jackson: Yeah.
+
+341
+00:24:04,560 --> 00:24:10,560
+Chris: And I'm sorry that I just like compared the most intelligent people in the human race to
+
+342
+00:24:10,560 --> 00:24:20,560
+Tyler: like our, our to, you know, Claude mythos seven, like we are dogs are to us, but yeah.
+
+343
+00:24:20,560 --> 00:24:22,120
+Tyler: I just think it's like a different category.
+
+344
+00:24:22,120 --> 00:24:23,400
+Tyler: I don't know.
+
+345
+00:24:23,400 --> 00:24:30,200
+Jackson: Like carbon flesh computer can never compete with a Blackwell tens of thousands of Blackwell
+
+346
+00:24:30,200 --> 00:24:33,920
+Jackson: seven hundreds smashing out numbers.
+
+347
+00:24:33,920 --> 00:24:34,920
+Jackson: Yeah.
+
+348
+00:24:34,920 --> 00:24:35,920
+Tyler: Yeah.
+
+349
+00:24:35,920 --> 00:24:43,640
+Tyler: Kind of physicists like, you know, um, you know, like unify relativity and quantum without
+
+350
+00:24:43,640 --> 00:24:49,040
+Tyler: like a large Hadron collider, like probably not, you know, they need the tool.
+
+351
+00:24:49,040 --> 00:24:55,560
+Chris: I, I, I will say on the back of that, just like to kind of make it extra grim.
+
+352
+00:24:55,560 --> 00:25:03,440
+Chris: I did hear that there was a bipartisan bill published to Congress, uh, to KYC people downloading
+
+353
+00:25:03,440 --> 00:25:10,760
+Chris: open models as well, which, uh, creates like a particularly like interesting picture in
+
+354
+00:25:10,760 --> 00:25:15,160
+Chris: terms of like being able to actually do this stuff.
+
+355
+00:25:15,160 --> 00:25:17,800
+Chris: Uh, yeah.
+
+356
+00:25:17,800 --> 00:25:26,440
+Jackson: So some, something, something to think about, um, somebody built a torrent for open source
+
+357
+00:25:26,440 --> 00:25:32,240
+Tyler: model downloading torrents, freaking rule and talk about a technology that has been
+
+358
+00:25:32,240 --> 00:25:37,760
+Tyler: around for like 20, 30 years in adversarial environments.
+
+359
+00:25:37,760 --> 00:25:46,880
+Tyler: Just like Yolo, the pirate bay guys, um, yeah, torrent technology, torrenting legal things,
+
+360
+00:25:46,880 --> 00:25:52,680
+Chris: legal things that are not like subject to the DMCA, uh, digital millennium copyright
+
+361
+00:25:52,680 --> 00:25:53,680
+Chris: act.
+
+362
+00:25:53,680 --> 00:25:54,680
+Jackson: Yeah.
+
+363
+00:25:54,680 --> 00:26:00,640
+Jackson: That, that does look rough and I don't know, do we see anthropic or like these frontier
+
+364
+00:26:00,640 --> 00:26:06,760
+Jackson: companies extending these knowledge work bands beyond math?
+
+365
+00:26:06,760 --> 00:26:14,000
+Jackson: Like we've had the dude that cured his dog's cancer last year from Brisbane, Australia.
+
+366
+00:26:14,000 --> 00:26:19,080
+Jackson: Are they going to stop us from curing our own cancer soon?
+
+367
+00:26:19,080 --> 00:26:27,600
+Jackson: Is there any signs of that or is the existential threat of people doing bio research less than
+
+368
+00:26:27,600 --> 00:26:29,800
+Jackson: doing cryptography research?
+
+369
+00:26:29,800 --> 00:26:33,240
+Jackson: That seems crazy actually.
+
+370
+00:26:33,240 --> 00:26:34,240
+Chris: That's a good point.
+
+371
+00:26:34,240 --> 00:26:39,720
+Chris: Is it like, you know, say there is a research drug that like extends your life by 200 years.
+
+372
+00:26:39,720 --> 00:26:43,680
+Chris: Uh, like will you be legally required to go through anthropic to get it?
+
+373
+00:26:43,680 --> 00:26:50,540
+Chris: Uh, I mean that's, uh, maybe not an excellent future, uh, but yeah, I guess this has been,
+
+374
+00:26:50,540 --> 00:26:56,680
+Jackson: this is them starting their monopoly on all discovery is a knowledge work and we can,
+
+375
+00:26:56,680 --> 00:27:05,580
+Jackson: we can begin to bow down and use our, um, meaty bodies for servant labor.
+
+376
+00:27:05,580 --> 00:27:13,880
+Chris: I think the one thing is though, like, you know, like the open labs, it seems like they're
+
+377
+00:27:13,880 --> 00:27:17,560
+Chris: maybe you're falling further behind based on what they've actually released, but like
+
+378
+00:27:17,560 --> 00:27:23,920
+Chris: there are still, you know, it doesn't seem to be like a vanishing lead yet.
+
+379
+00:27:23,920 --> 00:27:30,360
+Chris: So yeah, I just like, I think like that's the frame that they're like holding this cryptography
+
+380
+00:27:30,360 --> 00:27:36,260
+Chris: stuff has come from that like, okay, like we can slow down the pace of this being discovered
+
+381
+00:27:36,260 --> 00:27:40,560
+Chris: independently by someone else, uh, but we can't stop it.
+
+382
+00:27:40,560 --> 00:27:41,560
+Chris: Right.
+
+383
+00:27:41,560 --> 00:27:44,720
+Chris: Um, so I mean, another, another thing to think about.
+
+384
+00:27:44,720 --> 00:27:46,320
+Tyler: Yeah.
+
+385
+00:27:46,320 --> 00:27:52,760
+Tyler: Do you think that the open models, I guess that assumes that they can, um, generate these
+
+386
+00:27:52,760 --> 00:28:02,520
+Tyler: capabilities themselves, uh, without the, the labs have really, I think clamped down
+
+387
+00:28:02,520 --> 00:28:04,640
+Tyler: on distillation is one thing.
+
+388
+00:28:04,640 --> 00:28:10,480
+Tyler: And then another thing, do you think this is at all related to like the Jensen takedown
+
+389
+00:28:10,480 --> 00:28:16,560
+Tyler: and like basically cutting all the Chinese open labs off from the, um, remote access
+
+390
+00:28:16,560 --> 00:28:22,840
+Tyler: compute and it's just like, okay, we started understanding the government started understanding
+
+391
+00:28:22,840 --> 00:28:30,400
+Tyler: like how powerful these models would be and that they would like break, um, American cryptography
+
+392
+00:28:30,400 --> 00:28:32,240
+Tyler: dominance.
+
+393
+00:28:32,240 --> 00:28:35,400
+Tyler: If they were, if that capability was allowed to diffuse to China.
+
+394
+00:28:35,400 --> 00:28:39,560
+Tyler: And so that's when they were like, okay, game over, we're shutting down China's access
+
+395
+00:28:39,560 --> 00:28:47,120
+Tyler: to GPUs, um, and that combined with like really slowing down distillation will essentially
+
+396
+00:28:47,120 --> 00:28:53,160
+Tyler: make the Chinese open labs fall even more behind than they already will.
+
+397
+00:28:53,160 --> 00:28:56,600
+Chris: That's, I mean, I agree with that take completely.
+
+398
+00:28:56,600 --> 00:29:00,280
+Chris: I don't know whether it was the GPUs or the distillation that mattered more, but there
+
+399
+00:29:00,280 --> 00:29:05,440
+Chris: are American open labs and also a French one that's like, they're trying their best.
+
+400
+00:29:05,440 --> 00:29:10,040
+Chris: Um, but I'm thinking of like thinking, you know, thinking machines, for example, right?
+
+401
+00:29:10,040 --> 00:29:15,800
+Chris: Like a really good American open lab, um, who like hypothetically does have access to
+
+402
+00:29:15,800 --> 00:29:17,880
+Chris: a lot of like B three hundreds.
+
+403
+00:29:17,880 --> 00:29:25,200
+Jackson: Um, yeah, I'm sure the French model it can do is like smoke a cigarette and generate
+
+404
+00:29:25,200 --> 00:29:26,680
+Jackson: an image of a croissant.
+
+405
+00:29:26,680 --> 00:29:32,000
+Jackson: I'm not bullish on European open models.
+
+406
+00:29:32,000 --> 00:29:37,600
+Chris: I, uh, I saw a picture of that data center and it's like a cottage next to a train station.
+
+407
+00:29:37,600 --> 00:29:46,720
+Chris: Um, crazy, probably power, like the electricity comes from, what is the thing that turns in
+
+408
+00:29:46,720 --> 00:29:47,720
+Jackson: the river?
+
+409
+00:29:47,720 --> 00:29:48,720
+Jackson: The water mill?
+
+410
+00:29:48,720 --> 00:29:49,720
+Jackson: Uh, yeah.
+
+411
+00:29:49,720 --> 00:29:50,720
+Jackson: A water wheel.
+
+412
+00:29:50,720 --> 00:29:51,720
+Jackson: Yeah.
+
+413
+00:29:51,720 --> 00:29:52,720
+Jackson: A water wheel.
+
+414
+00:29:52,720 --> 00:29:58,080
+Jackson: Maybe I'll get, yeah, Claude remind me to generate a video of a water wheel power data
+
+415
+00:29:58,080 --> 00:30:15,520
+Jackson: center continuing on the open model, open model, um, discussion that we, I think Tyler
+
+416
+00:30:15,520 --> 00:30:18,800
+Jackson: sent us the spell break thing, which is pretty cool.
+
+417
+00:30:18,800 --> 00:30:26,420
+Jackson: So some dude open sourced his like method of building a lore adapter as we discussed
+
+418
+00:30:26,420 --> 00:30:35,240
+Jackson: in the previous podcast, uh, that will jailbreak or obliterate open source models.
+
+419
+00:30:35,240 --> 00:30:42,160
+Jackson: We talked about Laura's on the like two pods ago and it's basically like a, an augmentation
+
+420
+00:30:42,160 --> 00:30:47,160
+Jackson: to an open source model to make it perform in ways that you want.
+
+421
+00:30:47,160 --> 00:30:56,220
+Jackson: And whoever this guy is said he was able to reduce refusals on Quinn three from like 83%
+
+422
+00:30:56,220 --> 00:30:57,880
+Jackson: to 1%.
+
+423
+00:30:57,880 --> 00:30:58,880
+Jackson: That's pretty cool.
+
+424
+00:30:58,880 --> 00:31:04,600
+Jackson: And that's bullish for, you know, maintaining freedom of use for these models.
+
+425
+00:31:04,600 --> 00:31:11,240
+Jackson: Uh, maybe Chris, you can try, try spellbreaker out and you don't even need to set up your
+
+426
+00:31:11,240 --> 00:31:13,880
+Jackson: own environment to do so.
+
+427
+00:31:13,880 --> 00:31:14,880
+Chris: Yeah.
+
+428
+00:31:14,880 --> 00:31:15,880
+Chris: It's my time.
+
+429
+00:31:15,880 --> 00:31:18,160
+Chris: I'm definitely going to try to obliterate a model.
+
+430
+00:31:18,160 --> 00:31:20,520
+Chris: Um, look at it.
+
+431
+00:31:20,520 --> 00:31:23,000
+Chris: I don't know how it'll go, but yeah.
+
+432
+00:31:23,000 --> 00:31:28,280
+Jackson: Oh, it was Quinn for 89% refusals to 1.6%.
+
+433
+00:31:28,280 --> 00:31:30,440
+Jackson: That's like pretty unreal.
+
+434
+00:31:30,440 --> 00:31:33,600
+Jackson: Well, it's cool to see that.
+
+435
+00:31:33,600 --> 00:31:39,560
+Jackson: I mean, hopefully this guy doesn't go to jail for open sourcing and obliteration framework.
+
+436
+00:31:39,560 --> 00:31:46,560
+Jackson: Uh, how much different is that then something like tornado cash or whatever the Bitcoin thing
+
+437
+00:31:46,560 --> 00:31:55,760
+Jackson: is for mixing up money coin swap or coin join, oh, tornado cash is over by the way.
+
+438
+00:31:55,760 --> 00:31:58,520
+Chris: What do you mean?
+
+439
+00:31:58,520 --> 00:32:04,920
+Chris: Like everyone who worked on tornado cash is freaking out about the, um, the curve break.
+
+440
+00:32:04,920 --> 00:32:09,800
+Tyler: Um, so we'll see what, why, why does it impact tornado?
+
+441
+00:32:09,800 --> 00:32:16,000
+Chris: Um, I don't remember exactly, but they were like, I've definitely seen, um, I mean, Soleimani
+
+442
+00:32:16,000 --> 00:32:22,160
+Chris: having a meltdown, uh, well, that's like your demo, right?
+
+443
+00:32:22,160 --> 00:32:23,160
+Chris: Uh, yeah.
+
+444
+00:32:23,160 --> 00:32:24,160
+Chris: They, sorry.
+
+445
+00:32:24,160 --> 00:32:28,760
+Chris: They used to, they use the BM two five four elliptic curve.
+
+446
+00:32:28,760 --> 00:32:35,400
+Chris: Is that the, like, yeah, I have to get the right guy then.
+
+447
+00:32:35,400 --> 00:32:36,400
+Chris: Yeah.
+
+448
+00:32:36,400 --> 00:32:37,400
+Tyler: I think he, yeah.
+
+449
+00:32:37,400 --> 00:32:38,400
+Tyler: Okay.
+
+450
+00:32:38,400 --> 00:32:43,760
+Tyler: I don't retract my, um, yeah, fire state and I stand by behind it.
+
+451
+00:32:43,760 --> 00:32:48,960
+Chris: Uh, yeah, so I mean, rail gun uses this curve as well, which is the other privacy protocol.
+
+452
+00:32:48,960 --> 00:32:53,600
+Chris: So I think, you know, it all comes down to whether it's like, it seems like it's not
+
+453
+00:32:53,600 --> 00:33:01,560
+Chris: laptop attackable they're saying, but, um, that particular curve, I think they speculate
+
+454
+00:33:01,560 --> 00:33:03,840
+Chris: it might be 60 bits, which is bad.
+
+455
+00:33:03,840 --> 00:33:05,760
+Chris: Uh, it's really bad.
+
+456
+00:33:05,760 --> 00:33:09,760
+Jackson: So, so rest in peace tornado cash.
+
+457
+00:33:09,760 --> 00:33:22,720
+Jackson: Maybe there's an opportunity for, you know, somebody within a still, yeah, storm the castle
+
+458
+00:33:22,720 --> 00:33:27,360
+Jackson: church and horse that I'm like a light note.
+
+459
+00:33:27,360 --> 00:33:31,520
+Jackson: That's completely unrelated to what we were just talking about.
+
+460
+00:33:31,520 --> 00:33:37,360
+Jackson: Have you guys noticed the rise and prevalence of AI generated food photos at restaurants?
+
+461
+00:33:37,360 --> 00:33:42,600
+Jackson: And does it disgust you as much as it disgusts me?
+
+462
+00:33:42,600 --> 00:33:44,240
+Chris: I haven't seen it.
+
+463
+00:33:44,240 --> 00:33:46,680
+Jackson: You haven't seen that Tyler.
+
+464
+00:33:46,680 --> 00:33:53,040
+Tyler: Is it like menus or like, yeah, for example, I was in Turkey last week and like they have
+
+465
+00:33:53,040 --> 00:33:57,880
+Jackson: the menus outside the restaurant and all the photos, they're not real.
+
+466
+00:33:57,880 --> 00:34:02,880
+Jackson: Like they're, they're AI generated and they'll have ingredients that are not in the food
+
+467
+00:34:02,880 --> 00:34:04,600
+Jackson: when you actually order it.
+
+468
+00:34:04,600 --> 00:34:07,480
+Chris: Oh, that's bad.
+
+469
+00:34:07,480 --> 00:34:11,320
+Jackson: And you could tell it's AI generated and like this, this isn't a photo of your feet, man.
+
+470
+00:34:11,320 --> 00:34:16,480
+Jackson: This is, this is a little AI generated.
+
+471
+00:34:16,480 --> 00:34:17,720
+Jackson: Like where are my quail legs?
+
+472
+00:34:17,720 --> 00:34:22,840
+Jackson: I see those quail legs in the photos, but you guys, this is just right.
+
+473
+00:34:22,840 --> 00:34:23,840
+Jackson: I don't know.
+
+474
+00:34:23,840 --> 00:34:24,840
+Tyler: Yeah.
+
+475
+00:34:24,840 --> 00:34:29,240
+Tyler: It's like, uh, do you think it's just the AI is like making like the platonic version
+
+476
+00:34:29,240 --> 00:34:35,480
+Tyler: of this, of this dish, and it has like, you know, when you tell AI to like make a chipotle
+
+477
+00:34:35,480 --> 00:34:40,760
+Tyler: burrito bowl, it's going to put on like a big scoop of block and like make it look nice.
+
+478
+00:34:40,760 --> 00:34:46,440
+Tyler: But then the reality is that you might get like, you know, some rice and some like chicken
+
+479
+00:34:46,440 --> 00:34:47,440
+Tyler: with salmonella.
+
+480
+00:34:47,440 --> 00:34:48,440
+Tyler: And
+
+481
+00:34:48,440 --> 00:34:49,440
+Jackson: Exactly.
+
+482
+00:34:49,440 --> 00:34:50,440
+Jackson: Yeah.
+
+483
+00:34:50,440 --> 00:34:56,080
+Jackson: The AI generated photos for like marketing, whether it be like food or even like flyers,
+
+484
+00:34:56,080 --> 00:34:58,480
+Jackson: I think it's getting out of hand.
+
+485
+00:34:58,480 --> 00:35:01,760
+Jackson: And it, it kind of makes me distrust your establishment.
+
+486
+00:35:01,760 --> 00:35:03,160
+Jackson: So I just, I mean,
+
+487
+00:35:03,160 --> 00:35:09,000
+Tyler: So it's not like an uncanny valley thing where you're like, it looks too close, but it's
+
+488
+00:35:09,000 --> 00:35:11,320
+Tyler: like not close enough.
+
+489
+00:35:11,320 --> 00:35:16,240
+Tyler: It's like a very convincing photo, but it's just like, uh, it's like the photoshopped
+
+490
+00:35:16,240 --> 00:35:19,960
+Tyler: like airbrush version of a photo.
+
+491
+00:35:19,960 --> 00:35:20,960
+Tyler: It's just unrealistic.
+
+492
+00:35:20,960 --> 00:35:23,120
+Jackson: It's a little too perfect, but you're right.
+
+493
+00:35:23,120 --> 00:35:24,240
+Jackson: It is uncanny.
+
+494
+00:35:24,240 --> 00:35:25,240
+Tyler: It's realistically.
+
+495
+00:35:25,240 --> 00:35:26,240
+Jackson: Yeah.
+
+496
+00:35:26,240 --> 00:35:27,240
+Tyler: Exactly.
+
+497
+00:35:27,240 --> 00:35:28,240
+Jackson: Yeah.
+
+498
+00:35:28,240 --> 00:35:32,360
+Chris: I think we should just tell the viewers that we would never do that for any type of official
+
+499
+00:35:32,360 --> 00:35:33,360
+Chris: pod media.
+
+500
+00:35:33,360 --> 00:35:37,120
+Chris: That's all shot on eight millimeter film in real life.
+
+501
+00:35:37,120 --> 00:35:38,760
+Chris: We would never use AI fan.
+
+502
+00:35:38,760 --> 00:35:39,760
+Jackson: Yeah.
+
+503
+00:35:39,760 --> 00:35:40,760
+Jackson: Thumbnails.
+
+504
+00:35:40,760 --> 00:35:41,760
+Jackson: No, never.
+
+505
+00:35:41,760 --> 00:35:42,760
+Jackson: Yeah.
+
+506
+00:35:42,760 --> 00:35:49,560
+Jackson: Maybe I'm a bit of a hypocrite on this one, but I think for online content, maybe it's
+
+507
+00:35:49,560 --> 00:35:56,240
+Jackson: slightly different than IRL content into the next topic.
+
+508
+00:35:56,240 --> 00:36:02,200
+Jackson: We talked about Bitcoin and the impact of this, you know, quantum migration, but what
+
+509
+00:36:02,200 --> 00:36:08,680
+Jackson: about it's layer twos layer twos or how Bitcoin actually is used specifically at the lightning
+
+510
+00:36:08,680 --> 00:36:15,080
+Jackson: network and how does this, you know, quantum migration affect the lightning network or
+
+511
+00:36:15,080 --> 00:36:18,480
+Jackson: any of the other LTS Tyler Bitcoin expert.
+
+512
+00:36:18,480 --> 00:36:22,920
+Jackson: I know you've done a lot of pre reading on this and they even researching it for days.
+
+513
+00:36:22,920 --> 00:36:26,800
+Jackson: So what's the, what's the word?
+
+514
+00:36:26,800 --> 00:36:27,800
+Tyler: Yeah.
+
+515
+00:36:27,800 --> 00:36:36,720
+Tyler: So because, um, you will need to migrate coins into new output types and secure them with
+
+516
+00:36:36,720 --> 00:36:38,840
+Tyler: different new signature types.
+
+517
+00:36:38,840 --> 00:36:45,560
+Tyler: I think this changes a lot of the properties of various like Bitcoin, all twos, um, and
+
+518
+00:36:45,560 --> 00:36:49,840
+Tyler: I think that there are potentially like two different dynamics that will be at play.
+
+519
+00:36:49,840 --> 00:36:57,000
+Tyler: Um, one is that obviously you're going to have to migrate like a lightning channel into
+
+520
+00:36:57,000 --> 00:37:03,520
+Tyler: a, you know, the new app type and secure it with, um, those signatures.
+
+521
+00:37:03,520 --> 00:37:10,520
+Tyler: Um, I think that it, I think it will make all of these LTS like much more difficult,
+
+522
+00:37:10,520 --> 00:37:16,200
+Tyler: basically because the signatures for any of these constructs are just like completely
+
+523
+00:37:16,200 --> 00:37:17,200
+Tyler: blowing up.
+
+524
+00:37:17,200 --> 00:37:22,960
+Tyler: And so enlightening, I don't think it's too bad because it's like generally it is like
+
+525
+00:37:22,960 --> 00:37:25,080
+Tyler: a two party channel.
+
+526
+00:37:25,080 --> 00:37:34,600
+Tyler: Um, and, uh, I think a lot of the like transactions are obviously being held off chain and you're
+
+527
+00:37:34,600 --> 00:37:39,880
+Tyler: just kind of like, um, signing, signing and reassigning equipment transactions back and
+
+528
+00:37:39,880 --> 00:37:40,880
+Tyler: forth.
+
+529
+00:37:40,880 --> 00:37:45,760
+Tyler: Um, so I think that obviously like it will make opening a channel more expensive, closing
+
+530
+00:37:45,760 --> 00:37:47,600
+Tyler: a channel more expensive.
+
+531
+00:37:47,600 --> 00:37:51,780
+Tyler: Um, and then I think that like the amount of state that you'll have to track for a lightning
+
+532
+00:37:51,780 --> 00:37:57,520
+Tyler: node will increase pretty dramatically because, um, you have to track all of those prior commitment
+
+533
+00:37:57,520 --> 00:37:58,520
+Tyler: signatures.
+
+534
+00:37:58,520 --> 00:38:07,200
+Tyler: Um, but I think that there's already people who are, um, have like, uh, like demo versions
+
+535
+00:38:07,200 --> 00:38:10,600
+Tyler: of lightning working with drinks right now.
+
+536
+00:38:10,600 --> 00:38:13,160
+Tyler: Um, so that is pretty good.
+
+537
+00:38:13,160 --> 00:38:18,460
+Tyler: And then I think some of the other popular L2s, I don't think that they have necessarily
+
+538
+00:38:18,460 --> 00:38:20,920
+Tyler: like good migration plans.
+
+539
+00:38:20,920 --> 00:38:28,560
+Tyler: Um, I think that potentially spark is like totally broken.
+
+540
+00:38:28,560 --> 00:38:30,480
+Tyler: Um, whoa.
+
+541
+00:38:30,480 --> 00:38:31,480
+Chris: Yeah.
+
+542
+00:38:31,480 --> 00:38:32,480
+Tyler: Yeah.
+
+543
+00:38:32,480 --> 00:38:39,000
+Tyler: Um, so I'm, I'm just gonna read, I had a little agent kind of do some, some stuff here.
+
+544
+00:38:39,000 --> 00:38:46,480
+Tyler: So I don't want to, you know, hopefully spark comes up with a proposal for what to do here.
+
+545
+00:38:46,480 --> 00:38:50,360
+Tyler: Um, but basically it says spark is the hardest.
+
+546
+00:38:50,360 --> 00:38:55,800
+Tyler: A spark payment changes who holds the signing shares while keeping the same public key.
+
+547
+00:38:55,800 --> 00:38:58,620
+Tyler: Shrinks has no drop in replacement for that trick.
+
+548
+00:38:58,620 --> 00:39:01,680
+Tyler: Spark would need a new way to transfer ownership off chain.
+
+549
+00:39:01,680 --> 00:39:12,040
+Tyler: Um, so it seems like it breaks like the fundamental kind of like breakthrough of spark that let
+
+550
+00:39:12,040 --> 00:39:18,800
+Tyler: spark kind of do this like transfer of spark Bitcoin between different parties.
+
+551
+00:39:18,800 --> 00:39:26,160
+Tyler: Um, hopefully they can figure out some post quantum solution for that.
+
+552
+00:39:26,160 --> 00:39:34,640
+Tyler: Um, and then arc, I think it's, uh, maybe not quite as bad.
+
+553
+00:39:34,640 --> 00:39:39,120
+Tyler: It says here arc loses its compact group signature today.
+
+554
+00:39:39,120 --> 00:39:44,240
+Tyler: Lots of users can sign a branch of the exit tree and produce one signature.
+
+555
+00:39:44,240 --> 00:39:47,280
+Tyler: Separate shrink signatures could make exits much bigger.
+
+556
+00:39:47,280 --> 00:39:52,160
+Tyler: A covenant like CTV could enforce the tree without those group signatures.
+
+557
+00:39:52,160 --> 00:39:55,340
+Tyler: Um, so that's nice.
+
+558
+00:39:55,340 --> 00:40:00,020
+Tyler: I do worry about the separate shrink signatures could make exits much bigger.
+
+559
+00:40:00,020 --> 00:40:04,840
+Tyler: Because I think that that is already like a bad property of some of these L2s is that
+
+560
+00:40:04,840 --> 00:40:11,680
+Tyler: like the exit, um, like the unilateral exit condition is like kind of impractically large.
+
+561
+00:40:11,680 --> 00:40:18,360
+Tyler: And then if you're blowing that up by a factor of like 60 ish with these new hash based signatures,
+
+562
+00:40:18,360 --> 00:40:24,560
+Tyler: um, that could really, uh, change the game.
+
+563
+00:40:24,560 --> 00:40:32,600
+Tyler: And also I think that arc specifically, if I remember correctly, is like a very block
+
+564
+00:40:32,600 --> 00:40:36,440
+Tyler: space hungry protocol.
+
+565
+00:40:36,440 --> 00:40:41,740
+Tyler: And if it was block space hungry with elliptic curve signatures, again, it's going to be,
+
+566
+00:40:41,740 --> 00:40:46,720
+Tyler: you know, 60 times more block space hungry, uh, in the future.
+
+567
+00:40:46,720 --> 00:40:48,720
+Tyler: Um, yeah.
+
+568
+00:40:48,720 --> 00:40:55,360
+Tyler: And so I think that for all of these people will probably figure out paths forward.
+
+569
+00:40:55,360 --> 00:41:00,640
+Tyler: My understanding is that lightning seems to be the most kind of like ready to go.
+
+570
+00:41:00,640 --> 00:41:07,280
+Tyler: Um, so that's one dynamic is just like the mechanics of how these L2s might adjust to
+
+571
+00:41:07,280 --> 00:41:09,680
+Tyler: this new world.
+
+572
+00:41:09,680 --> 00:41:16,260
+Tyler: I think that people should plan for a world where like blocks are currently empty on Bitcoin
+
+573
+00:41:16,260 --> 00:41:20,440
+Tyler: or you know, they were before this and people were not using block space.
+
+574
+00:41:20,440 --> 00:41:24,160
+Tyler: Basically you didn't have to pay fees to get your transaction included.
+
+575
+00:41:24,160 --> 00:41:32,640
+Tyler: There wasn't a huge drive or impetus to move Bitcoin transacting off of the L1 onto the
+
+576
+00:41:32,640 --> 00:41:34,160
+Tyler: L2.
+
+577
+00:41:34,160 --> 00:41:47,040
+Tyler: But suddenly when you are essentially going to get a 60 fold block space decrease with
+
+578
+00:41:47,040 --> 00:41:53,420
+Tyler: this, and then not to mention that like, um, you are both going to get way more, way less
+
+579
+00:41:53,420 --> 00:41:55,000
+Tyler: efficient signatures.
+
+580
+00:41:55,000 --> 00:41:59,960
+Tyler: And then the demand for track transactions will spike because of all this migration activity.
+
+581
+00:41:59,960 --> 00:42:05,640
+Tyler: I think you're going to get some like crazy block space markets, and then permanently
+
+582
+00:42:05,640 --> 00:42:09,740
+Tyler: I think that you'll get like a very heightened block space market unless this is paired with
+
+583
+00:42:09,740 --> 00:42:12,080
+Tyler: a block size increase.
+
+584
+00:42:12,080 --> 00:42:19,100
+Tyler: Um, which I think that that could potentially be a really nice thing for Bitcoin actually,
+
+585
+00:42:19,100 --> 00:42:24,840
+Tyler: because one of the biggest like long-term question marks about Bitcoin was like, where
+
+586
+00:42:24,840 --> 00:42:31,080
+Tyler: is the security budget for the mining rewards going to come from in a world where the fee
+
+587
+00:42:31,080 --> 00:42:35,880
+Tyler: market isn't developing as much as we would like to see it develop.
+
+588
+00:42:35,880 --> 00:42:39,760
+Tyler: And, um, one of the ways people said to do that, it was like, okay, well, if the fee
+
+589
+00:42:39,760 --> 00:42:43,060
+Tyler: market doesn't exist, then do you have a supply demand mismatch?
+
+590
+00:42:43,060 --> 00:42:47,820
+Tyler: You just need to reduce supply and raise the price until the price is optimal.
+
+591
+00:42:47,820 --> 00:42:51,320
+Tyler: And then you will get higher fees and then those fees will pay for mining.
+
+592
+00:42:51,320 --> 00:42:56,360
+Tyler: Uh, and in this world, you're basically getting an effective block space reduction.
+
+593
+00:42:56,360 --> 00:43:02,080
+Tyler: Um, and so that might generate a robust fee market for Bitcoin, which will be great for
+
+594
+00:43:02,080 --> 00:43:03,620
+Tyler: the long-term security.
+
+595
+00:43:03,620 --> 00:43:07,760
+Tyler: It will be painful for anyone that wants to transact on L1.
+
+596
+00:43:07,760 --> 00:43:12,560
+Tyler: Hopefully most of the day-to-day transactions move into these L2s once we figure out how
+
+597
+00:43:12,560 --> 00:43:17,440
+Tyler: to make them work with, uh, post quantum cryptography.
+
+598
+00:43:17,440 --> 00:43:23,400
+Chris: I think it's worth mentioning adjacent to this, um, that every threshold signature scheme
+
+599
+00:43:23,400 --> 00:43:28,760
+Chris: is also broken.
+
+600
+00:43:28,760 --> 00:43:33,640
+Chris: So like frost gone, GG 20 gone.
+
+601
+00:43:33,640 --> 00:43:34,640
+Chris: Oh, really?
+
+602
+00:43:34,640 --> 00:43:38,880
+Chris: Well, it's, it's about like multiplying curves together.
+
+603
+00:43:38,880 --> 00:43:39,880
+Chris: That's done.
+
+604
+00:43:39,880 --> 00:43:41,540
+Chris: This, this is done.
+
+605
+00:43:41,540 --> 00:43:42,680
+Chris: This is over.
+
+606
+00:43:42,680 --> 00:43:43,680
+Chris: Um.
+
+607
+00:43:43,680 --> 00:43:44,680
+Tyler: Done.
+
+608
+00:43:44,680 --> 00:43:47,160
+Tyler: Oh my God.
+
+609
+00:43:47,160 --> 00:43:50,880
+Chris: So I mean, so maybe there's a migration path on Ethereum where you can plug in your own
+
+610
+00:43:50,880 --> 00:43:57,380
+Chris: signing scheme and then they do some like account based like multi-sig, but on Bitcoin,
+
+611
+00:43:57,380 --> 00:44:02,800
+Chris: like a lot of these protocols were relying on frost, like, cause you know, you were talking
+
+612
+00:44:02,800 --> 00:44:10,160
+Chris: about spark, uh, you know, they, they rely on frost and taproot, um, in order to do their
+
+613
+00:44:10,160 --> 00:44:11,160
+Tyler: stuff.
+
+614
+00:44:11,160 --> 00:44:12,160
+Chris: Yeah.
+
+615
+00:44:12,160 --> 00:44:13,920
+Chris: Uh, like that breaks, that breaks a lot of protocols actually.
+
+616
+00:44:13,920 --> 00:44:14,920
+Chris: That's crazy.
+
+617
+00:44:14,920 --> 00:44:17,320
+Chris: I didn't, I didn't even occur to be until now.
+
+618
+00:44:17,320 --> 00:44:18,320
+Jackson: Yeah.
+
+619
+00:44:18,320 --> 00:44:20,880
+Jackson: I hope we get a whole new set of LTS for Bitcoin.
+
+620
+00:44:20,880 --> 00:44:27,820
+Jackson: You know, this like murders the, or not murders, but like genocides, all the LTS that we currently
+
+621
+00:44:27,820 --> 00:44:28,820
+Jackson: have.
+
+622
+00:44:28,820 --> 00:44:32,720
+Jackson: You were like, murders is the wrong word.
+
+623
+00:44:32,720 --> 00:44:38,680
+Chris: I need something that's like a little bit softer and like less abrasive category of
+
+624
+00:44:38,680 --> 00:44:39,680
+Jackson: LTS.
+
+625
+00:44:39,680 --> 00:44:47,320
+Jackson: Yeah, we haven't had an LTS that's, I feel like easy enough to use and maybe this will
+
+626
+00:44:47,320 --> 00:44:53,880
+Jackson: spark innovation, spark creativity and bring us something that sparks spark.
+
+627
+00:44:53,880 --> 00:44:54,880
+Jackson: Why?
+
+628
+00:44:54,880 --> 00:44:55,880
+Jackson: Yeah.
+
+629
+00:44:55,880 --> 00:44:59,760
+Jackson: Even for David Marcus, it'll spark something for him and maybe this will actually be good
+
+630
+00:44:59,760 --> 00:45:01,520
+Jackson: for Bitcoin in the longterm.
+
+631
+00:45:01,520 --> 00:45:07,540
+Jackson: And I like the, the positive spin on the block size use increase, maybe solving the minor
+
+632
+00:45:07,540 --> 00:45:14,160
+Jackson: rewards decreasing by increasing the demand for block space.
+
+633
+00:45:14,160 --> 00:45:16,320
+Jackson: Very positive.
+
+634
+00:45:16,320 --> 00:45:20,080
+Jackson: Not copium at all perspective, Tyler.
+
+635
+00:45:20,080 --> 00:45:21,960
+Jackson: Thank you very much.
+
+636
+00:45:21,960 --> 00:45:24,080
+Tyler: Yeah.
+
+637
+00:45:24,080 --> 00:45:25,960
+Tyler: I have a question for you.
+
+638
+00:45:25,960 --> 00:45:32,080
+Tyler: So one thing is that switching entirely to using these hash based signatures, it does
+
+639
+00:45:32,080 --> 00:45:33,480
+Tyler: like break all this stuff.
+
+640
+00:45:33,480 --> 00:45:35,400
+Tyler: It like potentially breaks some of the L2s.
+
+641
+00:45:35,400 --> 00:45:39,080
+Tyler: It breaks some of these nice like, you know, frost protocols.
+
+642
+00:45:39,080 --> 00:45:45,680
+Tyler: It breaks a lot of like defy shit on Ethereum, right Chris?
+
+643
+00:45:45,680 --> 00:45:54,040
+Tyler: But the NSA has told us that like 512 bit elliptic curves are still good to go.
+
+644
+00:45:54,040 --> 00:45:59,800
+Tyler: So, but like nobody wants to just like stick their neck out and be like, I'll believe the
+
+645
+00:45:59,800 --> 00:46:03,280
+Tyler: NSA and I'll use the 512 bit version.
+
+646
+00:46:03,280 --> 00:46:08,680
+Tyler: Because it like basically is like a drop in, you know, it has all the properties of the
+
+647
+00:46:08,680 --> 00:46:10,080
+Tyler: stuff that I'm used to using.
+
+648
+00:46:10,080 --> 00:46:14,760
+Tyler: It's just the signatures are bigger and they take longer to, you know, compute and to check.
+
+649
+00:46:14,760 --> 00:46:21,120
+Tyler: But like, otherwise it's compatible with like my entire worldview, basically previously.
+
+650
+00:46:21,120 --> 00:46:29,640
+Tyler: Like I think that that is a casualty of the fact that nobody will disclose what the actual
+
+651
+00:46:29,640 --> 00:46:31,360
+Tyler: vulnerability is.
+
+652
+00:46:31,360 --> 00:46:37,040
+Tyler: So like the engineers and the cryptographers can't go in and like do the threat model and
+
+653
+00:46:37,040 --> 00:46:40,400
+Tyler: try to reason about whether that is actually sufficient.
+
+654
+00:46:40,400 --> 00:46:46,040
+Tyler: And we can just shift to, you know, using bigger curves instead of shifting to an entirely
+
+655
+00:46:46,040 --> 00:46:51,400
+Tyler: different signature scheme, which is a huge shame because I think that there's, it seems
+
+656
+00:46:51,400 --> 00:46:56,800
+Tyler: like that's almost like a likely thing right now, which is that like, yeah, they discovered
+
+657
+00:46:56,800 --> 00:47:05,320
+Tyler: that like, you know, you can derive these curves with a faster algorithm that we thought
+
+658
+00:47:05,320 --> 00:47:12,880
+Tyler: previously and that, you know, reduces the effective bit size by like a third or something.
+
+659
+00:47:12,880 --> 00:47:18,160
+Tyler: And so you just basically need to, you know, increase whatever you use previously by, you
+
+660
+00:47:18,160 --> 00:47:22,240
+Tyler: know, 30 to 40 percent and you get the same effective security as you did previously.
+
+661
+00:47:22,240 --> 00:47:26,360
+Tyler: And if that's the actual result that they're setting on, it seems like honestly kind of
+
+662
+00:47:26,360 --> 00:47:33,160
+Tyler: like really shitty that we all have to upgrade to these, you know, post quantum algorithms
+
+663
+00:47:33,160 --> 00:47:39,200
+Tyler: that are for more for like a future threat of somebody factoring these numbers via Shor's
+
+664
+00:47:39,200 --> 00:47:43,720
+Tyler: algorithm with a quantum computer that doesn't exist right now.
+
+665
+00:47:43,720 --> 00:47:44,720
+Tyler: Totally.
+
+666
+00:47:44,720 --> 00:47:49,680
+Tyler: So I don't know, a little bit of a hot take there, maybe you guys just noticed that the
+
+667
+00:47:49,680 --> 00:47:53,280
+Tyler: Bitcoin up down just dramatically shifted in the past.
+
+668
+00:47:53,280 --> 00:47:59,240
+Tyler: We have 30 seconds left and it literally went from negative 30 to now it's plus 35.
+
+669
+00:47:59,240 --> 00:48:00,240
+Jackson: Value available.
+
+670
+00:48:00,240 --> 00:48:01,240
+Jackson: We are on the edge.
+
+671
+00:48:01,240 --> 00:48:02,360
+Jackson: It's always value unavailable at the end.
+
+672
+00:48:02,360 --> 00:48:03,360
+Jackson: Thirty eight dollars.
+
+673
+00:48:03,360 --> 00:48:04,360
+Jackson: Let's go.
+
+674
+00:48:04,360 --> 00:48:05,360
+Chris: Oh my.
+
+675
+00:48:05,360 --> 00:48:08,160
+Chris: This is the greatest double edge of all time.
+
+676
+00:48:08,160 --> 00:48:12,760
+Chris: We might actually be making money because we won the last one too.
+
+677
+00:48:12,760 --> 00:48:17,800
+Tyler: Did I just take the market with my rant there and then this is what's causing the Bitcoin
+
+678
+00:48:17,800 --> 00:48:21,360
+Chris: up down to go positive.
+
+679
+00:48:21,360 --> 00:48:27,240
+Tyler: But yeah, would you guys keep using ecdsa with just more more bits is like that the
+
+680
+00:48:27,240 --> 00:48:34,200
+Tyler: actual practical solution that the NSA already told us is like legit and I think people want
+
+681
+00:48:34,200 --> 00:48:39,060
+Tyler: a future proof it against quantum because like they're like well if we're just migrating
+
+682
+00:48:39,060 --> 00:48:42,600
+Tyler: everything we might as well like make it safe against quantum too.
+
+683
+00:48:42,600 --> 00:48:47,920
+Tyler: But that just comes with so much extra baggage and we don't even know if that's a legitimate
+
+684
+00:48:47,920 --> 00:48:48,920
+Chris: threat.
+
+685
+00:48:48,920 --> 00:48:53,600
+Chris: Like you said nobody knows the floor on the exploit right like people are assuming like
+
+686
+00:48:53,600 --> 00:49:00,520
+Chris: you know it reduces the 256 curve by X amount but there's there's no way to even assess
+
+687
+00:49:00,520 --> 00:49:05,720
+Chris: whether that is the likely floor or not because there's been no disclosure.
+
+688
+00:49:05,720 --> 00:49:11,040
+Chris: However I mean there's no reason to think that I wouldn't accelerate quantum computing
+
+689
+00:49:11,040 --> 00:49:13,000
+Chris: as well.
+
+690
+00:49:13,000 --> 00:49:16,160
+Chris: So potato potato.
+
+691
+00:49:16,160 --> 00:49:23,040
+Tyler: Yeah I read I mean unless quantum computing like does unless it's unless it's like I feel
+
+692
+00:49:23,040 --> 00:49:27,460
+Tyler: like AI is just as likely to discover that quantum computing is a scam and like you're
+
+693
+00:49:27,460 --> 00:49:32,080
+Tyler: like you know build me a quantum computer and it's like bro like this is this is a scam
+
+694
+00:49:32,080 --> 00:49:36,800
+Tyler: I'm sorry you've been scammed like this doesn't this is impossible as it is to be like yes
+
+695
+00:49:36,800 --> 00:49:40,080
+Tyler: let me like design you a perfect quantum computer from scratch.
+
+696
+00:49:40,080 --> 00:49:48,240
+Tyler: I do want to correct one thing is that I think I was saying earlier that like because we're
+
+697
+00:49:48,240 --> 00:49:52,800
+Tyler: moving the shrinks and this new output type that like breaks all these things that are
+
+698
+00:49:52,800 --> 00:49:57,860
+Tyler: built on elliptic curves including like spark but actually one of the proposals of the output
+
+699
+00:49:57,860 --> 00:50:04,560
+Tyler: type is that you can only you can you can spend it with the 512 bit curve I think only
+
+700
+00:50:04,560 --> 00:50:07,020
+Tyler: if you want to.
+
+701
+00:50:07,020 --> 00:50:11,800
+Tyler: So it doesn't require shrinks necessarily I think that there's a period where you could
+
+702
+00:50:11,800 --> 00:50:17,200
+Tyler: just use the 512 bit version but there's something built into it which is the other controversial
+
+703
+00:50:17,200 --> 00:50:23,160
+Tyler: thing which was they proposed building in a tripwire and the idea with the tripwire
+
+704
+00:50:23,160 --> 00:50:30,800
+Tyler: is that there would be I think like essentially in every output of this type there would be
+
+705
+00:50:30,800 --> 00:50:36,560
+Tyler: like an inert spending path in the Merkle tree that would be unspendable except if you
+
+706
+00:50:36,560 --> 00:50:43,840
+Tyler: were able to like basically crack the 512 bit elliptic curve and and then there's like
+
+707
+00:50:43,840 --> 00:50:50,000
+Tyler: you know nodes that run the update that support this output type would have some logic in
+
+708
+00:50:50,000 --> 00:50:55,840
+Tyler: them that says like if you ever see one of these tripwire outputs are spent then you
+
+709
+00:50:55,840 --> 00:51:04,880
+Tyler: immediately disallow any transfers of this output type via the 512 bit curve and so the
+
+710
+00:51:04,880 --> 00:51:13,640
+Tyler: idea there is that it like essentially allows you to use the 512 bit elliptic curve stuff
+
+711
+00:51:13,640 --> 00:51:19,400
+Tyler: up until the point where it's like proven that it's been broken and then everyone simultaneously
+
+712
+00:51:19,400 --> 00:51:24,400
+Tyler: falls back on using shrinks and they don't get the option to use the insecure thing going
+
+713
+00:51:24,400 --> 00:51:31,320
+Tyler: forward so nobody can steal the coins or like yeah I think that sounds really good but I
+
+714
+00:51:31,320 --> 00:51:35,720
+Tyler: think it's also been very controversial because people just feel like it's a little bit too
+
+715
+00:51:35,720 --> 00:51:40,140
+Tyler: clever or elaborate and it's a little bit too like paternalistic of like we need at
+
+716
+00:51:40,140 --> 00:51:45,120
+Tyler: a protocol level something that's going to come in and like save everyone's coins and
+
+717
+00:51:45,120 --> 00:51:51,920
+Tyler: like determine when you can or can't use this 512 bit spending path okay so you can you
+
+718
+00:51:51,920 --> 00:51:57,000
+Chris: can run your frost based protocol until someone cracks 512 and then it's over one day you
+
+719
+00:51:57,000 --> 00:52:04,240
+Chris: just wake up and your money's gone yeah well I think that that would be an issue you'd
+
+720
+00:52:04,240 --> 00:52:10,400
+Tyler: need to provide some kind of way to like recover funds via shrinks if like the tripwire went
+
+721
+00:52:10,400 --> 00:52:16,320
+Tyler: off and then your frost based thing just like yeah got exploded yeah from a technical point
+
+722
+00:52:16,320 --> 00:52:22,280
+Jackson: of view it seems like it just makes the makes the software more complicated and maybe just
+
+723
+00:52:22,280 --> 00:52:32,760
+Jackson: not for good reason if we need to move anyways dare I say a theory of me yeah it's a little
+
+724
+00:52:32,760 --> 00:52:41,240
+Chris: bit extra complexity never want that yeah even in the notion of like a tripwire you're
+
+725
+00:52:41,240 --> 00:52:47,360
+Tyler: like wait so you're gonna like trap my Bitcoin with like this like snare you know like that
+
+726
+00:52:47,360 --> 00:52:54,480
+Tyler: I think that they could have ran better you know the yeah like the safety the freak out
+
+727
+00:52:54,480 --> 00:53:03,880
+Jackson: in his panic button like the tripwire yeah I read Edward Snowden's book and the biggest
+
+728
+00:53:03,880 --> 00:53:10,560
+Jackson: lesson that I learned is that you can't trust the NSA you can't trust the United States
+
+729
+00:53:10,560 --> 00:53:18,040
+Jackson: government so I would say yeah I agree with you Tyler I wish there was not this information
+
+730
+00:53:18,040 --> 00:53:23,620
+Jackson: asymmetry I don't know they must there must be something really harmful about the the
+
+731
+00:53:23,620 --> 00:53:31,400
+Jackson: truth and that's why they can't share the truth and it's tough for developers across
+
+732
+00:53:31,400 --> 00:53:35,040
+Jackson: all the products and all the software in the world to like have to be playing guessing
+
+733
+00:53:35,040 --> 00:53:41,240
+Jackson: games if you're not in the loop if you're not one of the companies that's in the room
+
+734
+00:53:41,240 --> 00:53:45,160
+Jackson: actually being told what the problem is yeah well I think that's the problem is that it's
+
+735
+00:53:45,160 --> 00:53:51,440
+Tyler: just like if you're like a normie ass internet company like you're like cloud fare you can
+
+736
+00:53:51,440 --> 00:53:56,640
+Tyler: basically just tell whatever the NSA is telling you and just be like you know our shareholders
+
+737
+00:53:56,640 --> 00:54:02,200
+Tyler: would like are aligned with us just following blindly whatever NSA is gonna tell us to do
+
+738
+00:54:02,200 --> 00:54:06,720
+Tyler: you know like they don't need to know the details necessarily just to know like there's
+
+739
+00:54:06,720 --> 00:54:11,280
+Tyler: an authority that's telling us what we should be doing okay but like you know obviously
+
+740
+00:54:11,280 --> 00:54:16,300
+Tyler: Bitcoin is built with a whole different threat model and it's built by people who have like
+
+741
+00:54:16,300 --> 00:54:24,240
+Tyler: insane but perhaps justified paranoia and so we can't just like take the NSA further
+
+742
+00:54:24,240 --> 00:54:30,320
+Tyler: good word and then implement what they're you know suggesting that we do because we
+
+743
+00:54:30,320 --> 00:54:34,520
+Tyler: have a different threat model and we have like a different you know thing that we're
+
+744
+00:54:34,520 --> 00:54:40,400
+Chris: building towards it's solving yeah right like the point of Bitcoin is that you have to coordinate
+
+745
+00:54:40,400 --> 00:54:46,480
+Chris: and so many parties to like even like remediate something if it goes wrong with cloud flare
+
+746
+00:54:46,480 --> 00:54:51,440
+Chris: the CEO can just be like hey like let's change something on a ledger or like you know with
+
+747
+00:54:51,440 --> 00:54:59,560
+Chris: centralized systems it's easier to make these decisions right exactly looks like we've won
+
+748
+00:54:59,560 --> 00:55:05,120
+Jackson: on the Bitcoin up down so Tyler good job being a Bitcoin bear today and we also are winning
+
+749
+00:55:05,120 --> 00:55:14,080
+Jackson: on the short ETH by three dollars let's go anyways thank you thank you everybody for
+
+750
+00:55:14,080 --> 00:55:19,440
+Jackson: coming to the pod happy day of immaculate conception that's a holiday in Spain that
+
+751
+00:55:19,440 --> 00:55:26,120
+Jackson: happened this week so yeah enjoy your holiday week if you are a Spanish person that is none
+
+752
+00:55:26,120 --> 00:55:41,200
+Jackson: of us besides kind of Chris and you know a lot about Spanish holidays that's cool hey
+
+753
+00:55:41,200 --> 00:55:45,680
+Chris: everyone Chris from under pod here please please like and subscribe I've been hungry
+
+754
+00:55:45,680 --> 00:55:49,960
+Chris: for so long like seven I thought it was a one-time thing I've been hungry for several
+
+755
+00:55:49,960 --> 00:55:56,000
+Tyler: weeks Chris we already told you we're not gonna give you money for food again
+
+756
+00:55:56,000 --> 00:55:59,640
+Tyler: last time you just spent it on tokens
