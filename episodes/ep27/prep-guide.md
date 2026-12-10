@@ -180,7 +180,7 @@
 >
 > You can still learn it, teach it, build with it, hunt bugs in it, and design new schemes.
 >
-> There are no exceptions. Researchers Anthropic has already vetted for security work are covered too. Anthropic says the filter touches fewer than six in a hundred thousand sessions, and admits it will block some honest math.
+> There are no exceptions. Researchers Anthropic has already vetted for security work are covered too. Anthropic says the filter touches fewer than six in a hundred thousand sessions, and admits it will block some honest work, including people designing new cryptography.
 >
 > A cryptographer at Johns Hopkins tested it. Thirteen attack projects. Claude refused eleven and accepted none. Another lab's model accepted six. Google's said yes to ten.
 >
