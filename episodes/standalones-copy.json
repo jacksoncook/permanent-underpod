@@ -704,5 +704,66 @@
    "underpod"
   ],
   "hashtags": "#ethereum #eip7702 #crypto"
+ },
+ "24-quantum-l2s": {
+  "publishAt": "2027-04-07T01:00:00Z",
+  "ep": 27,
+  "id": "FyfmFWMCGZg",
+  "answer": "Hash-based post-quantum signatures are about 60 times bigger and drop the elliptic-curve tricks Bitcoin's layer 2s rely on. Tyler explains why Lightning is closest to ready, why Spark's key-share transfer has no drop-in replacement and Ark's exits get much bigger, Chris explains why FROST and every threshold signature scheme break too, and Tyler corrects himself: a 512-bit curve keeps them alive, for now.",
+  "chapters": [
+   "Intro",
+   "Lightning, Spark and Ark under hash-based signatures",
+   "Every threshold signature scheme breaks too: FROST and GG20",
+   "Correction: a 512-bit curve keeps Spark alive, for now"
+  ],
+  "tags": [
+   "post quantum bitcoin",
+   "bitcoin quantum upgrade",
+   "bitcoin layer 2",
+   "lightning network quantum",
+   "spark bitcoin",
+   "ark bitcoin",
+   "frost threshold signature",
+   "threshold signatures",
+   "shrincs",
+   "hash based signatures",
+   "unilateral exit",
+   "bitcoin l2",
+   "bitcoin",
+   "crypto podcast",
+   "underpod"
+  ],
+  "hashtags": "#bitcoin #quantumcomputing #layer2"
+ },
+ "25-bigger-curve": {
+  "publishAt": "2027-04-14T01:00:00Z",
+  "ep": 27,
+  "id": "FyfmFWMCGZg",
+  "answer": "It might work: the NSA says 512-bit elliptic curves are still safe, and a bigger curve keeps everything built on today's signatures. Tyler argues it beats a full switch to post-quantum signatures, Chris points out nobody knows how bad the break is, Tyler explains the tripwire that lets Bitcoin use 512 bits until someone proves it broken, and the hosts ask whether you can trust the NSA at all.",
+  "chapters": [
+   "Intro",
+   "The case for just using a bigger curve",
+   "Nobody knows the floor on the exploit",
+   "The tripwire: 512 bits until it breaks",
+   "Can you trust the NSA?"
+  ],
+  "tags": [
+   "512 bit elliptic curve",
+   "bigger elliptic curve",
+   "post quantum bitcoin",
+   "bitcoin quantum upgrade",
+   "nsa cryptography",
+   "ecdsa",
+   "secp256k1",
+   "bitcoin tripwire",
+   "shrincs",
+   "hash based signatures",
+   "frost",
+   "can you trust the nsa",
+   "bitcoin",
+   "crypto podcast",
+   "underpod"
+  ],
+  "hashtags": "#bitcoin #cryptography #quantumcomputing"
  }
 }

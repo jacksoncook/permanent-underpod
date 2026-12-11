@@ -625,6 +625,72 @@
      "end": 609.45
     }
    ]
+  },
+  {
+   "name": "24-quantum-l2s",
+   "title": "Does Bitcoin's quantum upgrade break Lightning, Spark and Ark?",
+   "hook": {
+    "source": "media/ep27/Underpod - Ep 27 (Final Cut).mp4",
+    "srt": "episodes/ep27/transcript-attributed.srt",
+    "start": 2292.8,
+    "end": 2308.7
+   },
+   "parts": [
+    {
+     "source": "media/ep27/Underpod - Ep 27 (Final Cut).mp4",
+     "srt": "episodes/ep27/transcript-attributed.srt",
+     "start": 2186.4,
+     "end": 2460.6
+    },
+    {
+     "source": "media/ep27/Underpod - Ep 27 (Final Cut).mp4",
+     "srt": "episodes/ep27/transcript-attributed.srt",
+     "start": 2596.3,
+     "end": 2656.75
+    },
+    {
+     "source": "media/ep27/Underpod - Ep 27 (Final Cut).mp4",
+     "srt": "episodes/ep27/transcript-attributed.srt",
+     "start": 2980.02,
+     "end": 3005.8
+    }
+   ]
+  },
+  {
+   "name": "25-bigger-curve",
+   "title": "Why not just use a bigger curve? Bitcoin, the NSA, and the 512-bit escape hatch",
+   "hook": {
+    "source": "media/ep27/Underpod - Ep 27 (Final Cut).mp4",
+    "srt": "episodes/ep27/transcript-attributed.srt",
+    "start": 3178.88,
+    "end": 3198.85
+   },
+   "parts": [
+    {
+     "source": "media/ep27/Underpod - Ep 27 (Final Cut).mp4",
+     "srt": "episodes/ep27/transcript-attributed.srt",
+     "start": 2723.85,
+     "end": 2862.44
+    },
+    {
+     "source": "media/ep27/Underpod - Ep 27 (Final Cut).mp4",
+     "srt": "episodes/ep27/transcript-attributed.srt",
+     "start": 2901.2,
+     "end": 2955.94
+    },
+    {
+     "source": "media/ep27/Underpod - Ep 27 (Final Cut).mp4",
+     "srt": "episodes/ep27/transcript-attributed.srt",
+     "start": 2980.02,
+     "end": 3134.8
+    },
+    {
+     "source": "media/ep27/Underpod - Ep 27 (Final Cut).mp4",
+     "srt": "episodes/ep27/transcript-attributed.srt",
+     "start": 3178.88,
+     "end": 3297.45
+    }
+   ]
   }
  ]
 }

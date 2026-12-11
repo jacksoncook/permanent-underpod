@@ -52,7 +52,7 @@ Ep 4 soul.md clones (0.82 but dated AI gimmick, already a 98-view clip),
 Ep 11 mind viruses (dated x2), Ep 12 tokenomics (3 min), Ep 1/2 stablecoin contrarian
 pieces (already pulled as clips).
 
-## Schedule (#1–13 scheduled 2026-10-20, #14–23 on 2026-12-10, all private via `yt_upload.py`; thumbnails owed before each date)
+## Schedule (#1–13 scheduled 2026-10-20, #14–23 on 2026-12-10, #24–25 on 2026-12-11, all private via `yt_upload.py`; thumbnails owed before each date)
 
 | Date (Tue 6 PM PT) | # | Video | URL |
 |---|---|---|---|
@@ -79,6 +79,8 @@ pieces (already pulled as clips).
 | 2027-03-16 | 21 | What is witness encryption? The trustless Bitcoin bridge | https://youtu.be/M2RXPkEqkIk (Ep 26 45:59–49:47, 3.1 min, no hook) |
 | 2027-03-23 | 22 | What is P vs NP? 3-SAT and the Exponential Time Hypothesis, explained | https://youtu.be/FJX2OcHjqCA (Ep 21 41:50–53:35, 10.9 min) |
 | 2027-03-30 | 23 | What is EIP-7702? How one signature can drain a wallet | https://youtu.be/RvVdD5dk5wQ (Ep 21 5:23–10:09, 4.5 min) |
+| 2027-04-06 | 24 | Does Bitcoin's quantum upgrade break Lightning, Spark and Ark? | https://youtu.be/a5aUh9grioQ (Ep 27 36:26–50:06, 6.3 min) |
+| 2027-04-13 | 25 | Why not just use a bigger curve? Bitcoin, the NSA, and the 512-bit escape hatch | https://youtu.be/NcK4gR86WeA (Ep 27 45:24–54:57, 8.2 min) |
 
 All 12 uploaded 2026-10-20; #3 re-cut and #13 added 2026-10-22 (scheduled private, captions attached). Exact cut points: `episodes/standalones.json`
 (every boundary passed `verify_clips.py` incl. `--whisper`); copy: `episodes/standalones-copy.json`.
@@ -86,7 +88,7 @@ All 12 uploaded 2026-10-20; #3 re-cut and #13 added 2026-10-22 (scheduled privat
 Batch 2 (#14–23) cut from Eps 21–26 and uploaded 2026-12-10, scheduled private, captions attached, thumbnails owed.
 Ep 21 pieces come from a no-PiP re-render (the published master was purged). Source media for Eps 21–26 was
 purged after upload, so a re-cut needs the masters back from Takeout. Skipped: Ep 23 Liquid (dup of #6),
-Ep 24 screening-vendor block (off-limits). Ep 27 picks wait until it is live.
+Ep 24 screening-vendor block (off-limits). Ep 27: #24–25 uploaded 2026-12-11; held `pq-signatures` (mechanism explainer, overlaps #14) and skipped `ai-math-ban` (news, not evergreen); specs in the 12/11 session only.
 
 ## How to cut one
 
