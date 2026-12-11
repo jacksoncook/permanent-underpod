@@ -11,7 +11,7 @@ NSA section · 18 content cuts (10.5 min).**
 
 ## Episode video
 
-- **URL:** https://youtu.be/FyfmFWMCGZg (Jackson's manual upload; scheduled 2026-12-10 10 PM PT).
+- **URL:** https://youtu.be/FyfmFWMCGZg (Jackson's manual upload; live 2026-12-10 10 PM PT as "Nine Devs Have a Plan to Quantum-Proof Bitcoin"). 15 tags and the final-cut captions patched 2026-12-11.
 - **File:** `media/ep27/Underpod - Ep 27 (Final Cut).mp4` (3.08 GB)
 - **Thumbnail:** `media/ep27/ep27-thumbnail.png` — "THE FIX BREAKS THE L2s" (Jackson, Chris, Tyler).
 - **Loudness:** delivered −15.65 LUFS integrated, −2.73 dBTP, LRA 3.8 (Ep 26 chain, target_lufs −11.8 /

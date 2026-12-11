@@ -252,4 +252,4 @@ Captions = YouTube hook + sentence + "Full episode: Underpod." + dropdown-picked
 | 2026-12-18 21:00 | `ep27/short4-waterwheel` | https://www.tiktok.com/@underpodpodcast/video/7717813412000058627 |
 | 2026-12-19 19:00 | `ep27/short7-quantum-scam` | https://www.tiktok.com/@underpodpodcast/video/7717814809214897430 |
 | 2026-12-19 21:00 | `ep27/short11-soapbox` | https://www.tiktok.com/@underpodpodcast/video/7717816361355037955 |
-| 2026-12-20 19:00 | `ep27/short12-hungry-tokens` | owed: past the 10-day window, rerun tt_upload on/after 2026-12-11 |
+| 2026-12-20 19:00 | `ep27/short12-hungry-tokens` | https://www.tiktok.com/@underpodpodcast/video/7718086567658589462 (scheduled 2026-12-11) |
