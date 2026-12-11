@@ -305,6 +305,28 @@ the user noticed. Enumerate the transition block list ONCE and write both arrays
 - Static end-card wording, a description subscribe teaser, or host speech does not
   replace any animated+sound pair. Do not fabricate host narration.
 
+### HOUSE RULE — every host is on screen when their name is said in the intro
+
+Jackson's standing instruction (2026-12-11): Eps 26 and 27 never showed Chris or Tyler
+during the roll call. Cause: the intro opened with a `force_shots` solo on Jackson that
+ran across the whole roll call (Ep 27: `1.9–10.0`, while "Hey, it's Tyler" / "It's
+Chris" landed inside it), and a 1 s name is far under `min_shot`, so the planner would
+have absorbed it anyway.
+
+- **Remote episodes:** find the roll call in `session.md` (each host saying their own
+  name, or Jackson naming them). Pin ONE `force_shots` trio from just before the first
+  name to just after the last: `{"m0": .., "m1": .., "type": "trio"}` (duo for a
+  two-host episode). Split-screen is the default because each name is ~1 s and solo
+  cuts that short flicker. A solo per host is fine only when each intro runs ≥2 s.
+- Any forced solo on the welcome line must END before the first name. Never let a
+  forced window on one host span another host's name.
+- An absent host named in the intro needs no shot.
+- **Gallery episodes:** the roll call must land on `wide` or on the named host's tile;
+  check `shots.json` at each name. **Single-cam:** no punch-in that crops a host out while their name is said.
+- **Verify before the full render:** in `remote_preview.py` output (or `cutlist.json`),
+  the shot at each name's timestamp includes that host. Then pull a frame at each name
+  from `test_head.mp4` and look.
+
 ## Branding quickly with Pillow
 
 - Logo badge: rounded-rect dark card + flat icon drawn from rounded rectangles +
