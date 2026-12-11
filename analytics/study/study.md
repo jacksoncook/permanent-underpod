@@ -1,4 +1,4 @@
-# Cross-episode retention study — Eps 1–21 (run 2026-11-08, see §8 for the Ep 20–21 update)
+# Cross-episode retention study — Eps 1–26 (run 2026-11-08; §8 Ep 20–21 update, §9 Ep 22–26 update 2026-12-11)
 
 Every chapter of every episode as one row: 382 chapters, 304 body chapters, 220 with
 speaker attribution (14 episodes have a speaker-labelled final-cut SRT; Eps 1–3, 7, 12,
@@ -237,3 +237,20 @@ it shows:
    retention purposes — never cold-open into one.** Ep 21 stacked one in front of
    the perp pick and the marquee hook; 10%-mark retention cratered to 5.7%, the
    worst on record. If there's channel news, say it after the first payoff.
+
+## 9. Eps 22–26 update (run 2026-12-11)
+
+Now 26 episodes, 546 chapters, 430 body chapters, 346 with speakers.
+
+- **Hook-first opener ran five times.** Retention at 6:00: Ep 22 15.8, Ep 23 15.4, Ep 24 19.1,
+  Ep 25 11.8, Ep 26 17.7 (median of all episodes 17.3; Ep 21 was 10.5). It repairs the crater,
+  it does not beat the median.
+- **The first chapter decides it.** Ep 24 entered the headline at 0:39 and kept 45% of its 1:05
+  audience to 6:00. Ep 25 opened on "No Tyler, no turkey" and kept 24%. Pooled, banter in the first
+  third scores 0.23 vs-typical (hazard 0.28/min) against 0.51 later.
+- **Long chapters still hold:** 7+ min 0.48 vs-typical, under 4 min 0.38.
+- **Cliffs are mechanism explainers:** Ep 22 TikTok CNN (0.05), Ep 25 probing (0.06), Ep 26 private
+  inference (0.10). Arguments with a side hold: Satoshi's coins (0.58), Jensen-era GPU (0.93).
+- **Speaker:** Jackson-dominant chapters carry a higher hazard (ridge +0.012/sd, CI +0.004…+0.021),
+  but they are also the shortest (median 1.8 min) and include the housekeeping beats, so this is
+  format, not host.
