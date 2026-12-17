@@ -186,119 +186,119 @@
   },
   {
    "file": "wipe.mov",
-   "start": 1296.453,
-   "end": 1296.853,
+   "start": 1249.187,
+   "end": 1249.587,
    "x": 0,
    "y": 0
   },
   {
    "file": "wipe.mov",
-   "start": 1393.92,
-   "end": 1394.32,
+   "start": 1346.653,
+   "end": 1347.053,
    "x": 0,
    "y": 0
   },
   {
    "file": "cards/c_conj_12.mov",
-   "start": 1443.42,
-   "end": 1455.42,
+   "start": 1396.153,
+   "end": 1408.153,
    "x": 0,
    "y": 0,
    "hide_logo": true
   },
   {
    "file": "likesub.mov",
-   "start": 1464.42,
-   "end": 1470.42,
+   "start": 1417.153,
+   "end": 1423.153,
    "x": 0,
    "y": 0
   },
   {
    "file": "cards/c_shark_10.mov",
-   "start": 1487.637,
-   "end": 1497.637,
+   "start": 1440.37,
+   "end": 1450.37,
    "x": 0,
    "y": 0,
    "hide_logo": true
   },
   {
    "file": "wipe.mov",
-   "start": 1650.513,
-   "end": 1650.913,
+   "start": 1603.247,
+   "end": 1603.647,
    "x": 0,
    "y": 0
   },
   {
    "file": "cards/c_ecc_12.mov",
-   "start": 1812.363,
-   "end": 1824.363,
+   "start": 1765.097,
+   "end": 1777.097,
    "x": 0,
    "y": 0,
    "hide_logo": true
   },
   {
    "file": "wipe.mov",
-   "start": 2048.64,
-   "end": 2049.04,
+   "start": 1989.207,
+   "end": 1989.607,
    "x": 0,
    "y": 0
   },
   {
    "file": "cards/c_idlist_14.mov",
-   "start": 2080.62,
-   "end": 2094.62,
+   "start": 2021.187,
+   "end": 2035.187,
    "x": 0,
    "y": 0,
    "hide_logo": true
   },
   {
    "file": "cards/c_trace_12.mov",
-   "start": 2261.303,
-   "end": 2273.303,
+   "start": 2201.87,
+   "end": 2213.87,
    "x": 0,
    "y": 0,
    "hide_logo": true
   },
   {
    "file": "wipe.mov",
-   "start": 2306.96,
-   "end": 2307.36,
+   "start": 2247.527,
+   "end": 2247.927,
    "x": 0,
    "y": 0
   },
   {
    "file": "cards/c_ledger_14.mov",
-   "start": 2345.77,
-   "end": 2359.77,
+   "start": 2286.337,
+   "end": 2300.337,
    "x": 0,
    "y": 0,
    "hide_logo": true
   },
   {
    "file": "wipe.mov",
-   "start": 2777.453,
-   "end": 2777.853,
+   "start": 2718.02,
+   "end": 2718.42,
    "x": 0,
    "y": 0
   },
   {
    "file": "wipe.mov",
-   "start": 2853.587,
-   "end": 2853.987,
+   "start": 2794.153,
+   "end": 2794.553,
    "x": 0,
    "y": 0
   },
   {
    "file": "likesub.mov",
-   "start": 2854.067,
-   "end": 2860.067,
+   "start": 2794.633,
+   "end": 2800.633,
    "x": 0,
    "y": 0
   },
   {
    "file": "wipe.mov",
-   "start": 2875.587,
-   "end": 2875.987,
+   "start": 2816.153,
+   "end": 2816.553,
    "x": 0,
    "y": 0
   }

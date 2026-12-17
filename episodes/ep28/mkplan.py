@@ -20,7 +20,7 @@ LT = [("intro","EPISODE 28","AGENTS THAT RUN ALL DAY","INTRO",12.6),
  ("ledger","LEDGER","SIX BITS THAT NEVER CHANGED","TL",2753.0),
  ("disc","THE DISCLOSURE PROBLEM","HOW DO YOU WARN USERS, NOT ATTACKERS?","LED2",2946.0),
  ("custody","SELF-CUSTODY","WHERE DO YOU KEEP IT NOW?","LED2",3031.0),
- ("perpfin","PERP FINAL","ORACLE DID NOTHING","PERPFIN",3262.2)]
+ ("perpfin","PERP FINAL","ORACLE DID NOTHING","PERPFIN",3270.5)]
 ST = [("coldopen","EPISODE 28","In this pod…","COLD_1",None,6,"st"),
  ("tease","STAY FOR","Ledger's six bad bits","COLD_5",None,5,"st"),
  ("replace","JACKSON","\"I still haven't found a way to replace myself\"","A3",753.0,6,"st2"),
@@ -48,14 +48,16 @@ blocks = [hard("COLD_1",123.97,131.23),
  {"id":"BITE1","insert":W+"/ins/bite_short.mov","attr":"Jackson, Chris, Tyler"},
  {"id":"A1","m0":31.8,"m1":200.73},
  {"id":"A2","m0":227.7,"m1":370.83},
- {"id":"A3","m0":390.43,"m1":879.02},
+ {"id":"A3","m0":390.43,"m1":797.45,"hard_m1":True},
+ {"id":"A3b","m0":844.7,"m1":879.02,"hard_m0":True},
  {"id":"H2","m0":935.43,"m1":1001.77},
  {"id":"H3","m0":1053.33,"m1":1223.88,"hard_m0":True,"mute":[["jackson",1052.0,1059.2]]},
  {"id":"H4","m0":1254.2,"m1":1447.88},
  {"id":"PERP","m0":1451.74,"m1":1553.16,"hard_m0":True},
  {"id":"CONJ1","m0":1590.68,"m1":1678.75,"hard_m0":True},
  {"id":"CONJ2","m0":1742.6,"m1":1826.6,"hard_m1":True},
- {"id":"CE","m0":1964.6,"m1":2385.2},
+ {"id":"CE","m0":1964.6,"m1":2271.86,"hard_m1":True},
+ {"id":"CEb","m0":2284.03,"m1":2385.2,"hard_m0":True},
  {"id":"TL","m0":2422.9,"m1":2877.7,"hard_m0":True,"mute":[["jackson",2420.0,2424.5]]},
  {"id":"LED2","m0":2893.6,"m1":3241.35},
  {"id":"PERPFIN","m0":3261.6,"m1":3296.1,"mute":[["jackson",3261.4,3265.0]]},
@@ -63,14 +65,14 @@ blocks = [hard("COLD_1",123.97,131.23),
  {"id":"BITE2","insert":W+"/ins/bite_full.mov","attr":"Jackson, Chris, Tyler"},
  {"id":"CARD_END","card":"card_end.mov"}]
 B = {b["id"]: b for b in blocks}
-for e in ("A2.m1","A3.m0","A3.m1","H2.m1","H4.m1","CONJ1.m1","LED2.m1"):
+for e in ("A2.m1","A3.m0","A3b.m1","H2.m1","H4.m1","CONJ1.m1","LED2.m1"):
     i, k = e.split("."); B[i]["hard_" + k] = True
 CROP = [452,215,966,150]; FULL = [928,522,495,125]
 def corner(b, a=None, z=None):
     return {"file":SC,"block":b,"m0":a or B[b]["m0"],"m1":z or B[b]["m1"],"anchor":ANCHOR,"mode":"corner","crop":CROP}
 def full(b, a, z):
     return {"file":SC,"block":b,"m0":a,"m1":z,"anchor":ANCHOR,"mode":"full","crop":FULL}
-pips = [full("PERP",1506.0,1514.0), corner("PERP",1514.0), corner("CONJ1"), corner("CONJ2"), corner("CE"),
+pips = [full("PERP",1506.0,1514.0), corner("PERP",1514.0), corner("CONJ1"), corner("CONJ2"), corner("CE"), corner("CEb"),
  corner("TL"), corner("LED2"), full("PERPFIN",3262.0,3270.0), corner("PERPFIN",3270.0), corner("OUTRO",None,3346.0)]
 ov = [{"name":"st_coldopen","block":"COLD_1","rel":0.0,"dur":6,"kind":"st"},
       {"name":"st_tease","block":"COLD_5","rel":0.3,"dur":5,"kind":"st"}]

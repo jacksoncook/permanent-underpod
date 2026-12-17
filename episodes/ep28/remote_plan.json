@@ -86,6 +86,13 @@
   {
    "id": "A3",
    "m0": 390.43,
+   "m1": 797.45,
+   "hard_m1": true,
+   "hard_m0": true
+  },
+  {
+   "id": "A3b",
+   "m0": 844.7,
    "m1": 879.02,
    "hard_m0": true,
    "hard_m1": true
@@ -137,7 +144,14 @@
   {
    "id": "CE",
    "m0": 1964.6,
-   "m1": 2385.2
+   "m1": 2271.86,
+   "hard_m1": true
+  },
+  {
+   "id": "CEb",
+   "m0": 2284.03,
+   "m1": 2385.2,
+   "hard_m0": true
   },
   {
    "id": "TL",
@@ -380,6 +394,20 @@
    "file": "/Users/jcook/Personal/permanent-underpod/media/ep28/raw/Untitled_recording-chris-screen-00h_25m_05s_528ms-StreamYard.mp4",
    "block": "CE",
    "m0": 1964.6,
+   "m1": 2271.86,
+   "anchor": 1505.133,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep28/raw/Untitled_recording-chris-screen-00h_25m_05s_528ms-StreamYard.mp4",
+   "block": "CEb",
+   "m0": 2284.03,
    "m1": 2385.2,
    "anchor": 1505.133,
    "mode": "corner",
@@ -598,7 +626,7 @@
   {
    "name": "lt_perpfin",
    "block": "PERPFIN",
-   "m": 3262.2,
+   "m": 3270.5,
    "dur": 6,
    "kind": "lt"
   },
