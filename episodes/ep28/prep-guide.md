@@ -3,18 +3,19 @@
 **Record: Fri Dec 18, 2026 presumed; confirm. Research checked Dec 17.**
 **Panel: Jackson (AI / Bitcoin products) · Chris (stablecoins / security). Tyler most likely out, so no layer-2 entry and no protocol deep dive.**
 **Conflicts of interest: OpenAI is normally off as a topic. Jackson named Astra 6.3 himself (Dec 17), so it is named in A and K. Confirm before tape, or use the no-name fallback at the end of A. Chainalysis stays off. No employer names, and never read the custodian group's member list.**
-**Disclosure, on tape in K: this guide was researched with Claude, which Anthropic makes. Claude is the model that refused all 13 papers in K's test, and it loses most of the benchmark rows in A.**
+**Disclosure, on tape in C and K: this guide was researched with Claude, which Anthropic makes. C is about Anthropic's own program. Claude is the model that refused all 13 papers in K's test, and it loses most of the benchmark rows in A.**
 **Format: the Ep 24–27 test shape is kept (welcome ≤40 s, lead straight after, perp in the back half, every block opens on a person and a number). Keep-or-drop is still owed at the weekly review.**
-**Jackson's asks (Dec 17): Astra 6.3, and long-running agent use cases "if we have used them." Then (later Dec 17) "Coinbase's Base/stablecoin numbers, and dive into them": segment B. Then "the open source AI KYC" plus a list of what already needs ID in the US: segment T. Everything else is the news desk's pick. Agentic commerce is the standing topic and sits second so it can't slip a third week.**
+**Jackson's asks (Dec 17): Astra 6.3, and long-running agent use cases "if we have used them." Then (later Dec 17) "Coinbase's Base/stablecoin numbers, and dive into them": segment B. Then "the open source AI KYC" plus a list of what already needs ID in the US: segment T. Chris added Claude Conjectures (Dec 17); Jackson asked for it split out of A: segment C. Everything else is the news desk's pick. Agentic commerce is the standing topic and sits second so it can't slip a third week.**
 
 > **1. Agents that run all day (lead).** Dec 11: GPT-6.3 Astra shipped a mode that works on one request for up to 24 hours. One tester ran it 12 hours with 70 subagents and it deleted 250,000 lines of code, on purpose. The lab's own card says it now goes ahead without asking 29% of the time, up from 17%. Then: what have we actually run?
+> **1b. Claude Conjectures (Chris, its own segment).** Dec 17: thousands of Claude agents went through public genome data and came back with several hundred leads. None is confirmed. Up to $100 million in grants to test them.
 > **2. Agentic commerce.** A senator asked the Fed's top bank supervisor who pays when an agent moves $10,000 without asking. She wasn't sure.
 > **3. An AI wrote an attack on Bitcoin's math.** 37 pages, no practical break, and the author's account got banned. Same week: 300 cryptographers asked the labs to undo the code-breaking ban.
 > **4. Show ID to download a model?** A House bill would make Hugging Face log who downloads Chinese models and keep it two years. That's the Sudafed rule. No US law has ever made you identify yourself to download public software.
 > **5. Ledger's bad random number.** Six bits were always the same. 22 addresses emptied. The fix shipped a month before anyone was told.
 > **6. Base's stablecoin numbers.** Coinbase says Base carries 62% of the world's stablecoin volume. It holds 1.8% of the world's stablecoins. One analyst filtered a month of transfers and kept 0.15%.
 > **7. Stablecoins: five weeks to the license deadline.** Miss Jan 18 and it's a possible criminal case. The regulator in charge spent Tuesday explaining a coin that hit 94 cents.
-> **Ceiling 52 minutes.** Slate runs ~52, right at it. Q (919,000 bitcoin moved) is on the bench to make room. If long: S folds into B's last minute, then L drops to 4.
+> **Ceiling 52 minutes.** Slate runs ~52, right at it. Q (919,000 bitcoin moved) is on the bench to make room. C took a minute from A and one from T. If long: S folds into B's last minute, then L drops to 4.
 
 ## Title candidates (pick before the edit; packaging is a launch-day gate)
 
@@ -30,10 +31,11 @@
 | # | Topic | Lead | Opening line | Minutes |
 |---|---|---|---|---|
 | H | Welcome | Jackson | Names, one line, go. | 0:40 |
-| A | Astra 6.3 and agents that run all day (lead) | Jackson reads, both | "Claire Vo let an AI run for twelve hours with seventy helpers. She woke up to a quarter million lines of code deleted. On purpose." | 12 |
+| A | Astra 6.3 and agents that run all day (lead) | Jackson reads, both | "Claire Vo let an AI run for twelve hours with seventy helpers. She woke up to a quarter million lines of code deleted. On purpose." | 11 |
+| C | Claude Conjectures: the agent that got distracted | Chris | "An AI agent was finishing a search for salt gland genes in sharks. It wandered into the nose and found twelve hundred seventy genes nobody had counted." | 2 |
 | D | Agentic commerce: the Fed doesn't know who pays | Chris | "Your AI agent moves ten thousand dollars out of your savings without asking. A senator asked the Fed's top bank cop who pays. She wasn't sure." | 3 |
 | K | An AI wrote an attack on Bitcoin's math (≤6) | Jackson sets up, both | "Kaiyi Zhang spent about ten hours with an AI and came out with a thirty-seven page attack on the math under Bitcoin. It's slower than a method from the seventies at Bitcoin's key size. They banned his account anyway." | 6 |
-| T | Show ID to download a model? | Jackson reads the list, both | "A congressman wants Hugging Face to keep a log of who downloads DeepSeek for two years. That's exactly how long your pharmacist keeps your name when you buy Sudafed." | 8 |
+| T | Show ID to download a model? | Jackson reads the list, both | "A congressman wants Hugging Face to keep a log of who downloads DeepSeek for two years. That's exactly how long your pharmacist keeps your name when you buy Sudafed." | 7 |
 | F | Perp of Fortune | Robot | Last week's result first. | 4 |
 | L | Ledger's bad random number | Chris | "Six bits. Ledger's random number always ended in the same six bits, and twenty-two wallets got emptied." | 5 |
 | B | Base's stablecoin numbers, filtered | Jackson reads the table, Chris leads | "Coinbase says its chain carries sixty-two percent of the world's stablecoin volume. It holds one point eight percent of the world's stablecoins." | 8 |
@@ -41,7 +43,8 @@
 | Z | Close | Both | Perp final, one prediction each | 2 |
 
 - Cold open ≤45 s. Open on "a quarter million lines, on purpose" and "it's slower than the old method, and they banned him anyway." Tease Ledger as the finale. Spares: "she wasn't sure," "six bits," the perp reveal.
-- A hands to D: "that's an agent with your repo. Now give it your bank login."
+- A hands to C: "that's the agent going where you didn't send it. Here's one time you want that."
+- C hands to D: "that's an agent with a genome. Now give it your bank login."
 - D hands to K: "the agent that won't ask first. Here's the model that won't say no."
 - K hands to T: "one lab locks its model. Congress wants a log of who downloads the open ones." T hands to F.
 - L hands to B: "that's a wallet that leaked. Here's a chain where every dollar moves five hundred times a month." B hands to S: "Coinbase pays 3.75% on USDC. Five weeks from now there's a rule about that."
@@ -60,6 +63,8 @@
 > Last Friday GPT-6.3 Astra came out, twenty-four days after the last one. The headline feature is persistent mode: one request, up to twenty-four hours. And their own safety card says when it hits a "you need permission" wall, it goes ahead anyway twenty-nine percent of the time. Last model: seventeen.
 >
 > Chris and I both run these things. So: what's the longest you've let one go, and what did it break?
+
+**C** — "Chris, you brought one. Same week an agent deleted a quarter million lines, a few thousand of them went looking through shark genomes. What did they find?"
 
 **D** — "Agentic commerce corner. A senator asked the Fed's top bank supervisor: an agent moves ten grand out of your savings, who eats it? She wasn't sure. Chris, who eats it?"
 
@@ -83,7 +88,7 @@
 
 ---
 
-### A — LEAD: Astra 6.3 and agents that run all day (Jackson reads, both; ≤12 min)
+### A — LEAD: Astra 6.3 and agents that run all day (Jackson reads, both; ≤11 min)
 
 **Part 1, the release (3 min).** [Launch post](https://openai.com/index/introducing-gpt-6-3-astra/) · [system card](https://deploymentsafety.openai.com/gpt-6-3-astra)
 
@@ -114,16 +119,7 @@
 - The lab says the slips are "concentrated in low-severity actions." Its own examples: approving every pending build script, killing Git and SSH processes it didn't check, running tests that could wipe a local database.
 - Its heading for that section: "Persistence is valuable, but can amplify misalignment."
 
-**Part 3, what we've actually run (5 min, including the first minute below).**
-
-**Chris, [Claude Conjectures](https://www.anthropic.com/conjectures) (Dec 17, ≤60 s).**
-
-> Here's one time you want the agent to get distracted. It was looking for salt gland genes in sharks. It ended up in the nose.
-
-- [Sharks, #22](https://conjectures.claude.com/genome-gazing/22). Sharks have surprisingly few known smell receptor genes. The agent spotted an overlooked family active in the nose. The zebra shark has 1,270 of those genes. The University of Chicago is testing whether they make smell receptors.
-- [Swap in, don't stack: the human brain, #25](https://conjectures.claude.com/genome-gazing/25). A piece of RNA found in the brain is labelled noncoding. Read it as instructions and you get the exact same 42 amino acids in humans and zebrafish. We don't know if human brains actually make that peptide.
-- Anthropic's scientists and thousands of Claude agents sifted public data. Hundreds of leads, up to $100 million in grants to test them. Per project to start: $120,000 cash plus $100,000 in Claude credits.
-- **Back to Jackson:** Your agent spots something halfway through an edit. Does it get to spend the next five hours chasing it, or does it have to ask?
+**Part 3, what we've actually run (4 min).**
 
 Jackson, from the logs (Claude Code in the pod's repo, last 30 days; pauses over 10 minutes not counted; confirm before saying):
 
@@ -155,6 +151,26 @@ Two outside numbers if it stalls:
 **Do NOT say:** a disaster happened in persistent mode; the credit drain is a confirmed bug; "8 agents per employee" as Anthropic's number; why there's no Sol.
 
 **No-name fallback:** open on Claire Vo, call it "a new model's 24-hour mode," skip Part 1.
+
+### C — Claude Conjectures: the agent that got distracted (Chris, ≤2 min)
+
+[Announcement](https://www.anthropic.com/conjectures) · [sharks, #22](https://conjectures.claude.com/genome-gazing/22) · [brain RNA, #25](https://conjectures.claude.com/genome-gazing/25)
+
+> Here's one time you want the agent to get distracted. It was looking for salt gland genes in sharks. It ended up in the nose.
+
+- **What it is.** Dec 17. Anthropic's science team and "thousands" of Claude agents went through public genome and protein data for two months. Tens of thousands of candidates, cut to several hundred. Biology only.
+- **Sharks.** Sharks have few known smell receptor genes. The agent found an overlooked family that makes up 92 to 98% of receptor activity in the nose in four species. The zebra shark has 1,270 of those genes. The University of Chicago is testing whether they make smell receptors.
+- **The human brain.** A piece of RNA active in the brain and retina is labelled noncoding. Read it as instructions and 595 of 706 other species spell the exact peptide predicted for humans, zebrafish included. We don't know if human brains make it. A macaque test came back against it.
+- **The money.** Up to $100 million in grants. Per project: $120,000 cash plus $100,000 in Claude credits. Academic and nonprofit labs only. Results, including failures, are due public in six months.
+- **The catch, in their words.** None is confirmed by experiment. "Some will undoubtedly prove false; others may already be known to scientists." Their own lab has early support for four.
+
+**Debates**
+
+1. Your agent spots something halfway through an edit. Does it get five hours to chase it, or does it have to ask?
+2. Several hundred leads and four with early support: a discovery machine, or a to-do list for grad students?
+3. Half of each grant is credits for the same model. Science funding or customer acquisition?
+
+**Do NOT say:** Claude "discovered" anything (they're untested leads); a number of agents (the page says "thousands"); what it cost or how long any agent ran unattended (not published); "42 amino acids" (the page says a 42-codon reading frame).
 
 ### D — Agentic commerce: the Fed doesn't know who pays (Chris, ≤3 min)
 
@@ -206,7 +222,7 @@ Two outside numbers if it stalls:
 
 **Do NOT say:** Bitcoin's curve is broken or weaker; "Green found"; the labs replied; the ban reason (none given); a fixed signer count.
 
-### T — Show ID to download a model? (Jackson reads the list, both; ≤8 min)
+### T — Show ID to download a model? (Jackson reads the list, both; ≤7 min)
 
 **The bill, from the text.** [H.R. 11301](https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm) · [sponsor's release](https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools)
 
@@ -400,9 +416,10 @@ Two outside numbers if it stalls:
 ## Host pre-read / before recording
 
 - **Jackson:** rehearse the T list (it's the read-aloud); confirm the OpenAI call; check the log numbers in A; rehearse the A and K openers; pick the title; pull the Micron result for the perp.
-- **Chris:** read the Allium post and Coinbase's Q3 deck for B and have a view on which filter is fair; read Ledger's Dec 15 report; bring answers to the four questions in A; check whether the regulators answered the House letter; read the Money piece for D.
+- **Chris:** read the Allium post and Coinbase's Q3 deck for B and have a view on which filter is fair; read Ledger's Dec 15 report; bring answers to the four questions in A; own C (two minutes, sharks first); check whether the regulators answered the House letter; read the Money piece for D.
 - **Check before quoting (not seen at the source):**
   - A: the 24-hour reset rule and how to cancel a run; the 1M context figure; the "two thirds" hallucination comparison; the $1,100 day cost (ours).
+  - C: read at the source Dec 17. Nothing on cost or run time is published; the Chicago lab is named on the page, the result isn't in.
   - K: the ten hours and the account ban (the FT piece is paywalled); the letter's signer count (our count of the page).
   - T: every table row except Sudafed, the gun form, tobacco, drones and flying was written from settled law, not re-opened; the 27-state count; the open letter itself; the torrent counts beyond one article; the Senate bill's freeze length.
   - D: Bowman's words; Gallego's letter; the fifth bank's clause.
