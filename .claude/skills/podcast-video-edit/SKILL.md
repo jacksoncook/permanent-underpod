@@ -285,8 +285,9 @@ the user noticed. Enumerate the transition block list ONCE and write both arrays
   with no cards, wipes, lower-thirds, PiP entrances, or important on-screen content.
 - Keep the pop-up unobtrusive. Reuse the existing 6s animation and matching SFX, with
   the sound soft under voices rather than an attention spike.
-- Copy `likesub.mov` and `sfx_likesub.wav` from a previous episode workdir into the
-  current workdir. Both are 6s. If either is absent, flag missing assets; never skip.
+- Copy `likesub.mov`, `sfx_likesub.wav`, `wipe.mov` and `sfx_whoosh.wav` from `media/brand/house/`
+  into the workdir. All are purge-safe there. If the folder is gone, rebuild it with
+  `scripts/build_house_assets.py <outdir> <scratch>`; never skip the pop-ups.
 - Add one paired `anim` and `sfx` entry per placement. `episodes/ep15/render.json` is
   the schema reference; its late timestamps are not the target timing for new edits.
 ```json

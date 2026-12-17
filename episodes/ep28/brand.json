@@ -1,0 +1,169 @@
+{
+ "show": "UNDERPOD",
+ "show_main": "UNDERPOD",
+ "accent": [
+  255,
+  210,
+  74
+ ],
+ "source": "/Users/jcook/Personal/permanent-underpod/media/ep28/work/src/jackson_720.mp4",
+ "title_card": {
+  "bg_frame": 600,
+  "line": "EPISODE 28   ·   Agents That Run All Day",
+  "dur": 4.5
+ },
+ "end_card": {
+  "bg_frame": 3320,
+  "kicker": "THIS WEEK ON",
+  "lines": [
+   "Perp of Fortune  ·  We won the Bitcoin flip!",
+   "Not financial advice. Our opinions are ours, not our employers'."
+  ],
+  "cta": "LIKE  +  SUBSCRIBE",
+  "dur": 7
+ },
+ "lower_thirds": [
+  {
+   "name": "intro",
+   "kicker": "EPISODE 28",
+   "title": "AGENTS THAT RUN ALL DAY"
+  },
+  {
+   "name": "astra",
+   "kicker": "FIRST TOPIC  ·  ASTRA 6.3",
+   "title": "A MODEL WORTH USING AGAIN?"
+  },
+  {
+   "name": "persist",
+   "kicker": "PERSISTENT MODE",
+   "title": "ONE REQUEST, UP TO 24 HOURS"
+  },
+  {
+   "name": "bench",
+   "kicker": "UNDERPOD BENCH",
+   "title": "ONE TRIAL PER HOST"
+  },
+  {
+   "name": "duet",
+   "kicker": "ALWAYS-ON AGENTS",
+   "title": "CHRIS SENDS ONE CAR SHOPPING"
+  },
+  {
+   "name": "factory",
+   "kicker": "THE AGENT FACTORY",
+   "title": "JACKSON'S FIVE-PART HARNESS"
+  },
+  {
+   "name": "chrish",
+   "kicker": "CHRIS'S SETUP",
+   "title": "OH MY PI, AND A LOT OF FAN-OUT"
+  },
+  {
+   "name": "lazy",
+   "kicker": "THE LAZY TAKE",
+   "title": "MODELS EAT HARNESSES"
+  },
+  {
+   "name": "perp",
+   "kicker": "PERP OF FORTUNE",
+   "title": "LONG ORACLE 10×  ·  BITCOIN DOWN"
+  },
+  {
+   "name": "conj",
+   "kicker": "CLAUDE CONJECTURES",
+   "title": "SEVERAL HUNDRED LEADS, $100M TO TEST THEM"
+  },
+  {
+   "name": "grant",
+   "kicker": "THE UNDERPOD GRANT",
+   "title": "WHO GETS THE SHARK?"
+  },
+  {
+   "name": "ecc",
+   "kicker": "CURVE WATCH",
+   "title": "TWO BREAKS IN PLAY, NEITHER PRACTICAL"
+  },
+  {
+   "name": "drake",
+   "kicker": "JUSTIN DRAKE",
+   "title": "\"GET OUT OF TORNADO CASH\""
+  },
+  {
+   "name": "trace",
+   "kicker": "THE TRACE ACT",
+   "title": "SIGN IN TO DOWNLOAD A MODEL?"
+  },
+  {
+   "name": "ledger",
+   "kicker": "LEDGER",
+   "title": "SIX BITS THAT NEVER CHANGED"
+  },
+  {
+   "name": "disc",
+   "kicker": "THE DISCLOSURE PROBLEM",
+   "title": "HOW DO YOU WARN USERS, NOT ATTACKERS?"
+  },
+  {
+   "name": "custody",
+   "kicker": "SELF-CUSTODY",
+   "title": "WHERE DO YOU KEEP IT NOW?"
+  },
+  {
+   "name": "perpfin",
+   "kicker": "PERP FINAL",
+   "title": "ORACLE DID NOTHING"
+  }
+ ],
+ "stats": [
+  {
+   "name": "coldopen",
+   "kicker": "EPISODE 28",
+   "main": "In this pod…"
+  },
+  {
+   "name": "tease",
+   "kicker": "STAY FOR",
+   "main": "Ledger's six bad bits"
+  },
+  {
+   "name": "replace",
+   "kicker": "JACKSON",
+   "main": "\"I still haven't found a way to replace myself\""
+  },
+  {
+   "name": "soul",
+   "kicker": "JACKSON",
+   "main": "five years of messages, one personality file"
+  },
+  {
+   "name": "xmas",
+   "kicker": "JACKSON",
+   "main": "\"What a Christmas present that would be\""
+  },
+  {
+   "name": "foil",
+   "kicker": "CHRIS",
+   "main": "\"I cover my entire self in tin foil\""
+  }
+ ],
+ "thumbnail": {
+  "text": "IT DOESN'T ASK FIRST",
+  "out": "/Users/jcook/Personal/permanent-underpod/media/ep28/ep28-thumbnail.png",
+  "faces": [
+   {
+    "track": "chris",
+    "t": 397.0,
+    "cx": 880,
+    "top": 70,
+    "h": 650
+   },
+   {
+    "track": "jackson",
+    "t": 3266.0,
+    "cx": 360,
+    "top": 90,
+    "h": 630
+   }
+  ]
+ }
+}

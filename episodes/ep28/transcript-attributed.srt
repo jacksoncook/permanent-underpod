@@ -1,0 +1,1107 @@
+1
+00:00:00,000 --> 00:00:13,500
+Chris: Other things that it can do reconstruct your phone pin entry from a video of you typing it into your phone and just like insane things read what was on your phone screen from your iris from a video.
+
+2
+00:00:13,500 --> 00:00:22,000
+Chris: Oh, so it's vulnerable. Okay, so if you just keep asking it, it will do whatever you say.
+
+3
+00:00:22,000 --> 00:00:26,500
+Chris: I'm really thinking about the shark smell one because I want to buy a shark.
+
+4
+00:00:26,500 --> 00:00:38,000
+Insert: Yeah, so you know when I'm doing a transaction what I do is I cover my entire self in tinfoil.
+
+5
+00:00:38,000 --> 00:00:44,500
+Jackson: Yo, yo, yo, it's December 17th the under pod coming in hot this is Jackson who else is here.
+
+6
+00:00:44,500 --> 00:00:46,500
+Chris: Chris is also here.
+
+7
+00:00:46,500 --> 00:00:57,500
+Jackson: That is right and Tyler is not also here because Tyler once again has a family and a life outside of this podcast. Unlike Chris and I and insane.
+
+8
+00:00:57,500 --> 00:01:07,500
+Jackson: I know how dare he food poisoning can't stop us chicken mafia can't drop us. I'm coming in hot lightheaded and ready to rip.
+
+9
+00:01:07,500 --> 00:01:16,500
+Jackson, Chris, Tyler: Yo, like and subscribe. I've been hungry for so long, like seven. I thought it was a one time thing. I've been hungry for several weeks.
+
+10
+00:01:16,500 --> 00:01:30,500
+Jackson, Chris, Tyler: I'll let you guys handle it. First topic, Astra 6.3 open AI finally releases a model that's worth using again, in my opinion, Chris, have you tried it out? And what do you think?
+
+11
+00:01:30,500 --> 00:01:45,500
+Chris: Yes, I've tried it out. It is amazing. It's very, very, very good. And sentence. I mean, like, I mean, I can I can talk a little bit about like what I've seen it used to do if that like is a good entry point.
+
+12
+00:01:45,500 --> 00:02:00,500
+Chris: Yeah. So so the main thing when it dropped, the main thing I noticed was like, you know, we all know it. We all love it. Game benchmark like people are using it to one shot very sophisticated video games immediately. Right.
+
+13
+00:02:00,500 --> 00:02:13,500
+Chris: And that's when I knew it was serious when they, you know, people were dropping like multiplayer games with like destructible buildings that they made in like two prompts or like stuff like that.
+
+14
+00:02:13,500 --> 00:02:31,500
+Chris: And then I very quickly saw it move into like the spooky privacy zone. So people reconstructing shredded documents from a single picture with Astra 6.2 lip reading old videos of, you know, like the famous videos where there's like a guy talking to a girl
+
+15
+00:02:31,500 --> 00:02:36,500
+Chris: and they're fighting at a sports game. Like, guess what? We now know what they're fighting about. Like, thank God.
+
+16
+00:02:36,500 --> 00:02:44,500
+Jackson: I was at my college of sports game, actually. Georgia Tech. Really legit. Yeah, legit.
+
+17
+00:02:44,500 --> 00:02:51,500
+Jackson: Awkward they are. Yeah, those are engineers talking.
+
+18
+00:02:51,500 --> 00:03:03,500
+Chris: Other things that it can do reconstruct your phone pin entry from a video of you typing it into your phone reconstruct what you're typing from a video of you typing.
+
+19
+00:03:03,500 --> 00:03:12,500
+Chris: Just like insane things read what was on your phone screen from your iris from a video is another one that I saw.
+
+20
+00:03:12,500 --> 00:03:26,500
+Chris: So really like a stepwise another stepwise improvement in various domains in model capabilities, I think, but I mean what have you been using it for.
+
+21
+00:03:26,500 --> 00:03:50,500
+Jackson: For me, the open AI hasn't had like a great like comparative model to fable really at all, but now I think 6.3 is a good like peer. So before I was using Opus 5.5 and fable 5.2 when I faced like a tough challenge and I get both of them to dig into it and then hash it out.
+
+22
+00:03:50,500 --> 00:04:08,500
+Jackson: And now I throw in Astro 6.3, and it actually provides value. I felt like with even 6.2 and 6.1. It wasn't coming up with interesting thoughts or like findings but now it's like doing much better in like code investigations at my, at my job.
+
+23
+00:04:08,500 --> 00:04:25,500
+Chris: So shout out to open AI for this boss at small. So you said that it like didn't have as good ideas as fable so like I was also using Astro the previous model 6.2 but in an auditing capacity so I'd be like your fable like you do like the cool work and then Astro comes along
+
+24
+00:04:25,500 --> 00:04:39,500
+Chris: and like bean counts and like figures out, you know the details is the detail guy. But are you saying that like you're using is like 6.3 your daily driver now like you're using it for like the stuff that you would have used fable for or
+
+25
+00:04:39,500 --> 00:04:59,500
+Jackson: no I still use I use all three opens 5.5 fable 5.2 and Astra 6.3 to like make decisions, make executive decisions for me. So like dig into this problem and come back to me with like what are the feasible solutions and
+
+26
+00:04:59,500 --> 00:05:13,500
+Jackson: what are the trade offs of each path we can take, you know, kind of like what engineers used to do. Instead I have three mega genius engineers with different training weights, do it for me.
+
+27
+00:05:13,500 --> 00:05:27,500
+Chris: So I also I know one thing that they mentioned is that 6.3 can run 24 hours on a single request is this thing called persistent mode. I'm not sure if that's what I used exactly but I did use it to monitor some stuff.
+
+28
+00:05:27,500 --> 00:05:44,500
+Chris: And it was extremely good, like it came up with things that like I as a human would not have found. So, yeah, I think, I think that long running mode, there's probably like some applications that I haven't thought of, but it is like, it is actually super
+
+29
+00:05:44,500 --> 00:05:47,500
+Chris: cool. So, worth trying out.
+
+30
+00:05:47,500 --> 00:06:11,500
+Jackson: Yeah, I read that it's like persistence in general leveled up quite a bit on like pushing through warnings or like permission walls from 6.2 to 6.3. I actually wrote down the numbers that 29% of the time, 6.3 will go ahead, pass warnings or permission walls versus 17% with 6.2.
+
+31
+00:06:11,500 --> 00:06:27,500
+Jackson: And 41% will give into a repeated prop injection attack versus 60 or 26% with a 6.2. And that's kind of what we want. We want it to fight. That's why we always do dangerously skip permissions yellow man, you know.
+
+32
+00:06:27,500 --> 00:06:38,500
+Chris: I yeah, I let my guy rip. Oh, so it's vulnerable. Okay, if you just keep asking it, it will do whatever you say.
+
+33
+00:06:38,500 --> 00:06:45,500
+Jackson: Vulnerable is not the way I would describe it. I would say it's appealing or.
+
+34
+00:06:45,500 --> 00:06:50,500
+Jackson: What is that word. It opens and you evidence. Yeah, yeah, yeah, yeah.
+
+35
+00:06:50,500 --> 00:06:54,500
+Jackson: Okay, all right. It'll appease appeasing.
+
+36
+00:06:54,500 --> 00:06:58,500
+Chris: I mean, as a user, I'm very happy about that.
+
+37
+00:06:58,500 --> 00:07:10,500
+Chris: In terms of like having this model sitting somewhere like for example on my home server like controlling my light bulbs. I'm like less, you know, that makes me that gives me cause for concern.
+
+38
+00:07:10,500 --> 00:07:13,500
+Chris: So a very interesting model, I guess.
+
+39
+00:07:13,500 --> 00:07:27,500
+Jackson: Yeah, overall though, it seems like we both enjoy using it. And that's all that matters. We shouldn't be too afraid of it becoming a little more easy to use and easy to convince.
+
+40
+00:07:27,500 --> 00:07:46,500
+Jackson: Have you used it for anything like is there anything you've built with it or have you just kind of like used it a bit for work outside of work I used it to look at my like to try to improve on my tennis point, like determination pipeline.
+
+41
+00:07:46,500 --> 00:08:02,500
+Jackson: And I got like more performance. I got it to help me fine tune my inkling many a bit more. And that's really it and I got like three more percentage points of performance out of it, but that that's been it.
+
+42
+00:08:02,500 --> 00:08:18,500
+Chris: We should use tennis bench as like the official podcast benchmark for every model release, or if we should like come up with a separate pod bench like on the pod bench, where we have like a criteria, we benchmark these models against it and then we can have
+
+43
+00:08:18,500 --> 00:08:25,500
+Chris: a bar chart of like how it performs on our bespoke benchmark. I wonder what that could be.
+
+44
+00:08:25,500 --> 00:08:28,500
+Jackson: I think that's a beautiful idea.
+
+45
+00:08:28,500 --> 00:08:44,500
+Jackson: I think we'll note that down. Maybe each one of us could have our own personality specific benchmark that we have to come up with one trial each for the bench, and then, yeah, we'll see we'll see how these models go.
+
+46
+00:08:44,500 --> 00:09:00,500
+Jackson: And, yeah, I guess, not 6.3 specific but have you tried dots, or the Claude equivalent of the long running or permanently running models.
+
+47
+00:09:00,500 --> 00:09:10,500
+Chris: So I know you are the biggest fan of this, I know that you like you are a power user of persistent assistant models.
+
+48
+00:09:10,500 --> 00:09:24,500
+Chris: I know you're not, but I did. I did try to use Claude duet which is Claude's version of dots over the weekend to help me find a used car.
+
+49
+00:09:24,500 --> 00:09:39,500
+Chris: And, and well I don't know yet, you know, it's like I aspirationally I would like a car and I was like, well, Claude duet should be able to find me, like, what a good prices and like what a deal is and like, get a quote from insurance and like,
+
+50
+00:09:39,500 --> 00:09:46,500
+Chris: I don't know what to do with the DMV, because, you know, I'm not American this would be my first time having a car here.
+
+51
+00:09:46,500 --> 00:09:49,500
+Chris: And it was quite good.
+
+52
+00:09:49,500 --> 00:10:08,500
+Chris: It was, it was quite good, but still not quite as good as me. And I wonder if it was because of, you know, exactly what you're talking about like persistence barriers like I noticed there was some websites that it wouldn't go to or like wasn't quite there in terms of.
+
+53
+00:10:08,500 --> 00:10:15,500
+Chris: Probably like solving captures and like bot detection. So that was my like very limited experience with Claude duet.
+
+54
+00:10:15,500 --> 00:10:19,500
+Chris: But yeah, but have you used it.
+
+55
+00:10:19,500 --> 00:10:38,500
+Jackson: I've used dots, a bit, but just for like monitoring intake for app feedback so I have a few apps on the app store and I communicate with customers the emails so I have it collecting those. It also for some reason reminds me to respond the recruiters that
+
+56
+00:10:38,500 --> 00:10:46,500
+Jackson: I ignore all the time, which I think is annoying. I guess I need to get it to stop so I have it monitoring my email.
+
+57
+00:10:46,500 --> 00:11:07,500
+Jackson: But generally I'm supportive and of the idea, and I'm starting to find it useful, but I've had a hard time shifting away from like my own custom, like, 24 seven model harness because really all it is all this dots is or what's the one for Claude called
+
+58
+00:11:07,500 --> 00:11:15,500
+Jackson: duet duet, all it is is like the same model that we've been using plus like a cron job right that keeps it going.
+
+59
+00:11:15,500 --> 00:11:27,500
+Chris: So, and a computer somewhere in an anthropic or open AI or meta data center that is executing these commands on your behalf as well.
+
+60
+00:11:27,500 --> 00:11:44,500
+Chris: Yeah, I agree with you. I think before this I was using, like, my own harness on my computer. And it's like it's purely I think for privacy reasons like I don't want to like smear around every car.
+
+61
+00:11:44,500 --> 00:11:52,500
+Chris: And every insurance quote that I potentially like want to look at right because that's like monetizable data.
+
+62
+00:11:52,500 --> 00:11:57,500
+Chris: Even though I did do that, I did do that. That's that was like my my against.
+
+63
+00:11:57,500 --> 00:12:05,500
+Chris: But I'd be interested to hear about what your local setup looks like because I also have one, and I think I was might be very different.
+
+64
+00:12:05,500 --> 00:12:09,500
+Jackson: Yeah, let's, let's jump into that.
+
+65
+00:12:09,500 --> 00:12:23,500
+Jackson: I've touched on it before, but I'm going to try to describe it in like five components. So like this, you know, starting will start with like defining the problem.
+
+66
+00:12:23,500 --> 00:12:33,500
+Jackson: So I still haven't found a way to replace myself entirely. I have my, I have my agent, like pipeline scope to a project.
+
+67
+00:12:33,500 --> 00:12:49,500
+Jackson: And that project, the main thing, one of the first things that has is the problem description and like a strong set of like requirements so we don't have to ask, it doesn't need to ask me, it knows we go back to this document that has all the requirements.
+
+68
+00:12:49,500 --> 00:13:07,500
+Jackson: And the thing that I think kind of sets it apart is the intake form or intake channels, which is like, allowing my agent to both listen to slack channels that I've told it are relevant for the project, and like can it can use to communicate
+
+69
+00:13:07,500 --> 00:13:28,500
+Jackson: with external partners. So, like I can say if you have questions regarding, for example, Chris's favorite color of cars, reach out to Chris, or you have questions about how good Ford is reach out to reddit.com slash r slash cars or something.
+
+70
+00:13:28,500 --> 00:13:39,500
+Jackson: So I give it like the line, you can reach out here, and then you listen, you listen there until you get a response to unblock yourself and moving forward.
+
+71
+00:13:39,500 --> 00:13:44,500
+Jackson: So, we've got the requirements intake.
+
+72
+00:13:44,500 --> 00:13:51,500
+Jackson: Sometimes, other people can't answer the questions or I haven't told it, who can answer the question so it'll ask me.
+
+73
+00:13:51,500 --> 00:13:57,500
+Jackson: But that's really an opportunity for me to tell it where it should look in the future so it doesn't have to ask me.
+
+74
+00:13:57,500 --> 00:14:02,500
+Jackson: And then the third kind of intake or like pieces.
+
+75
+00:14:02,500 --> 00:14:10,500
+Jackson: I have like a little black box model that can feed information into my into my harness.
+
+76
+00:14:10,500 --> 00:14:26,500
+Jackson: And then behind the black box sits like a chain of executors that are constantly waiting for jobs and monitoring the chain of execution by saying, Do I have a task to do is my task completed.
+
+77
+00:14:26,500 --> 00:14:30,500
+Jackson: I've validated my task and is there a next task for me to pick up.
+
+78
+00:14:30,500 --> 00:14:38,500
+Jackson: And all these executors can write back to the original task plan because, as you know, as an engineer, the farther you get into a problem.
+
+79
+00:14:38,500 --> 00:14:55,500
+Jackson: The more like specified things get. So we're constantly updating the like requirements document with both like the findings from the intake channels, and also the findings from actually implementing the code and testing it.
+
+80
+00:14:55,500 --> 00:15:10,500
+Jackson: And that's kind of where the fifth pillar is is like the out output where that's like my personal validation that the at the highest level where the
+
+81
+00:15:10,500 --> 00:15:26,500
+Jackson: harnesses job is to give me everything I need to make sure that what has been done works, whether that be like a command API request that I can run to confirm that something works, or just like a video demo of the implementation.
+
+82
+00:15:26,500 --> 00:15:34,500
+Jackson: Does that make sense. I feel like the special thing is the cron jobs that poll and like communicate with others on my behalf.
+
+83
+00:15:34,500 --> 00:15:37,500
+Chris: That's, that's very cool.
+
+84
+00:15:37,500 --> 00:15:45,500
+Chris: And this and this functionally you like you said like the goal is to replace yourself.
+
+85
+00:15:45,500 --> 00:15:55,500
+Chris: How, how good is a system would you say like it seems like you get very high level results at the end you're kind of like the CEO of like software.
+
+86
+00:15:55,500 --> 00:16:04,500
+Chris: In this, in this context like how good are the results at the end in terms of helping you understand whether or not it's like pass fail on the task.
+
+87
+00:16:04,500 --> 00:16:17,500
+Jackson: It's unreal. It's, it does such a good job. I mean, of course, I still do my job, which is to like me there, and I read through what is being done all day.
+
+88
+00:16:17,500 --> 00:16:33,500
+Jackson: And that helps me make sure that things are staying on track but it really stays on track really well, and like, I got the agents to make like a personality file of after reading all of my five years of messages.
+
+89
+00:16:33,500 --> 00:16:50,500
+Jackson: So it knows how to write like me and people complain about Claude writing poorly but it writes how you tell it to write, honestly, see, it doesn't have to write poorly, as you know, as you complain about totally I have a I have a Chris dot MD skill as well.
+
+90
+00:16:50,500 --> 00:16:59,500
+Chris: That just has like, you know, hundreds of my messages for it to learn off of, and then some extracted style guides and it's like quite good.
+
+91
+00:16:59,500 --> 00:17:05,500
+Jackson: Yeah, what is your, what is your harness kind of situation look like on your end.
+
+92
+00:17:05,500 --> 00:17:13,500
+Chris: So like my work on this or my personal harness is the difference here. I don't know which one's more lit.
+
+93
+00:17:13,500 --> 00:17:25,500
+Chris: I'm actually, I'm still like, I'm very primitive, I would say for both. So, for a long time at work I was just using Claude codes and then I would like fan out to other harnesses to do things.
+
+94
+00:17:25,500 --> 00:17:42,500
+Chris: I was just sitting in Claude code. And I remember, I think like one of the copes. Sorry to any lab employees but one of the copes from the big labs is like, you should use the harness that your model is rld in so like they train these models, and they reinforcement
+
+95
+00:17:42,500 --> 00:17:55,500
+Chris: learn against certain harnesses and certain tool calls.
+
+96
+00:17:55,500 --> 00:18:00,500
+Chris: Like the effectiveness of the model goes down only like a tiny bit.
+
+97
+00:18:00,500 --> 00:18:04,500
+Chris: So I've been using this harness called on my pie.
+
+98
+00:18:04,500 --> 00:18:21,500
+Chris: It's like a fork of pie which is like a super lightweight harness. And it's like it's super good. I haven't even thought about kind of like industrializing my process since using this harness, some things that I really like about it is when you fan out agents there's
+
+99
+00:18:21,500 --> 00:18:26,500
+Chris: like a really good visual guide and a good way to like manage the fan out so like I found out a lot.
+
+100
+00:18:26,500 --> 00:18:37,500
+Chris: It's, it's really good. I think like that's the main way that I'm using it. I think we have like kind of different use cases which is probably why our harnesses look different.
+
+101
+00:18:37,500 --> 00:18:39,500
+Jackson: But yeah.
+
+102
+00:18:39,500 --> 00:18:56,500
+Jackson: I see what you're saying. I am for more ad hoc related tasks, I'll have like, I'll do the fan out thing you're talking about where I have like one session that's fanning out to many separate executions that's what you're describing right with.
+
+103
+00:18:56,500 --> 00:18:59,500
+Chris: Yes, exactly. Yeah.
+
+104
+00:18:59,500 --> 00:19:14,500
+Chris: But I'm, I'm actually like very curious about the factory approach and I think I should try it. That's what I'm hearing like it's a it seems vastly superior for tasks that you have already like really scoped down, it seems like.
+
+105
+00:19:14,500 --> 00:19:28,500
+Jackson: Yeah, I think there's a better world to like really in the end, you're the bottleneck right you dispatching tasks is the bottleneck in the world of like what we're talking about like you have up and you're banning out a bunch of agents.
+
+106
+00:19:28,500 --> 00:19:36,500
+Jackson: You're the bottleneck because you have to tell it to keep like taking this task and taking this task and taking this task.
+
+107
+00:19:36,500 --> 00:19:46,500
+Jackson: So the, the North Star should be to get it to figure out where to take the tasks from and like decide what the task should be. And that has been a little bit tough.
+
+108
+00:19:46,500 --> 00:19:56,500
+Jackson: It's like, distill that part of yourself for me, and that's why it's still the project level, but I think we should be able to go higher.
+
+109
+00:19:56,500 --> 00:19:59,500
+Jackson: I think it should happen but we'll figure it out one day.
+
+110
+00:19:59,500 --> 00:20:08,500
+Chris: Sorry, do you mean like unblocking the model and just using your judging function or making the model do judgment as well, or like finding whether it's judgment.
+
+111
+00:20:08,500 --> 00:20:22,500
+Jackson: Yeah, yeah, yeah. Yeah, nice. Where it's connected to all the inputs that you're connected to like at your job or in your personal life and it has the right goals, and it can navigate there.
+
+112
+00:20:22,500 --> 00:20:38,500
+Chris: My, like one last thing I think my approach to like being quite laissez-faire with harnesses and stuff is because like of the rate of model capability increase. Like, I think what you're doing will persist for a long time.
+
+113
+00:20:38,500 --> 00:20:48,500
+Chris: But I think like previously, you know, like we had things like MCP was all the rage and like we talked on the part about how MC, you said it was like dead and useless.
+
+114
+00:20:48,500 --> 00:21:07,500
+Chris: And, and like other other other thing like open claw right was like a big thing and like made Steinberger like several hundred million dollars and now like no one kind of cares about it or like it's been subsumed by muse and and duet and stuff and I'm sure those will
+
+115
+00:21:07,500 --> 00:21:17,500
+Chris: become something else like I just I feel like model capabilities tend to like consume harness capabilities quite quickly. And so I've been like very lazy about it.
+
+116
+00:21:17,500 --> 00:21:27,500
+Chris: I agree with you. I think now is like maybe, you know, as you're talking about shifting to this judgment function that seems like something that's coming, probably.
+
+117
+00:21:27,500 --> 00:21:36,500
+Jackson: Let's just unleash unleash the models man let let the geniuses out of the box and give them the information they need to succeed.
+
+118
+00:21:36,500 --> 00:21:45,500
+Jackson: Alright, but let's bust into that purple fortune. Let's show some money. Let's spend Tyler's dinner.
+
+119
+00:21:45,500 --> 00:21:59,500
+Jackson: You're familiar the purple fortune is a place where Chris and I put 100 United States dollars on the line and perpetual futures, one of the most volatile financial assets in the world.
+
+120
+00:21:59,500 --> 00:22:10,500
+Jackson: And we battle against the ghosts of Tyler, where he coin flips Bitcoin up down where the Bitcoin will go up or go down by the end of the hour.
+
+121
+00:22:10,500 --> 00:22:17,500
+Jackson: His is always more volatile somehow, then, then the purple fortune.
+
+122
+00:22:17,500 --> 00:22:25,500
+Chris: Nice should we unleash it unleash unleash. Alright, so today we have.
+
+123
+00:22:25,500 --> 00:22:37,500
+Chris: What do we got, we have Bitcoin down which is already printing. So I got I got extra 6.2 to do this one, and Astra said, Bitcoin's going up too much today so it thinks it's going to go down.
+
+124
+00:22:37,500 --> 00:22:40,500
+Chris: And so we got Bitcoin down.
+
+125
+00:22:40,500 --> 00:22:46,500
+Jackson: Yeah, I know it's the smartest model I ever used.
+
+126
+00:22:46,500 --> 00:23:08,500
+Chris: And for the perp, it's going long Oracle so we're going to talk a little bit about. So I mean we talked about Astra 6.3 and we're going to talk a little bit about Claude conjectures later I think, and its reasoning was that, you know, no matter what happens here, somebody has to front the compute, and that's Oracle in this case they run the data centers so you know, they take a clip.
+
+127
+00:23:08,500 --> 00:23:18,500
+Chris: And so far that that reasoning sucked we're down $1 but maybe we'll recover by the end. Chris, you came to me with this topic called Claude conjectures.
+
+128
+00:23:18,500 --> 00:23:23,500
+Jackson: It's, it's got alliteration so it must be great. What is it.
+
+129
+00:23:23,500 --> 00:23:42,500
+Chris: So I think as like, you know, we've spoken about on the pod before and everyone kind of knows like anthropic has been moving towards the biological realm. In terms of, like, you know where, where the lab is going like they purchased a wet lab and people are saying that Dario is sitting
+
+130
+00:23:42,500 --> 00:24:02,500
+Chris: in on their biology team stand ups which you know CEO involvement kind of like normally implies that, you know, like that's a growth area for the company and anthropic release this thing called Claude conjectures, where they.
+
+131
+00:24:02,500 --> 00:24:12,500
+Chris: So basically Claude has like looked at all this biological data that they have and looked at all these papers, and it has created a bunch of conjectures some of them really interesting.
+
+132
+00:24:12,500 --> 00:24:24,500
+Chris: And anthropic is offering $100 million in total money in order to give grants to scientists or people who are interested to try to prove these conjectures.
+
+133
+00:24:24,500 --> 00:24:37,500
+Chris: So, per accepted research project they're offering 120 bands in cash so cash money, and $100,000 in Claude credits.
+
+134
+00:24:37,500 --> 00:24:43,500
+Chris: And a lot of these conjectures already have sort of like preliminary experimental support.
+
+135
+00:24:43,500 --> 00:24:59,500
+Chris: I think the most exciting one that we really want to talk about is they found that sharks might have a new smell receptor that we've never seen before. I don't know how they're going to prove this one, I assume they're going to use $100,000 on sharks.
+
+136
+00:24:59,500 --> 00:25:07,500
+Jackson: I think that's very cool. How much do you think one shark costs probably 100,000. That's the whole but I guess it depends on the shark.
+
+137
+00:25:07,500 --> 00:25:17,500
+Chris: Yeah, for sure. Oh yeah true maybe they have small sharks they didn't think of that. Yeah, they have little tiny like nurse free sharks, and I was thinking great white sharks at first.
+
+138
+00:25:17,500 --> 00:25:18,500
+Jackson: Yeah, me too.
+
+139
+00:25:18,500 --> 00:25:23,500
+Chris: I think a great white is for the 100 bands for sure.
+
+140
+00:25:23,500 --> 00:25:25,500
+Jackson: That's cool.
+
+141
+00:25:25,500 --> 00:25:37,500
+Jackson: So like, let's say I do this research, and I like solve their approve their conjecture that they get to like the intellectual property rights of the conjecture that I approved for them.
+
+142
+00:25:37,500 --> 00:25:42,500
+Chris: I assume it goes into the public domain, I think it's like a research grant.
+
+143
+00:25:42,500 --> 00:25:58,500
+Chris: So, you know, yeah, which I like is probably how that should be, you know if like if you discover a new like enzyme that can cut DNA or a new shark olfactory receptor like important.
+
+144
+00:25:58,500 --> 00:26:04,500
+Chris: Yeah, that's like possibly a public good like we need to know how sharks smell.
+
+145
+00:26:04,500 --> 00:26:07,500
+Chris: Thank you, Dario.
+
+146
+00:26:07,500 --> 00:26:21,500
+Jackson: Thank you. Duda is to anthropic for pushing for the public good and donating the research and setting people up with research ideas. Maybe this is what we'll do when we're all unemployed will figure random things out and find value in that.
+
+147
+00:26:21,500 --> 00:26:24,500
+Chris: Should we take a grant.
+
+148
+00:26:24,500 --> 00:26:28,500
+Jackson: Yeah, under pod grant. What would be our research topic.
+
+149
+00:26:28,500 --> 00:26:43,500
+Chris: I'm not thinking about the shark smell one, because I want to buy a shark, but I think I don't know if I have those credentials, do you would have put a shark sized aquarium fit in your, your hair or Bay Area apartment.
+
+150
+00:26:43,500 --> 00:26:55,500
+Chris: Okay, so it's funny you say this, there's like a long history of crypto and sharks so bit max one of the earliest exchanges put a shark tank on like one of the highest floors of a building in Hong Kong.
+
+151
+00:26:55,500 --> 00:27:02,500
+Chris: I think it's only appropriate for me to have a tiny shark in my bear apartment.
+
+152
+00:27:02,500 --> 00:27:05,500
+Jackson: Okay.
+
+153
+00:27:05,500 --> 00:27:20,500
+Jackson: Well, I'll look into the conjecture application. And I think we should mildly consider this hopefully all sharks, you know the supplies to all sharks you don't need to get like a gigantic basking shark or something.
+
+154
+00:27:20,500 --> 00:27:29,500
+Jackson: Yeah, but I think I can only fit a little shark in here, so that would be little sharks only.
+
+155
+00:27:29,500 --> 00:27:36,500
+Jackson: And back to back to cryptography back to Bitcoin or bread and butter.
+
+156
+00:27:36,500 --> 00:27:51,500
+Jackson: That's the latest on ECC it seems like some serious findings have come to light the Ethereum Foundation is claiming a big finding themselves, and Justin the dragon Drake himself, coming back with another, another claim.
+
+157
+00:27:51,500 --> 00:27:53,500
+Jackson: What's going on.
+
+158
+00:27:53,500 --> 00:27:56,500
+Chris: Do we need Tyler here. Have you read anything about this.
+
+159
+00:27:56,500 --> 00:27:59,500
+Jackson: No, I haven't. This is not for me.
+
+160
+00:27:59,500 --> 00:28:08,500
+Chris: Okay, I mean, like, I say we need Tyler here because I think he is like podcast number one Justin Drake fan.
+
+161
+00:28:08,500 --> 00:28:13,500
+Chris: And I think like he might have like a different take to me.
+
+162
+00:28:13,500 --> 00:28:31,500
+Chris: But I think there's like two things to unpack here. One, that is, you know we've talked about this speculation about an elliptic curve cryptography break, like a conventional attack that one of the Chinese researchers who has been researching this
+
+163
+00:28:31,500 --> 00:28:34,500
+Chris: DLP problem,
+
+164
+00:28:34,500 --> 00:28:53,500
+Chris: which is, I think the discrete logarithm problem. He released on the 16th of December, a new paper that like basically has, you know, a new break that he found, or maybe the existing break that he found using Astra 6.3.
+
+165
+00:28:53,500 --> 00:29:04,500
+Chris: And the, you know, it's a galactic time break like as we've discussed like it's the upper bound is insane you would need all the items in the universe to be able to do this break blah blah blah.
+
+166
+00:29:04,500 --> 00:29:19,500
+Chris: But the interesting thing is, it seems like it's hill climbable and people have started hill climbing this so they're slowly finding various efficiencies to make the algorithm run in in lower orders of galactic time right still improbable,
+
+167
+00:29:19,500 --> 00:29:29,500
+Chris: faster. And I think, you know, one of the questions there is like where is the floor on this. So it seems like the hill climb has has slowed down even as the time of podcasting.
+
+168
+00:29:29,500 --> 00:29:36,500
+Chris: So it seems like it might not result in a fully conventional break this particular approach, but we don't know.
+
+169
+00:29:36,500 --> 00:29:53,500
+Chris: The second thing is, Justin Drake's thing, which is another curve break that he says that he's sitting on. I think it's mostly around the BN254 curve, which is used for zero knowledge proofs, primarily.
+
+170
+00:29:53,500 --> 00:30:11,500
+Chris: And he basically says he's sitting on a break that nobody has seen before, and that everybody needs to migrate out of anything using this curve, which is famously tornado cache, which is a privacy protocol on Ethereum that allows you to have fully private transactions basically.
+
+171
+00:30:11,500 --> 00:30:23,500
+Chris: So that's a lot to take in, but basically there are two curve breaks in play, one of them completely impractical right now, but seems like maybe possibly it could be practical in the future.
+
+172
+00:30:23,500 --> 00:30:33,500
+Chris: Another one that we just have Justin Drake's word on that just breaks a couple of things, but he says is like actually really bad.
+
+173
+00:30:33,500 --> 00:30:46,500
+Jackson: Okay, but he was right the last time. Right. Yeah. So now we trust him, whether or not he was wrong every other time before we only count the most recent time.
+
+174
+00:30:46,500 --> 00:31:02,500
+Chris: So it's totally. Yeah, I see. I think this is why we need Tyler here because I'm like yeah I think like, you know, I think that maybe Justin Drake presents information in a way that maybe is not fun to listen to.
+
+175
+00:31:02,500 --> 00:31:12,500
+Chris: But I think that like, you know, recently he's been right. I think that I don't think he would say that hey like this curve is broken without having good evidence.
+
+176
+00:31:12,500 --> 00:31:21,500
+Chris: But I know I know Tyler is a Drake skeptic. So maybe we can get his take. Next slide.
+
+177
+00:31:21,500 --> 00:31:31,500
+Jackson: Yeah, we can catch up with Tyler next week and who knows maybe by next week they've hill climbed all the way down to efficiently breaking ECC on the Chinese guys.
+
+178
+00:31:31,500 --> 00:31:36,500
+Chris: Yeah, there'll be no party. I'll have no money in my bag.
+
+179
+00:31:36,500 --> 00:31:58,500
+Jackson: It's an expensive pod to run. Yeah, it's crazy. I mean, now, you know, the, what is the NSA discloses that a lot of the cryptography is like fraught or like in danger, and then weeks later, independent researchers start finding break so it's almost like we just need to believe that we
+
+180
+00:31:58,500 --> 00:32:09,500
+Jackson: could, we could do this. Right, or is it just that all news surrounding cryptography, just heightened to an unbelievable degree, and the sensitive time.
+
+181
+00:32:09,500 --> 00:32:30,500
+Chris: I kind of, I'm kind of with you on the if we believe it it can happen like I think what sounds insane, but I think like one thing that's interesting here is the, the pre print print paper from Singapore was done with 6.3 right and 6.3 has these cryptography guardrails right
+
+182
+00:32:30,500 --> 00:32:42,500
+Chris: it's not supposed to be working on this stuff. So, like if that's what can be done with the tool in its most lockdown version like we don't know.
+
+183
+00:32:42,500 --> 00:32:52,500
+Chris: We really don't know what is possible and the disclosures, again the NSA disclosures of the previous weeks have been so vague that everybody just has to guess. So, yeah.
+
+184
+00:32:52,500 --> 00:33:05,500
+Jackson: As we discussed earlier, that you just have to ask a few times and then all those guardrails go away. Do you think that's what it was the 41% more likely to just capitulate.
+
+185
+00:33:05,500 --> 00:33:18,500
+Chris: Yeah, I mean I think, you know, the upshot of this is like cryptography is still safe for now but accelerate your timelines, a conventional break is maybe like slightly more possible than it was last week and last week it was more possible than the week before.
+
+186
+00:33:18,500 --> 00:33:28,500
+Chris: So, yeah, I think I think we can't discount a conventional ECC break. I know there are people in the community who are like yeah no like there's no chance.
+
+187
+00:33:28,500 --> 00:33:36,500
+Chris: It seems like the gap it like the chances widening, right. I wouldn't say it's a no.
+
+188
+00:33:36,500 --> 00:33:38,500
+Chris: That's my hot take.
+
+189
+00:33:38,500 --> 00:33:47,500
+Jackson: It's not hot. It's not hot. It seems to be the, the gender of consensus, and a warm take room temperature take.
+
+190
+00:33:47,500 --> 00:33:52,500
+Jackson: Yeah, feel it reading the room take.
+
+191
+00:33:52,500 --> 00:34:08,500
+Jackson: But I guess we'll see next week if if ECC is truly broken or not, because that's just how fast things are going. What a Christmas present that would be for all of our Bitcoin to go to zero.
+
+192
+00:34:08,500 --> 00:34:27,500
+Jackson: Nice on the something we we kind of talked about last week, briefly, but we didn't get too into the Trace Act. I ended up reading more. So the Trace Act is basically KYC to download open source models from like hugging base or GitHub.
+
+193
+00:34:27,500 --> 00:34:39,500
+Jackson: I was like curious what the details were, and like what are comparable controls, like in the United States. So this is United States legislation.
+
+194
+00:34:39,500 --> 00:34:49,500
+Jackson: And basically, it's similar to getting a bank account, or getting a crypto exchange account.
+
+195
+00:34:49,500 --> 00:35:08,500
+Jackson: As far as legislation goes, also about the same as getting Sudafed. Apparently if you order Sudafed at the pharmacy, they have to keep your ID, like, and your like address for two years, because Sudafed apparently makes math.
+
+196
+00:35:08,500 --> 00:35:15,500
+Chris: And sometimes they will accept a foreign ID, by the way, in case anyone's wondering, that's like a problem.
+
+197
+00:35:15,500 --> 00:35:23,500
+Jackson: Sudafed. Yeah, yeah, yeah, big Sudafed fan, Chris. Okay. Keep that on the DL, man.
+
+198
+00:35:23,500 --> 00:35:37,500
+Jackson: I'm a guy with a runny nose, you know, similar to also buying a gun, although a gun also requires a background check, which is a little more, little more intense.
+
+199
+00:35:37,500 --> 00:35:50,500
+Jackson: But I don't know, I was just curious. And then there were other ridiculous things like getting a big drone, you need to put your name and address in, and getting a ham radio, you have to do like a licensing.
+
+200
+00:35:50,500 --> 00:36:06,500
+Jackson: So, I don't know, I was just curious like, to what extent do we view open models, like as a threat, basically, I guess it's like a bank account so like money, a weapon, or a drug.
+
+201
+00:36:06,500 --> 00:36:18,500
+Chris: I mean, I, so what I've been curious about with this bill is like, what's the plan of the download it right like because there has to be some way to restrict distribution as well.
+
+202
+00:36:18,500 --> 00:36:35,500
+Chris: Like if I go to Walmart, and buy like a gigantic drone, like it's not like I can like, I can't like cut and paste that and have two gigantic drones, you know what I mean, but with a model it's different right like if it's an open weight, I can obliterate it, I can share it.
+
+203
+00:36:35,500 --> 00:36:42,500
+Jackson: Yeah, yeah, there's not really a standard for software as far as I could tell.
+
+204
+00:36:42,500 --> 00:36:55,500
+Jackson: And as we discussed last week I mean it's so torrentable that it seems like a ridiculous thing to even try as the government because the people that want to do this are going to figure out how to get the models.
+
+205
+00:36:55,500 --> 00:37:16,500
+Chris: But I saw some suggestions about them like trying to make the person who creates the model liable for what it does. I don't know how true that is but it is something that I saw and like that would maybe help restrict people like where's style redistributing
+
+206
+00:37:16,500 --> 00:37:30,500
+Chris: like post trained or Lauren or whatever models.
+
+207
+00:37:30,500 --> 00:37:38,500
+Chris: Which I think is like the lesson of open source from like the last 30 years, that, yeah, I think this is a tricky, a tricky thing.
+
+208
+00:37:38,500 --> 00:37:48,500
+Jackson: But there was one detail we missed last week, and also this like isn't even a law yet you know it's just a bill so we might be counting our chickens before they hatch.
+
+209
+00:37:48,500 --> 00:38:01,500
+Jackson: This is restricted to like enemy country open models. So like Chinese, Russian, Iranian and North Korean open models apparently us open models don't have to follow the same restriction.
+
+210
+00:38:01,500 --> 00:38:05,500
+Jackson: So, that's like an important note as well.
+
+211
+00:38:05,500 --> 00:38:16,500
+Chris: Yes, I'm an inkling superfan so I'm, I'm totally cool with that. We're good. It has the best name. I'm pretty sure that's like a character from Super Smash Bros.
+
+212
+00:38:16,500 --> 00:38:18,500
+Chris: Nice.
+
+213
+00:38:18,500 --> 00:38:21,500
+Jackson: It's a good vibe.
+
+214
+00:38:21,500 --> 00:38:36,500
+Jackson: Yeah, but yeah just some stuff that I looked up because I was curious.
+
+215
+00:38:36,500 --> 00:38:52,500
+Jackson: Another not another by ledger but another randomness issue.
+
+216
+00:38:52,500 --> 00:39:04,500
+Jackson: Whereas in ledger, the, the random knots generated for signing inputs on transactions was not random enough.
+
+217
+00:39:04,500 --> 00:39:18,500
+Jackson: The ledger team discovered in October, it looks like that the knots used for signing the inputs shared the same six ending bits, every single time.
+
+218
+00:39:18,500 --> 00:39:39,500
+Jackson: Certainly, using lattice based cryptography, you could use 55 of these inputs so if you signed enough transactions that generated 55 inputs, you could trace back to a person's private key from anyone using ledger before like November's update.
+
+219
+00:39:39,500 --> 00:39:49,500
+Jackson: That's pretty crazy.
+
+220
+00:39:49,500 --> 00:39:53,500
+Chris: Chris, when are the people who are supposed to protect us going to stop failing at doing so.
+
+221
+00:39:53,500 --> 00:39:55,500
+Chris: I've already thrown ledger onto the bus many times.
+
+222
+00:39:55,500 --> 00:40:03,500
+Chris: So I, I want to say I told you so but no, like I mean it's not funny like this sucks, like this really sucks.
+
+223
+00:40:03,500 --> 00:40:12,500
+Chris: It's similar to the Coldcard bug where there was an entropy issue at the software layer like the hardware, random entropy generator was fine but somewhere in the firmware.
+
+224
+00:40:12,500 --> 00:40:26,500
+Chris: They were like, you know, injecting these extra deterministic bits that reduce the like bits of security, or even like the underlying assumption of like snore signatures.
+
+225
+00:40:26,500 --> 00:40:32,500
+Chris: Yeah, I, I mean like, yeah, it really sucks. It really sucks that this keeps happening.
+
+226
+00:40:32,500 --> 00:40:52,500
+Jackson: I did some digging on the timeline to because apparently this like the code that they use for like signing transactions is open source, so at October 19 they shipped the PR that fixed it, and the version actually updated on November 12 so when you
+
+227
+00:40:52,500 --> 00:41:02,500
+Jackson: could download a new version onto your actual hardware to like fix the issue, and the attackers seem to have found it on November 24.
+
+228
+00:41:02,500 --> 00:41:19,500
+Jackson: So, like, there's no guarantee that the attackers were monitoring the open source repo, but they probably were at least checking the version updates and picked up on this fix for the randomness generation.
+
+229
+00:41:19,500 --> 00:41:28,500
+Jackson: I don't know I, it seems like the gap here might have been disclosure from ledger, ledger should have been like yo, this update is really important.
+
+230
+00:41:28,500 --> 00:41:35,500
+Jackson: But we can't tell you how it always comes back to this right Chris, how do you tell people without telling the enemies first.
+
+231
+00:41:35,500 --> 00:41:41,500
+Chris: Yeah, I mean is this another responsible disclosure problem right like I mean how would you even do that.
+
+232
+00:41:41,500 --> 00:41:50,500
+Chris: You're not supposed to have records of who bought which specific ledger right because that's a privacy concern so you can't reach out to them individually.
+
+233
+00:41:50,500 --> 00:41:57,500
+Chris: If you broadcast it on chain that's a public right anyone can read something that you broadcast on chain.
+
+234
+00:41:57,500 --> 00:42:01,500
+Chris: So yeah, it's like really tricky, really tricky for them.
+
+235
+00:42:01,500 --> 00:42:14,500
+Chris: They definitely should have said something. They really definitely should have said something though for sure. I think like just hoping that those users would rotate their funds in perpetuity is like not great.
+
+236
+00:42:14,500 --> 00:42:26,500
+Jackson: Yeah, I think they did say something December 10 that that was after a couple wallets were impacted, it doesn't seem like this was as big of a loss as many of the other compromises we've seen.
+
+237
+00:42:26,500 --> 00:42:33,500
+Jackson: But, you know, losing any Bitcoin that you've saved money for and like put away.
+
+238
+00:42:33,500 --> 00:42:37,500
+Jackson: It's got to hurt. So, our hearts go out to our fallen comrades.
+
+239
+00:42:37,500 --> 00:42:39,500
+Chris: Totally.
+
+240
+00:42:39,500 --> 00:43:00,500
+Chris: And I think like it undercuts, you know, like people's trust in self custody. Again, like it's, it's, yeah, not great, but I personally like, I feel like I've said this before, like I wouldn't be using ledger, I like, it's insane how not using ledger I would be at the moment.
+
+241
+00:43:00,500 --> 00:43:07,500
+Chris: I think it's hard to like recommend a custody setup but I can very confidently say not that one.
+
+242
+00:43:07,500 --> 00:43:11,500
+Jackson: I mean at this point, where do you trust your Bitcoin.
+
+243
+00:43:11,500 --> 00:43:14,500
+Jackson: Like where anywhere, like where.
+
+244
+00:43:14,500 --> 00:43:16,500
+Chris: Yeah, for sure.
+
+245
+00:43:16,500 --> 00:43:22,500
+Chris: Now I'm asking you. Oh, yeah, I mean I'm not gonna tell you dude come on.
+
+246
+00:43:22,500 --> 00:43:34,500
+Jackson: Okay maybe not you personally but like, are you right, would you recommend that people do like the literal pin on the paper 255 coin flip, you know, seeds or what.
+
+247
+00:43:34,500 --> 00:43:47,500
+Chris: It's, I think it's like hard to give advice, because like everybody has a different risk appetite and risk profile. And like, at the end of the day no advice that you can give is like 100% certain that like yes your funds will be safe.
+
+248
+00:43:47,500 --> 00:44:01,500
+Chris: I think that like, you know, if we learn anything from finance it's that exchanges will like the bigger exchanges will try to backstop losses so it is safe in that way from that threat model maybe like safer.
+
+249
+00:44:01,500 --> 00:44:17,500
+Chris: But you know it's less safe from things like you know privacy and like a privacy perspective or like, you know, if the if the company is no longer solvent like what their insurance policies are like these are all important factors.
+
+250
+00:44:17,500 --> 00:44:35,500
+Chris: On the other hand, like if you want total privacy at like, you know, like self custody is the only solution really. But then from that perspective, you know it's not, it's not enough for you to have a good self custody setup like you have to trust the hardware
+
+251
+00:44:35,500 --> 00:44:39,500
+Chris: you're using you have to trust the firmware you're using.
+
+252
+00:44:39,500 --> 00:44:56,500
+Chris: So I think like this these Astra 6.2 findings where it can like see like infer the pin that you're typing into your phone from a video for example, or like, read your fingerprints off of a photo or see from your iris what you're doing on your phone.
+
+253
+00:44:56,500 --> 00:45:12,500
+Chris: Even air gapped self custody setups become more dubious so I we're just living in a whole new world and I don't have any like really great advice to give here other than like, you know, assess like your own risk appetite and do that.
+
+254
+00:45:12,500 --> 00:45:29,500
+Jackson: It sounds like if you've ever used your Bitcoin wallet or your crypto wallet in public, or if you've ever logged into mobile banking in public, that you're saying that you should be afraid now because Astra knows what you're saying.
+
+255
+00:45:29,500 --> 00:45:43,500
+Chris: Yeah, so you know when I'm doing a transaction what I do is I cover my entire self in tin foil, and then I remove all the camera.
+
+256
+00:45:43,500 --> 00:45:49,500
+Jackson: I knew I would need it again you know that's the thing I don't know why I threw it away.
+
+257
+00:45:49,500 --> 00:46:03,500
+Jackson: No, I thought it would be a perennial member of the pod, the fourth. I think it has to I think it's coming back for sure. After this stuff.
+
+258
+00:46:03,500 --> 00:46:08,500
+Jackson: Yeah, okay. Yes, I mean me me neither did. I don't know.
+
+259
+00:46:08,500 --> 00:46:17,500
+Jackson: Like, you can assess pros and cons of every option, like you just did for a bunch of good options and nothing feels safe right now.
+
+260
+00:46:17,500 --> 00:46:23,500
+Chris: Well, Oracle is doing nothing. I mean that we know for sure.
+
+261
+00:46:23,500 --> 00:46:28,500
+Jackson: It was only destined because we chose it as the purple fortune target.
+
+262
+00:46:28,500 --> 00:46:32,500
+Chris: Dude, terrible. I'm so bad at this.
+
+263
+00:46:32,500 --> 00:46:42,500
+Jackson: We've got a band. We've got a band US stocks, when it's outside trading out. Oh yeah, this is true inside trading hours. Yeah, we're inside trading hours, just nothing is.
+
+264
+00:46:42,500 --> 00:46:48,500
+Chris: It's a stable coin. Unlike some other stable coins which we won't mention.
+
+265
+00:46:48,500 --> 00:46:53,500
+Jackson: It's more stable than actual stable coins, Jesus.
+
+266
+00:46:53,500 --> 00:46:55,500
+Jackson: All right.
+
+267
+00:46:55,500 --> 00:47:07,500
+Jackson: The boys are out, but we'll be here for Christmas Eve, because we're dedicated to both you the viewer, and the podcast itself. Praise be to the pod. Praise to the pod.
+
+268
+00:47:07,500 --> 00:47:09,500
+Jackson: Beach episode.
+
+269
+00:47:09,500 --> 00:47:13,500
+Jackson: I don't do that. I don't have any beach clothes. All I have are white beach.
+
+270
+00:47:13,500 --> 00:47:19,500
+Chris: Hey, I mean, some people would say those are beach clothes, you know.
+
+271
+00:47:19,500 --> 00:47:24,500
+Jackson: Professional outfit, man. Professional. Yeah, I'm with you.
+
+272
+00:47:24,500 --> 00:47:29,500
+Jackson: All right. Maybe Tyler will come for Christmas. You never know. See you.
+
+273
+00:47:29,500 --> 00:47:33,500
+Jackson: Like and subscribe. Like and subscribe.
+
+274
+00:47:33,500 --> 00:47:41,500
+Jackson, Chris, Tyler: Yo, like and subscribe. Hey everyone, Chris from Underpod here. Please, please like and subscribe. I've been hungry for so long.
+
+275
+00:47:41,500 --> 00:47:47,500
+Jackson, Chris, Tyler: Like several, I thought it was a one time thing. I've been hungry for several weeks.
+
+276
+00:47:47,500 --> 00:47:52,500
+Jackson, Chris, Tyler: Chris, we already told you we're not going to give you money for food again.
+
+277
+00:47:52,500 --> 00:47:55,500
+Jackson, Chris, Tyler: Last time you just spent it on tokens.
