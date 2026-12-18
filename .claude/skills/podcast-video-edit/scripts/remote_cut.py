@@ -194,7 +194,7 @@ with open(fcs, "w") as f:
 vcmd = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y"]
 for p in files:
     vcmd += ["-i", p]
-vcmd += ["-filter_complex_script", fcs, "-map", "[vout]", "-an",
+vcmd += ["-/filter_complex", fcs, "-map", "[vout]", "-an",
          "-fps_mode", "passthrough", "-video_track_timescale", "30000",
          "-c:v", "h264_videotoolbox", "-b:v", "12M", clean_video]
 subprocess.run(vcmd, check=True)

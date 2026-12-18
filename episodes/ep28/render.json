@@ -68,12 +68,12 @@
   {
    "file": "sfx_whoosh.wav",
    "block": "TL",
-   "offset": 62.987
+   "offset": 62.986
   },
   {
    "file": "sfx_whoosh.wav",
    "block": "TL",
-   "offset": 321.307
+   "offset": 321.306
   },
   {
    "file": "sfx_whoosh.wav",
@@ -178,127 +178,127 @@
   },
   {
    "file": "cards/c_factory_13.mov",
-   "start": 754.433,
-   "end": 767.433,
+   "start": 750.7,
+   "end": 763.7,
    "x": 0,
    "y": 0,
    "hide_logo": true
   },
   {
    "file": "wipe.mov",
-   "start": 1249.187,
-   "end": 1249.587,
+   "start": 1245.453,
+   "end": 1245.853,
    "x": 0,
    "y": 0
   },
   {
    "file": "wipe.mov",
-   "start": 1346.653,
-   "end": 1347.053,
+   "start": 1342.92,
+   "end": 1343.32,
    "x": 0,
    "y": 0
   },
   {
    "file": "cards/c_conj_12.mov",
-   "start": 1396.153,
-   "end": 1408.153,
+   "start": 1392.42,
+   "end": 1404.42,
    "x": 0,
    "y": 0,
    "hide_logo": true
   },
   {
    "file": "likesub.mov",
-   "start": 1417.153,
-   "end": 1423.153,
+   "start": 1413.42,
+   "end": 1419.42,
    "x": 0,
    "y": 0
   },
   {
    "file": "cards/c_shark_10.mov",
-   "start": 1440.37,
-   "end": 1450.37,
+   "start": 1436.637,
+   "end": 1446.637,
    "x": 0,
    "y": 0,
    "hide_logo": true
   },
   {
    "file": "wipe.mov",
-   "start": 1603.247,
-   "end": 1603.647,
+   "start": 1599.513,
+   "end": 1599.913,
    "x": 0,
    "y": 0
   },
   {
    "file": "cards/c_ecc_12.mov",
-   "start": 1765.097,
-   "end": 1777.097,
+   "start": 1761.363,
+   "end": 1773.363,
    "x": 0,
    "y": 0,
    "hide_logo": true
   },
   {
    "file": "wipe.mov",
-   "start": 1989.207,
-   "end": 1989.607,
+   "start": 1985.473,
+   "end": 1985.873,
    "x": 0,
    "y": 0
   },
   {
    "file": "cards/c_idlist_14.mov",
-   "start": 2021.187,
-   "end": 2035.187,
+   "start": 2017.453,
+   "end": 2031.453,
    "x": 0,
    "y": 0,
    "hide_logo": true
   },
   {
    "file": "cards/c_trace_12.mov",
-   "start": 2201.87,
-   "end": 2213.87,
+   "start": 2198.137,
+   "end": 2210.137,
    "x": 0,
    "y": 0,
    "hide_logo": true
   },
   {
    "file": "wipe.mov",
-   "start": 2247.527,
-   "end": 2247.927,
+   "start": 2243.793,
+   "end": 2244.193,
    "x": 0,
    "y": 0
   },
   {
    "file": "cards/c_ledger_14.mov",
-   "start": 2286.337,
-   "end": 2300.337,
+   "start": 2282.603,
+   "end": 2296.603,
    "x": 0,
    "y": 0,
    "hide_logo": true
   },
   {
    "file": "wipe.mov",
-   "start": 2718.02,
-   "end": 2718.42,
+   "start": 2714.287,
+   "end": 2714.687,
    "x": 0,
    "y": 0
   },
   {
    "file": "wipe.mov",
-   "start": 2794.153,
-   "end": 2794.553,
+   "start": 2790.42,
+   "end": 2790.82,
    "x": 0,
    "y": 0
   },
   {
    "file": "likesub.mov",
-   "start": 2794.633,
-   "end": 2800.633,
+   "start": 2790.9,
+   "end": 2796.9,
    "x": 0,
    "y": 0
   },
   {
    "file": "wipe.mov",
-   "start": 2816.153,
-   "end": 2816.553,
+   "start": 2812.42,
+   "end": 2812.82,
    "x": 0,
    "y": 0
   }
