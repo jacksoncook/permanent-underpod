@@ -60,19 +60,19 @@ stock Tyler at 55:51.9 (also in `likesub-bite-v2-full.mp4` at 13.47 s), frozen o
 
 | Publishes (PT) | Clip | Title | Src (final) | URL |
 |---|---|---|---|---|
-| 2027-01-17 | `short1-ban-on-math` (12 s) | There's a Ban on Math Now, for Everyone but One Guy | 21:42 | https://youtu.be/f16G3d_EnEg |
-| 2027-01-18 | `short5-quail-legs` (16 s) | This AI Food Photo Is Just Rice | 34:07 | https://youtu.be/O2l8O9vjwH0 |
-| 2027-01-19 | `short13-perp-arc` (32 s) | Our Coin Flip Went From -$30 to +$39 in 30 Seconds | 18:03 | https://youtu.be/EIHh4oZsPRk |
-| 2027-01-20 | `short9-twitter` (12 s) | Believe Everything You See on Twitter, Immediately | 11:34 | https://youtu.be/KrRqq7e5qbw |
-| 2027-01-21 | `short3-croissant` (12 s) | All the French AI Model Can Do Is Draw a Croissant | 29:20 | https://youtu.be/4gtN8RBaOsk |
-| 2027-01-22 | `short8-snowden` (15 s) | You Can't Trust the NSA | 52:57 | https://youtu.be/Sdv9ZiyuKtE |
-| 2027-01-23 | `short2-dog-fields-medal` (16 s) | Can a Dog Win a Fields Medal? | 23:47 | https://youtu.be/C7gMleMjK6I |
-| 2027-01-24 | `short6-8mm-film` (16 s) | We Would Never Use AI. Except for Thumbnails. | 35:28 | https://youtu.be/I8FGrhe7p_U |
-| 2027-01-25 | `short10-ferrari` (19 s) | Ethereum Is a Ferrari Designed by a Committee | 16:40 | https://youtu.be/tADUmBOSxZo |
-| 2027-01-26 | `short4-waterwheel` (27 s) | A Data Center Powered by a Water Wheel | 29:38 | https://youtu.be/vGHTauTh3Ew |
-| 2027-01-27 | `short7-quantum-scam` (16 s) | What If AI Proves Quantum Computing Is a Scam? | 49:20 | https://youtu.be/WO4fk8W9d-s |
-| 2027-01-28 | `short11-soapbox` (11 s) | He Explained It So Well I Don't Have to Read It | 7:38 | https://youtu.be/8XvQqcITNr8 |
-| 2027-01-29 | `short12-hungry-tokens` (21 s) | Chris Spent His Food Money on AI Tokens | 55:40 | https://youtu.be/zv-aPy2Nn9g |
+| 2027-01-25 | `short1-ban-on-math` (12 s) | There's a Ban on Math Now, for Everyone but One Guy | 21:42 | https://youtu.be/f16G3d_EnEg |
+| 2027-01-26 | `short5-quail-legs` (16 s) | This AI Food Photo Is Just Rice | 34:07 | https://youtu.be/O2l8O9vjwH0 |
+| 2027-01-27 | `short13-perp-arc` (32 s) | Our Coin Flip Went From -$30 to +$39 in 30 Seconds | 18:03 | https://youtu.be/EIHh4oZsPRk |
+| 2027-01-28 | `short9-twitter` (12 s) | Believe Everything You See on Twitter, Immediately | 11:34 | https://youtu.be/KrRqq7e5qbw |
+| 2027-01-29 | `short3-croissant` (12 s) | All the French AI Model Can Do Is Draw a Croissant | 29:20 | https://youtu.be/4gtN8RBaOsk |
+| 2027-01-30 | `short8-snowden` (15 s) | You Can't Trust the NSA | 52:57 | https://youtu.be/Sdv9ZiyuKtE |
+| 2027-01-31 | `short2-dog-fields-medal` (16 s) | Can a Dog Win a Fields Medal? | 23:47 | https://youtu.be/C7gMleMjK6I |
+| 2027-02-01 | `short6-8mm-film` (16 s) | We Would Never Use AI. Except for Thumbnails. | 35:28 | https://youtu.be/I8FGrhe7p_U |
+| 2027-02-02 | `short10-ferrari` (19 s) | Ethereum Is a Ferrari Designed by a Committee | 16:40 | https://youtu.be/tADUmBOSxZo |
+| 2027-02-03 | `short4-waterwheel` (27 s) | A Data Center Powered by a Water Wheel | 29:38 | https://youtu.be/vGHTauTh3Ew |
+| 2027-02-04 | `short7-quantum-scam` (16 s) | What If AI Proves Quantum Computing Is a Scam? | 49:20 | https://youtu.be/WO4fk8W9d-s |
+| 2027-02-05 | `short11-soapbox` (11 s) | He Explained It So Well I Don't Have to Read It | 7:38 | https://youtu.be/8XvQqcITNr8 |
+| 2027-02-06 | `short12-hungry-tokens` (21 s) | Chris Spent His Food Money on AI Tokens | 55:40 | https://youtu.be/zv-aPy2Nn9g |
 
 ## Flags for Jackson
 

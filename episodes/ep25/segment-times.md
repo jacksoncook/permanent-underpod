@@ -205,19 +205,19 @@ across the splice in `edited_raw.mov`. The 16 dead-air trims are in `media/ep25/
 
 | Date | Clip | Final | Title | URL |
 |---|---|---|---|---|
-| Wed Dec 23 | short10-600-flight | 37:03 | My AI Tried to Pay $600 for a $25 Flight | https://youtu.be/pfb6fPGqYjo |
-| Thu Dec 24 | short1-turkey-trash | 1:06 | I Just Throw the Turkey in the Trash | https://youtu.be/8-8Tm53-ey4 |
-| Fri Dec 25 | short7-browser-garbage | 31:59 | The Internet Browser Is a Piece of Garbage | https://youtu.be/bMG6gjbd9nI |
-| Sat Dec 26 | short2-million-times | 3:47 | Have You Ever Pasted an API Key Into an AI? | https://youtu.be/OMT1Eoy1vXw |
-| Sun Dec 27 | short13-perp-arc | 18:52 | The Dumbest AI Picked Our Trade. The Coin Flip Lost $25. | https://youtu.be/WOyn4JuBi7I |
-| Mon Dec 28 | short9-captcha | 36:28 | Some AI Agents Can Solve Captchas. Mine Can't. | https://youtu.be/ZcR_QHTjUoc |
-| Tue Dec 29 | short12-tiny-computer | 39:13 | A Tiny Computer or a Big Computer. What's the Difference? | https://youtu.be/-qvGp_wePis |
-| Wed Dec 30 | short3-super-hacked | 7:31 | Committing Your API Key to GitHub Is Getting Hacked a Little | https://youtu.be/mRvT_7jv68s |
-| Thu Dec 31 | short11-bad-takes | 38:32 | Our Bad Takes Are on the Internet Forever | https://youtu.be/wWKAC-P2n0I |
-| Fri Jan 1 | short5-heat-your-home | 18:10 | Heat Your Home With Nvidia Chips | https://youtu.be/qD51Znu9OlQ |
-| Sat Jan 2 | short6-barely-know-llms | 20:30 | I Tried Fine-Tuning an AI on My Laptop | https://youtu.be/CzGfHDOc4_s |
-| Sun Jan 3 | short8-dartboard | 35:02 | How Does Amazon Know You're Not a Bot? | https://youtu.be/vmjJhgiQ9JE |
-| Mon Jan 4 | short4-is-negative | 16:36 | A JavaScript Library Just to Check If a Number Is Negative | https://youtu.be/7iTjOgXleUA |
+| Thu Dec 31 | short10-600-flight | 37:03 | My AI Tried to Pay $600 for a $25 Flight | https://youtu.be/pfb6fPGqYjo |
+| Fri Jan 1 | short1-turkey-trash | 1:06 | I Just Throw the Turkey in the Trash | https://youtu.be/8-8Tm53-ey4 |
+| Sat Jan 2 | short7-browser-garbage | 31:59 | The Internet Browser Is a Piece of Garbage | https://youtu.be/bMG6gjbd9nI |
+| Sun Jan 3 | short2-million-times | 3:47 | Have You Ever Pasted an API Key Into an AI? | https://youtu.be/OMT1Eoy1vXw |
+| Mon Jan 4 | short13-perp-arc | 18:52 | The Dumbest AI Picked Our Trade. The Coin Flip Lost $25. | https://youtu.be/WOyn4JuBi7I |
+| Tue Jan 5 | short9-captcha | 36:28 | Some AI Agents Can Solve Captchas. Mine Can't. | https://youtu.be/ZcR_QHTjUoc |
+| Wed Jan 6 | short12-tiny-computer | 39:13 | A Tiny Computer or a Big Computer. What's the Difference? | https://youtu.be/-qvGp_wePis |
+| Thu Jan 7 | short3-super-hacked | 7:31 | Committing Your API Key to GitHub Is Getting Hacked a Little | https://youtu.be/mRvT_7jv68s |
+| Fri Jan 8 | short11-bad-takes | 38:32 | Our Bad Takes Are on the Internet Forever | https://youtu.be/wWKAC-P2n0I |
+| Sat Jan 9 | short5-heat-your-home | 18:10 | Heat Your Home With Nvidia Chips | https://youtu.be/qD51Znu9OlQ |
+| Sun Jan 10 | short6-barely-know-llms | 20:30 | I Tried Fine-Tuning an AI on My Laptop | https://youtu.be/CzGfHDOc4_s |
+| Mon Jan 11 | short8-dartboard | 35:02 | How Does Amazon Know You're Not a Bot? | https://youtu.be/vmjJhgiQ9JE |
+| Tue Jan 12 | short4-is-negative | 16:36 | A JavaScript Library Just to Check If a Number Is Negative | https://youtu.be/7iTjOgXleUA |
 
 ### Posting copy
 
