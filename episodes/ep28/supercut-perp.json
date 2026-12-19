@@ -1,0 +1,68 @@
+{
+ "source": "/Users/jcook/Personal/permanent-underpod/media/ep28/work/edited_raw.mov",
+ "out_dir": "/Users/jcook/Personal/permanent-underpod/media/clips/ep28",
+ "logo": "/Users/jcook/Personal/permanent-underpod/media/ep28/work/logo.png",
+ "audio_chain": "highpass=f=80,afftdn=nr=14:nf=-50:tn=1,volume=8dB,adynamicequalizer=dfrequency=6800:dqfactor=2.5:tfrequency=6800:tqfactor=2.5:mode=cutabove:threshold=0.01:ratio=4:range=8:attack=2:release=40,acompressor=threshold=-20dB:ratio=3:attack=15:release=250:knee=6,treble=f=9500:width_type=q:w=0.8:g=1.5,loudnorm=I=-16:TP=-1.5:LRA=5",
+ "workdir": "/Users/jcook/Personal/permanent-underpod/media/ep28/work",
+ "name": "short15-perp-arc",
+ "caption": {
+  "kicker": "PERP OF FORTUNE",
+  "title": "FLIP +$33.82, ORACLE -$0.08"
+ },
+ "snap": 0.05,
+ "pad": 0.06,
+ "pieces": [
+  {
+   "start": 1295.4,
+   "end": 1298.12,
+   "caption": {
+    "kicker": "PERP OF FORTUNE",
+    "title": "BITCOIN DOWN + LONG ORACLE 10×"
+   }
+  },
+  {
+   "start": 1337.25,
+   "end": 1342.95,
+   "caption": {
+    "kicker": "PERP OF FORTUNE",
+    "title": "ORACLE 10×: -$0.99"
+   }
+  },
+  {
+   "start": 2714.55,
+   "end": 2719.24,
+   "caption": {
+    "kicker": "PERP OF FORTUNE",
+    "title": "ORACLE 10×: -$0.08"
+   }
+  },
+  {
+   "start": 2724.55,
+   "end": 2727.4,
+   "caption": {
+    "kicker": "PERP OF FORTUNE",
+    "title": "ORACLE 10×: -$0.08"
+   }
+  },
+  {
+   "start": 2738.45,
+   "end": 2748.62,
+   "caption": {
+    "kicker": "PERP OF FORTUNE",
+    "title": "FLIP +$33.82, ORACLE -$0.08"
+   },
+   "face_crops": [
+    [
+     0.0,
+     757,
+     "cut"
+    ],
+    [
+     5.2,
+     165,
+     "cut"
+    ]
+   ]
+  }
+ ]
+}
