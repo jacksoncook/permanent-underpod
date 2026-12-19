@@ -253,3 +253,18 @@ Captions = YouTube hook + sentence + "Full episode: Underpod." + dropdown-picked
 | 2026-12-19 19:00 | `ep27/short7-quantum-scam` | https://www.tiktok.com/@underpodpodcast/video/7717814809214897430 |
 | 2026-12-19 21:00 | `ep27/short11-soapbox` | https://www.tiktok.com/@underpodpodcast/video/7717816361355037955 |
 | 2026-12-20 19:00 | `ep27/short12-hungry-tokens` | https://www.tiktok.com/@underpodpodcast/video/7718086567658589462 (scheduled 2026-12-11) |
+| 2026-12-20 21:00 | `ep28/short11-christmas-present` | https://www.tiktok.com/@underpodpodcast/video/7720802558004022550 |
+| 2026-12-21 19:00 | `ep28/short1-tinfoil` | https://www.tiktok.com/@underpodpodcast/video/7720804179270290710 |
+| 2026-12-21 21:00 | `ep28/short7-shark-budget` | https://www.tiktok.com/@underpodpodcast/video/7720805927233916182 |
+| 2026-12-22 19:00 | `ep28/short12-sudafed` | https://www.tiktok.com/@underpodpodcast/video/7720807079610469654 |
+| 2026-12-22 21:00 | `ep28/short2-pin-from-video` | https://www.tiktok.com/@underpodpodcast/video/7720808248869178646 |
+| 2026-12-23 19:00 | `ep28/short14-not-telling` | https://www.tiktok.com/@underpodpodcast/video/7720809593068145942 |
+| 2026-12-23 21:00 | `ep28/short10-hot-take` | https://www.tiktok.com/@underpodpodcast/video/7720811174115167510 |
+| 2026-12-24 19:00 | `ep28/short15-perp-arc` | https://www.tiktok.com/@underpodpodcast/video/7720812910578060566 |
+| 2026-12-24 21:00 | `ep28/short8-buy-a-shark` | https://www.tiktok.com/@underpodpodcast/video/7720814546851515670 |
+| 2026-12-25 19:00 | `ep28/short9-shark-tank` | https://www.tiktok.com/@underpodpodcast/video/7720816122747997462 |
+| 2026-12-25 21:00 | `ep28/short5-yolo-mode` | https://www.tiktok.com/@underpodpodcast/video/7720817851656834326 |
+| 2026-12-26 19:00 | `ep28/short3-lip-reading` | https://www.tiktok.com/@underpodpodcast/video/7720819595400973590 |
+| 2026-12-26 21:00 | `ep28/short6-recruiters` | https://www.tiktok.com/@underpodpodcast/video/7720820752190082326 |
+| 2026-12-27 19:00 | `ep28/short13-two-drones` | https://www.tiktok.com/@underpodpodcast/video/7720822088801602838 |
+| 2026-12-27 21:00 | `ep28/short4-three-geniuses` | https://www.tiktok.com/@underpodpodcast/video/7720823523127659798 |

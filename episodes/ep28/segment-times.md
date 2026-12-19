@@ -55,7 +55,7 @@ and 46:31 · 15 content cuts (8.3 min) + 26 dead-air trims (29 s).**
 
 15 vertical shorts, one a day at 2 PM PT (22:00 UTC), playlist Underpod Shorts. Cut from `edited_raw.mov`;
 spec `media/clips/ep28/clips.json`, perp arc `episodes/ep28/supercut-perp.json`, copy
-`media/clips/ep28/posting-copy.md`. TikTok: same 15, Dec 20–27 (see `episodes/tiktok.md`).
+`media/clips/ep28/posting-copy.md`. TikTok: all 15 scheduled 12/18, Dec 20–27 (see `episodes/tiktok.md`).
 `short11-christmas-present` goes first, Dec 19 at 6 PM PT: the joke is stale by February.
 Left out pending Jackson's say: Chris's "I wouldn't be using Ledger" (41:45–42:04).
 **YouTube upload is waiting on a Google sign-in** (the 12/18 manual upload revoked the token); URLs follow.
