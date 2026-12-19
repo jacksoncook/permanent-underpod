@@ -53,30 +53,30 @@ and 46:31 · 15 content cuts (8.3 min) + 26 dead-air trims (29 s).**
 
 ## Clips
 
-15 vertical shorts, one a day at 2 PM PT (22:00 UTC), playlist Underpod Shorts. Cut from `edited_raw.mov`;
+15 vertical shorts, scheduled-private 2026-12-19, one a day at 2 PM PT (22:00 UTC), playlist Underpod Shorts. Cut from `edited_raw.mov`;
 spec `media/clips/ep28/clips.json`, perp arc `episodes/ep28/supercut-perp.json`, copy
 `media/clips/ep28/posting-copy.md`. TikTok: all 15 scheduled 12/18, Dec 20–27 (see `episodes/tiktok.md`).
 `short11-christmas-present` goes first, Dec 19 at 6 PM PT: the joke is stale by February.
 Left out pending Jackson's say: Chris's "I wouldn't be using Ledger" (41:45–42:04).
-**YouTube upload is waiting on a Google sign-in** (the 12/18 manual upload revoked the token); URLs follow.
+Uploaded scheduled-private 2026-12-19. Pin comments: `media/clips/ep28/pin-comments.json` (LaunchAgent posts, pinning is manual).
 
 | Publishes (PT) | Clip | Title | Src (final) | URL |
 |---|---|---|---|---|
-| 2026-12-19 6 PM | `short11-christmas-present` (13 s) | What a Christmas Present: Our Bitcoin Going to Zero | 32:49 | pending upload |
-| 2027-01-30 | `short1-tinfoil` (9 s) | AI Can Read Your PIN, So He Wears Tinfoil | 44:23 | pending upload |
-| 2027-01-31 | `short7-shark-budget` (14 s) | How Much Does One Shark Cost? | 24:02 | pending upload |
-| 2027-02-01 | `short12-sudafed` (17 s) | A Bill Would Treat AI Downloads Like Sudafed | 33:48 | pending upload |
-| 2027-02-02 | `short2-pin-from-video` (21 s) | AI Can Read Your PIN From a Video of You Typing | 2:51 | pending upload |
-| 2027-02-03 | `short14-not-telling` (14 s) | Where Do You Keep Your Bitcoin? "Not Telling You" | 42:04 | pending upload |
-| 2027-02-04 | `short10-hot-take` (19 s) | That's Not a Hot Take, It's Room Temperature | 32:31 | pending upload |
-| 2027-02-05 | `short15-perp-arc` (27 s) | We Won $33.82 Betting Bitcoin Down. Oracle Lost 8 Cents | 21:35 | pending upload |
-| 2027-02-06 | `short8-buy-a-shark` (17 s) | He Wants the Research Grant So He Can Buy a Shark | 25:36 | pending upload |
-| 2027-02-07 | `short9-shark-tank` (19 s) | A Crypto Exchange Put a Shark Tank in a Skyscraper | 25:52 | pending upload |
-| 2027-02-08 | `short5-yolo-mode` (20 s) | The New AI Does Whatever You Say If You Keep Asking | 6:19 | pending upload |
-| 2027-02-09 | `short3-lip-reading` (18 s) | AI Can Lip-Read Those Couples Fighting at Games | 2:25 | pending upload |
-| 2027-02-10 | `short6-recruiters` (8 s) | My AI Agent Nags Me About Recruiters I Ignore | 10:30 | pending upload |
-| 2027-02-11 | `short13-two-drones` (13 s) | You Can't Copy-Paste a Drone. You Can Copy an AI | 35:15 | pending upload |
-| 2027-02-12 | `short4-three-geniuses` (23 s) | 3 Mega Genius Engineers Make My Decisions Now | 4:50 | pending upload |
+| 2026-12-19 6 PM | `short11-christmas-present` (13 s) | What a Christmas Present: Our Bitcoin Going to Zero | 32:49 | https://youtu.be/u26Yh1Y7r-g |
+| 2027-01-30 | `short1-tinfoil` (9 s) | AI Can Read Your PIN, So He Wears Tinfoil | 44:23 | https://youtu.be/FVIZiVq2nf4 |
+| 2027-01-31 | `short7-shark-budget` (14 s) | How Much Does One Shark Cost? | 24:02 | https://youtu.be/vUIcdz2U32s |
+| 2027-02-01 | `short12-sudafed` (17 s) | A Bill Would Treat AI Downloads Like Sudafed | 33:48 | https://youtu.be/My2etDYatvw |
+| 2027-02-02 | `short2-pin-from-video` (21 s) | AI Can Read Your PIN From a Video of You Typing | 2:51 | https://youtu.be/FINvX3cZmvg |
+| 2027-02-03 | `short14-not-telling` (14 s) | Where Do You Keep Your Bitcoin? "Not Telling You" | 42:04 | https://youtu.be/7Skquj3pjOc |
+| 2027-02-04 | `short10-hot-take` (19 s) | That's Not a Hot Take, It's Room Temperature | 32:31 | https://youtu.be/P-kvdhO5bnQ |
+| 2027-02-05 | `short15-perp-arc` (27 s) | We Won $33.82 Betting Bitcoin Down. Oracle Lost 8 Cents | 21:35 | https://youtu.be/khr9bm327L0 |
+| 2027-02-06 | `short8-buy-a-shark` (17 s) | He Wants the Research Grant So He Can Buy a Shark | 25:36 | https://youtu.be/GS-kDcvUKLE |
+| 2027-02-07 | `short9-shark-tank` (19 s) | A Crypto Exchange Put a Shark Tank in a Skyscraper | 25:52 | https://youtu.be/2FctQQw7T4s |
+| 2027-02-08 | `short5-yolo-mode` (20 s) | The New AI Does Whatever You Say If You Keep Asking | 6:19 | https://youtu.be/KcIsM7KaZIs |
+| 2027-02-09 | `short3-lip-reading` (18 s) | AI Can Lip-Read Those Couples Fighting at Games | 2:25 | https://youtu.be/a11D4pxP-P8 |
+| 2027-02-10 | `short6-recruiters` (8 s) | My AI Agent Nags Me About Recruiters I Ignore | 10:30 | https://youtu.be/CMeRH63GhBw |
+| 2027-02-11 | `short13-two-drones` (13 s) | You Can't Copy-Paste a Drone. You Can Copy an AI | 35:15 | https://youtu.be/ki_dcFmtsjo |
+| 2027-02-12 | `short4-three-geniuses` (23 s) | 3 Mega Genius Engineers Make My Decisions Now | 4:50 | https://youtu.be/3YWQEK9Xr68 |
 
 ## Title drafts
 
